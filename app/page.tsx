@@ -67,8 +67,8 @@ export default function Page() {
                 <p className="max-w-2xl text-xl leading-relaxed text-copyMuted">{siteContent.hero.description}</p>
               </div>
               <div className="flex flex-wrap gap-4">
-                <CTAButton href={siteContent.waitlist.clubHref} label={siteContent.waitlist.clubCta} variant="primary" />
-                <CTAButton href={waitlistHref} label="Fish solo? Join the waitlist" variant="secondary" />
+                <CTAButton href={waitlistHref} label={siteContent.waitlist.primaryCta} variant="primary" />
+                <CTAButton href={siteContent.waitlist.secondaryHref} label={siteContent.waitlist.secondaryCta} variant="secondary" />
               </div>
               <div className="grid gap-4 rounded-3xl border border-trophyGold/15 bg-deepPanel/50 p-6 text-sm text-copyMuted backdrop-blur-sm sm:grid-cols-2">
                 {siteContent.hero.highlights.map((highlight) => (
@@ -129,24 +129,6 @@ export default function Page() {
 
       {/* ── Gold divider ─────────────────────────────────────── */}
       <div className="gold-divider" />
-
-      {/* ── CLUB IN A BOX ────────────────────────────────────── */}
-      <Section id={siteContent.clubInABox.id} variant="accent">
-        <div className="space-y-8">
-          <span className="inline-flex w-fit items-center gap-2 rounded-full border border-trophyGold/40 bg-trophyGold/10 px-5 py-1.5 text-xs font-bold uppercase tracking-[0.45em] text-trophyGold shadow-glow">
-            🚀 {siteContent.clubInABox.badge}
-          </span>
-          <h2 className="font-heading text-4xl font-extrabold text-copyLight sm:text-5xl">{siteContent.clubInABox.title}</h2>
-          <p className="max-w-3xl text-lg text-copyMuted">{siteContent.clubInABox.description}</p>
-          <ul className="grid gap-4 sm:grid-cols-3">
-            {siteContent.clubInABox.checklist.map((item) => (
-              <li key={item} className="card-hover rounded-2xl border border-trophyGold/20 bg-deepPanel/70 p-5 text-sm font-medium text-copyLight">
-                {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </Section>
 
       {/* ── HOW IT WORKS ─────────────────────────────────────── */}
       <Section id={siteContent.how.id} variant="surfaceLifted">
@@ -254,8 +236,7 @@ export default function Page() {
           <div className="rounded-3xl border border-trophyGold/15 bg-liftedPanel/50 p-8 shadow-glow sm:flex sm:items-center sm:justify-between">
             <p className="text-base text-copyMuted sm:max-w-xl">{siteContent.midCta.message}</p>
             <div className="mt-4 flex flex-col gap-3 sm:mt-0 sm:flex-row">
-              <CTAButton href={siteContent.waitlist.clubHref} label={siteContent.waitlist.clubCta} variant="primary" className="w-full sm:w-auto" />
-              <CTAButton href={waitlistHref} label={siteContent.waitlist.primaryCta} variant="secondary" className="w-full sm:w-auto" />
+              <CTAButton href={waitlistHref} label={siteContent.waitlist.primaryCta} variant="primary" className="w-full sm:w-auto" />
             </div>
           </div>
         </div>
@@ -266,9 +247,6 @@ export default function Page() {
         <div className="space-y-8 text-center">
           <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">{siteContent.finalCta.title}</p>
           <p className="mx-auto max-w-2xl text-lg leading-relaxed text-copyLight">{siteContent.finalCta.description}</p>
-          <div className="flex justify-center">
-            <CTAButton href={siteContent.waitlist.clubHref} label={siteContent.waitlist.clubCta} variant="primary" />
-          </div>
           <WaitlistForm waitlist={siteContent.waitlist} message={siteContent.finalCta.message} />
         </div>
       </Section>

@@ -8,64 +8,55 @@ export const siteContent = {
       "Trophy Cast exists to get people outside, fishing, and connected — building confidence and community through a sport they love, powered by an app that learns how they fish.",
   },
   seo: {
-    title: "Trophy Cast — Run Your Fishing Club From Your Pocket",
+    title: "Trophy Cast — A Fishing Coach That Learns How You Fish",
     description:
-      "Tournaments, weigh-ins, live AOY standings, meeting minutes, and a coach that learns how you fish — in one app. Built with a real bass club on real water. Now onboarding founding clubs for the 2026 season. Where Every Cast Counts.",
+      "TC Coach learns from every catch you log — your conditions, your baits, your patterns — and helps you get better. Fish solo or with family and friends. Trophy Cast is in a free beta, and TC Coach is free during the beta. Where Every Cast Counts.",
   },
   waitlist: {
     email: "hello@trophycast.app",
     subject: "Trophy Cast Waitlist",
     body: "I would like to join the Trophy Cast waitlist.",
-    primaryCta: "Join the waitlist",
-    secondaryCta: "See what makes it different",
-    secondaryHref: "#clubs",
-    clubCta: "Bring your club",
-    clubHref: "#waitlist",
+    primaryCta: "Get free beta access",
+    secondaryCta: "Meet TC Coach",
+    secondaryHref: "#coach",
   },
   nav: [
-    { label: "For clubs", href: "#clubs" },
-    { label: "Founding clubs", href: "#club-in-a-box" },
+    { label: "TC Coach", href: "#coach" },
     { label: "How it works", href: "#how" },
     { label: "For anglers", href: "#anglers" },
-    { label: "TC Coach", href: "#coach" },
+    { label: "Fish together", href: "#clubs" },
     { label: "The loop", href: "#loop" },
     { label: "Screenshots", href: "#screenshots" },
     { label: "Trust", href: "#trust" },
   ],
   hero: {
-    eyebrow: "Private beta · Founding clubs — 2026 season",
+    eyebrow: "Free beta · TC Coach is free during the beta",
     brandEyebrow: "Built on the water",
-    title: "Stop running your club out of a group text and a spreadsheet.",
+    title: "A fishing coach that learns how you fish.",
     description:
-      "Registration, weigh-ins, live standings, meeting minutes, and a season your members actually follow — in one app. Trophy Cast is built with a real bass club on real water, and it comes with a coach that learns how you fish.",
+      "Log a catch and TC Coach learns from it — the conditions, the bait, what you changed. The more you fish, the better it knows you. Fish on your own, or bring your family and friends along. Trophy Cast is in a free beta, and TC Coach is free during the beta.",
     highlights: [
-      {
-        label: "A real club runs on it today",
-        value: "Denver Bassmasters runs their entire season on Trophy Cast — every tournament, every weigh-in, every AOY standing, plus secretary minutes and board tools.",
-      },
-      {
-        label: "Everything a club needs",
-        value: "Officer dashboards, treasury, meeting minutes, member management, announcements, and SMS alerts. No spreadsheets. No group texts.",
-      },
       {
         label: "A coach in your corner",
         value: "Every catch you log teaches Trophy Cast something about how YOU fish. The more you fish, the better it knows you.",
       },
+      {
+        label: "No club needed",
+        value: "Solo anglers are welcome. Fish on your own, or with family and friends who can cheer each other on.",
+      },
+      {
+        label: "Tested on real water",
+        value: "Built with Denver Bassmasters, a real bass club that runs its tournaments and Angler of the Year standings in Trophy Cast.",
+      },
     ],
-    statRibbon: "Tournaments & live AOY · Voice logging · Video notes · Live weather · 30 trophies · Daily missions · Group chats · SMS alerts · Club-in-a-box · Built by fishermen, for fishermen.",
+    statRibbon: "TC Coach · Voice logging · Video notes · Live weather · 30 trophies · Daily missions · Group chats · Tournaments & live AOY · Built by fishermen, for fishermen.",
   },
   what: {
     id: "what",
     title: "What makes Trophy Cast different",
     summary:
-      "Every fishing app tracks catches. Trophy Cast runs your whole fishing life — your club, your season, your progress — and learns from every cast.",
+      "Every fishing app tracks catches. Trophy Cast learns from every cast and helps you get better — on your own or with the people you fish with.",
     items: [
-      {
-        emoji: "🏆",
-        title: "Club-in-a-box",
-        description:
-          "Five friends can start a fishing club tomorrow. A 50-member organization can run tournaments, standings, treasury, and meetings from their phones. Both are real — one club already does.",
-      },
       {
         emoji: "🧠",
         title: "It learns how YOU fish",
@@ -73,10 +64,16 @@ export const siteContent = {
           "Log a catch. Tell it what you were thinking, what you changed, what the water looked like. Over time it connects dots you'd miss — your best conditions, your go-to patterns, the adjustments that work for YOU.",
       },
       {
-        emoji: "🤝",
-        title: "Community that gets people outside",
+        emoji: "🎣",
+        title: "Solo anglers welcome",
         description:
-          "Kids, families, and whole clubs — fishing is better together, and almost nobody is building for the next generation of anglers. We are. The point isn't the app. It's getting people on the water.",
+          "You don't need a club to use Trophy Cast. Sign up on your own and get your own TC Coach from day one.",
+      },
+      {
+        emoji: "🤝",
+        title: "Better together",
+        description:
+          "Fishing is better with family and friends. Fish together, share the day, and cheer each other on. The point isn't the app. It's getting people on the water.",
       },
     ],
   },
@@ -118,7 +115,7 @@ export const siteContent = {
       { emoji: "🎯", text: "Daily missions nudge you toward trophies: 'Add a photo (8/10 for 📸 Photo Pro!)' — small actions that build long-term skills." },
       { emoji: "🔥", text: "Fishing streaks and daily coaching check-ins keep you coming back. Log one catch a day and watch the momentum build." },
       { emoji: "🎬", text: "Video notes on the water — record a quick clip when you're on a pattern, build a personal library of techniques tied to real catches." },
-      { emoji: "💬", text: "Group chats for your crew — create public or private groups like 'Jig Fishing Crew' or 'Boaters 2026', share catch photos, and get SMS alerts for tournaments and announcements." },
+      { emoji: "💬", text: "Group chats for your crew — create public or private groups like 'Jig Fishing Crew' or 'Weekend Crew', share catch photos, and get SMS alerts for tournaments and announcements." },
     ],
   },
   coachInsights: {
@@ -131,6 +128,7 @@ export const siteContent = {
       { emoji: "📊", text: "Pre-trip read-outs matched against YOUR history on YOUR water — not someone else's averages." },
       { emoji: "🏆", text: "It knows your trophy progress. Unlock Photo Pro and it celebrates. One catch away from a milestone? It'll remind you." },
       { emoji: "🔒", text: "Your spots never go anywhere — not to the internet, not to other anglers, not to us. Only you see your coaching." },
+      { emoji: "🆓", text: "TC Coach is free during the beta." },
       { emoji: "🤫", text: "How does it work? Beta members find out first." },
     ],
   },
@@ -248,46 +246,66 @@ export const siteContent = {
   },
   clubs: {
     id: "clubs",
-    title: "Run your whole club from your pocket",
+    title: "Fish together — family, friends, and clubs",
     lead:
-      "Registrations in a spreadsheet. Results in a group text. Minutes in someone's inbox. Dues in a shoebox. Trophy Cast replaces all of it — and Denver Bassmasters already runs their entire season this way.",
+      "Trophy Cast is built to help every angler get better, and TC Coach is at the heart of it. Bring the people you fish with. Family and friends can fish together and cheer each other on. You don't need a club — and if you're in one, the club's page in the app is there for info.",
     items: [
       {
+        emoji: "🧠",
+        title: "A coach for everyone",
+        description:
+          "Every angler gets their own TC Coach. It learns from each person's own catches, so a first-timer and a seasoned angler both get help that fits them.",
+      },
+      {
+        emoji: "🤝",
+        title: "Family and friends",
+        description:
+          "Fish with the people you care about. Share the day, celebrate each other's catches, and cheer each other on.",
+      },
+      {
+        emoji: "🏠",
+        title: "Club pages",
+        description:
+          "Clubs have info pages in the app. Want to join a club? You join through the club itself — clubs handle their own membership.",
+      },
+      {
         emoji: "🏆",
-        title: "Tournament lifecycle",
-        description: "Create events, manage registrations, run weigh-ins with photo capture, publish results, and award AOY points — all in one place.",
-      },
-      {
-        emoji: "📈",
-        title: "Live AOY leaderboard",
+        title: "Tournaments & AOY",
         description:
-          "Angler of the Year standings with best-4 scoring, tie-breaking, and multi-day tournament support. Always current, never manual.",
-      },
-      {
-        emoji: "📋",
-        title: "Secretary & board tools",
-        description:
-          "Create and publish meeting agendas and minutes. Board back office with task workspaces, compliance dashboard, and role-specific dashboards for every officer.",
-      },
-      {
-        emoji: "⚙️",
-        title: "Everything else a club needs",
-        description:
-          "Officer dashboard, treasury, announcements, committee chat, group chats, SMS notifications, and member management. No spreadsheets, no group texts.",
+          "Clubs that run tournaments can handle weigh-ins, results, and Angler of the Year standings in Trophy Cast.",
       },
     ],
   },
-  clubInABox: {
-    id: "club-in-a-box",
-    badge: "Founding clubs — 2026 season",
-    title: "Become a Founding Club",
-    description:
-      "We onboard clubs one at a time, personally — roster, schedule, and your first tournament set up with you before the next club comes in. That's why access is limited, and why founding clubs get more than early access.",
-    checklist: [
-      "🤝 Personal onboarding — we set your club up with you, start to finish",
-      "📞 A direct line to the founder while we build around your season",
-      "🏅 Founding-club status: locked founding terms and your club's name on this site",
+  clubsPage: {
+    eyebrow: "Fish together",
+    featuresTitle: "Coach first. Better together.",
+    tournamentsTitle: "Tournaments and AOY, too",
+    tournamentsLead:
+      "Clubs that run tournaments can use Trophy Cast for weigh-ins, results, and Angler of the Year standings. It's a supporting piece — the Coach is the main event.",
+    partners: [
+      {
+        title: "Denver Bassmasters",
+        detail: "A Colorado bass club that runs its tournaments and Angler of the Year standings in Trophy Cast.",
+      },
+      {
+        title: "Tightline Outdoors",
+        detail: "A Colorado guide service and tournament operation that has run tournament events in Trophy Cast.",
+      },
+      {
+        title: "You and your crew",
+        detail: "No club needed. Fish solo, or bring family and friends — everyone gets their own TC Coach.",
+      },
     ],
+    joinNote: "In a club? Club pages in the app are info only. You join a club through the club itself.",
+    ctaTitle: "Want in?",
+    ctaText:
+      "Trophy Cast is in a free beta, and TC Coach is free during the beta. Solo anglers, families, and friends are all welcome.",
+  },
+  coachPage: {
+    ctaText: "TC Coach is free during the beta — and it gets smarter every time you fish.",
+  },
+  anglersPage: {
+    ctaText: "Get free beta access — solo anglers welcome, no club needed.",
   },
   screenshots: {
     id: "screenshots",
@@ -359,19 +377,20 @@ export const siteContent = {
   },
   midCta: {
     message:
-      "Officers: bring your club and we'll set your whole season up with you. Solo anglers: grab a founding spot on the waitlist.",
+      "Fish solo or bring your crew — no club needed. Trophy Cast is in a free beta, and TC Coach is free during the beta.",
   },
   finalCta: {
     id: "waitlist",
-    title: "Get in before everyone else",
+    title: "Get free beta access",
     description:
-      "Trophy Cast is in private beta, onboarding founding clubs and founding anglers now. Club officers get a direct line and personal setup. Solo anglers join the waitlist and hear from us with access details.",
-    message: "Tell us about your club or crew, and we'll get you set up.",
+      "Trophy Cast is in a free beta, and TC Coach is free during the beta. Solo anglers are welcome — no club needed. Fishing with family or friends? Bring them along.",
+    message: "Fishing on your own or with a club? Pick one, and we'll send you beta access details.",
   },
   footer: {
     motto: "Where Every Cast Counts.",
     tagline: "Fish more. Learn faster. Connect deeper.",
-    aiDisclaimer: "Trophy Cast is in private beta and active testing.",
+    aiDisclaimer: "Trophy Cast is in a free beta and active testing.",
+    ageNote: "Trophy Cast is for anglers 13 and older.",
     links: [{ label: "Email", href: "mailto:hello@trophycast.app" }],
   },
 };
