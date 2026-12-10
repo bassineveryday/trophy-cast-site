@@ -1,5 +1,6 @@
 import { Container } from "./Container";
 import { CTAButton } from "./CTAButton";
+import { siteContent } from "@/lib/content";
 
 interface FeaturePageHeroProps {
   eyebrow: string;
@@ -25,7 +26,7 @@ export function FeaturePageHero({ eyebrow, title, description, waitlistHref = "#
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
             <CTAButton
               href={waitlistHref}
-              label="Join the waitlist"
+              label={siteContent.waitlist.primaryCta}
               variant="primary"
               className="w-full max-w-[220px] sm:w-auto sm:max-w-none"
             />

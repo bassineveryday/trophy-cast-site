@@ -89,7 +89,7 @@ export default function CoachPage() {
             Ready to fish with TC Coach?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Join the waitlist — TC Coach gets smarter every time you fish.
+            {siteContent.coachPage.ctaText}
           </p>
           <TCCoachBadge label="Gold sparkle = TC Coach" className="mx-auto" />
           <WaitlistForm waitlist={siteContent.waitlist} message={siteContent.finalCta.message} />

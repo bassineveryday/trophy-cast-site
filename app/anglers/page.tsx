@@ -149,7 +149,7 @@ export default function AnglersPage() {
             Ready to fish smarter?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Join the waitlist — we&apos;re onboarding anglers and clubs now.
+            {siteContent.anglersPage.ctaText}
           </p>
           <WaitlistForm waitlist={siteContent.waitlist} message={siteContent.finalCta.message} />
         </div>

@@ -127,7 +127,7 @@ export function WaitlistForm({ waitlist, message }: WaitlistFormProps) {
           </form>
           {joinAs === "club" && (
             <p className="text-xs text-copyMuted">
-              Club officers: we&apos;ll reach out personally to set your whole season up with you.
+              Club officers: tell us your club&apos;s name and we&apos;ll be in touch.
             </p>
           )}
         </div>
