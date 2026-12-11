@@ -32,7 +32,13 @@ export default function DeleteAccountPage() {
           </div>
 
           <div>
-            <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">How to ask</h2>
+            <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">In the app</h2>
+            <p className="mb-4">
+              Open Trophy Cast, go to Settings, then Account Actions, and tap &ldquo;Delete my
+              account&rdquo;. The app shows what goes and what stays, then asks you to type DELETE
+              to confirm.
+            </p>
+            <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">Without the app</h2>
             <ol className="list-decimal pl-5 space-y-2">
               <li>
                 Email{" "}
@@ -44,9 +50,6 @@ export default function DeleteAccountPage() {
               <li>Use the subject line &ldquo;Delete my Trophy Cast account&rdquo;.</li>
               <li>We reply to confirm it&rsquo;s really you, then delete the account.</li>
             </ol>
-            <p className="mt-3">
-              A delete button inside the app is coming. When it&rsquo;s there, you&rsquo;ll find it in Settings.
-            </p>
           </div>
 
           <div>
