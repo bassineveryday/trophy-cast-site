@@ -1,7 +1,7 @@
 import { DeviceFrame } from "@/components/DeviceFrame";
 import { FeaturePageHero } from "@/components/FeaturePageHero";
 import { Section } from "@/components/Section";
-import { WaitlistForm } from "@/components/WaitlistForm";
+import { SignUpCta } from "@/components/SignUpCta";
 import { siteContent } from "@/lib/content";
 
 export default function AnglersPage() {
@@ -100,7 +100,7 @@ export default function AnglersPage() {
             {[
               "Confidence grows because the same log becomes your season record, not a throwaway note.",
               "Cross-species support lets one angler keep everything in one system instead of splitting by app or spreadsheet.",
-              "Private observations stay private until you decide to share a recap with your club.",
+              "Your notes and spots stay private to you. Nothing is shared unless you choose to share it.",
               "The more consistent your logging gets, the easier your patterns are to trust later.",
             ].map((bullet) => (
               <li key={bullet} className="card-hover rounded-2xl border border-white/5 bg-deepPanel/80 p-4 text-sm text-copyMuted">
@@ -130,7 +130,7 @@ export default function AnglersPage() {
             {[
               { title: "Session recall", description: "Revisit the exact context around strong days without digging through your camera roll." },
               { title: "Species continuity", description: "Keep bass, trout, and walleye entries together while still making them easy to compare." },
-              { title: "Club readiness", description: "Show up with cleaner stats and cleaner recaps when tournament or meeting season ramps up." },
+              { title: "Smarter Coach", description: "Every fish you log gives TC Coach more to work with, so its advice fits you better next trip." },
               { title: "Less friction", description: "Capture once, clean once, and let the season record stay organized the whole way through." },
             ].map((feature) => (
               <div key={feature.title} className="card-hover gold-top-bar rounded-2xl border border-white/5 bg-deepPanel/70 p-4 text-center">
@@ -143,15 +143,15 @@ export default function AnglersPage() {
       </Section>
 
       {/* ── CTA ──────────────────────────────────────────────── */}
-      <Section id="waitlist" variant="accent">
+      <Section id="get-started" variant="accent">
         <div className="space-y-6 text-center">
           <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">
             Ready to fish smarter?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Join the waitlist — we&apos;re onboarding anglers and clubs now.
+            Sign up free — no club needed, and TC Coach is with you from your first fish.
           </p>
-          <WaitlistForm waitlist={siteContent.waitlist} message={siteContent.finalCta.message} />
+          <SignUpCta />
         </div>
       </Section>
     </>

@@ -1,7 +1,7 @@
 import { DeviceFrame } from "@/components/DeviceFrame";
 import { FeaturePageHero } from "@/components/FeaturePageHero";
 import { Section } from "@/components/Section";
-import { WaitlistForm } from "@/components/WaitlistForm";
+import { SignUpCta } from "@/components/SignUpCta";
 import { siteContent } from "@/lib/content";
 
 export default function ClubsPage() {
@@ -17,9 +17,9 @@ export default function ClubsPage() {
       <Section variant="surface">
         <div className="space-y-5">
           <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">
-            Everything your club needs
+            No club needed — and room for yours
           </p>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {siteContent.clubs.items.map((item) => (
               <div
                 key={item.title}
@@ -58,37 +58,16 @@ export default function ClubsPage() {
       </Section>
 
 
-      {/* ── Club-in-a-Box ────────────────────────────────────── */}
-      <Section variant="surface">
-        <div className="mx-auto max-w-2xl space-y-5 text-center">
-          <span className="inline-block rounded-full border border-trophyGold/30 bg-trophyGold/10 px-3 py-1 text-xs font-semibold text-trophyGold">
-            {siteContent.clubInABox.badge}
-          </span>
-          <p className="font-heading text-xl font-bold text-copyLight sm:text-2xl">
-            {siteContent.clubInABox.title}
-          </p>
-          <p className="text-sm text-copyMuted">
-            {siteContent.clubInABox.description}
-          </p>
-          <ul className="mx-auto max-w-md space-y-2 text-left text-sm text-copyMuted">
-            {siteContent.clubInABox.checklist.map((line) => (
-              <li key={line}>{line}</li>
-            ))}
-          </ul>
-        </div>
-      </Section>
-
-
       {/* ── CTA ──────────────────────────────────────────────── */}
-      <Section id="waitlist" variant="accent">
+      <Section id="get-started" variant="accent">
         <div className="space-y-6 text-center">
           <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">
-            Want in?
+            Bring your people
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Real clubs run their whole season on Trophy Cast today. Join the waitlist and we&apos;ll reach out when we&apos;re ready for your crew.
+            Everyone makes their own account and gets their own TC Coach. Then fish together.
           </p>
-          <WaitlistForm waitlist={siteContent.waitlist} message={siteContent.finalCta.message} />
+          <SignUpCta />
         </div>
       </Section>
     </>
