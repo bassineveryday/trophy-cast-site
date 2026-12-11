@@ -67,10 +67,10 @@ export default function Page() {
                 <p className="max-w-2xl text-xl leading-relaxed text-copyMuted">{siteContent.hero.description}</p>
               </div>
               <div className="flex flex-wrap gap-4">
-                <CTAButton href={waitlistHref} label={siteContent.waitlist.primaryCta} variant="primary" />
-                <CTAButton href={siteContent.waitlist.clubHref} label={siteContent.waitlist.clubCta} variant="secondary" />
+                <CTAButton href={siteContent.hero.appHref} label={siteContent.hero.signUpCta} variant="primary" />
+                <CTAButton href={siteContent.hero.appHref} label={siteContent.hero.signInCta} variant="secondary" />
               </div>
-              <div className="grid gap-4 rounded-3xl border border-trophyGold/15 bg-deepPanel/50 p-6 text-sm text-copyMuted backdrop-blur-sm sm:grid-cols-2">
+              <div className="grid gap-4 rounded-3xl border border-trophyGold/15 bg-deepPanel/50 p-6 text-sm text-copyMuted backdrop-blur-sm">
                 {siteContent.hero.highlights.map((highlight) => (
                   <div key={highlight.label} className="space-y-1">
                     <p className="text-xs font-semibold uppercase tracking-[0.45em] text-trophyGold">
