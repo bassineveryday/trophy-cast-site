@@ -8,19 +8,29 @@ export const siteContent = {
       "Trophy Cast exists to get people outside, fishing, and connected — building confidence and community through a sport they love, powered by an app that learns how they fish.",
   },
   seo: {
-    title: "Trophy Cast — Become a Better Angler",
+    title: "Trophy Cast — A Fishing Coach That Learns How You Fish",
     description:
-      "TC Coach learns how you fish and gets smarter every time you go. Log a catch, see your patterns, chase 30 trophies, and fish alongside your people — your club, your family, your crew. Built with real anglers on real water. Where Every Cast Counts.",
+      "TC Coach is your own fishing coach. The more you tell it, the smarter it gets about how you fish. Get a plan for your lake, log a fish in seconds (even from an old photo), and learn what works for you, lake by lake. Free while we're in beta. Where Every Cast Counts.",
   },
+  // Kept so the old WaitlistForm component still type-checks. No page shows
+  // the waitlist any more: sign-up is open in the app itself.
   waitlist: {
     email: "hello@trophycast.app",
     subject: "Trophy Cast Waitlist",
     body: "I would like to join the Trophy Cast waitlist.",
-    primaryCta: "Join the waitlist",
-    secondaryCta: "See what makes it different",
-    secondaryHref: "#clubs",
-    clubCta: "Bring your club",
-    clubHref: "#waitlist",
+    primaryCta: "Sign up free",
+    secondaryCta: "Meet TC Coach",
+    secondaryHref: "/coach",
+  },
+  // Every "get started" button on the site goes to the app's front door,
+  // which shows Sign up first and Sign in right under it.
+  signUp: {
+    appHref: "https://trophy-cast-mvp-v2.vercel.app/",
+    primaryCta: "Sign up free",
+    signInCta: "Sign in",
+    note: "Free while we're in beta. Works in any web browser on your phone or computer. For anglers 13 and older.",
+    questions: "Questions? Email hello@trophycast.app",
+    questionsHref: "mailto:hello@trophycast.app",
   },
   nav: [
     { label: "TC Coach", href: "/coach" },
@@ -32,7 +42,7 @@ export const siteContent = {
     { label: "Trust", href: "/#trust" },
   ],
   hero: {
-    eyebrow: "Now in beta · Meet TC Coach",
+    eyebrow: "Free beta · Meet TC Coach",
     brandEyebrow: "Built on the water",
     title: "Every cast teaches your coach something.",
     description:
@@ -56,7 +66,7 @@ export const siteContent = {
     appHref: "https://trophy-cast-mvp-v2.vercel.app/",
     signUpCta: "Sign up",
     signInCta: "Sign in",
-    statRibbon: "TC Coach voice calls · Bite forecast · One-breath catch logging · Your photo becomes the trophy · 30 trophies · Live tournament standings · Family clubs · Your spots stay yours.",
+    statRibbon: "Talk to TC Coach by voice · Pick up past chats · Bite forecast · Log a fish from an old photo · 30 trophies · Lessons that fit how you fish · Your spots stay yours.",
   },
   what: {
     id: "what",
@@ -77,10 +87,10 @@ export const siteContent = {
           "Your own catch photos become your trophies. Your waters fill in. Your personal bests move. It's the proof that the hours are adding up to something.",
       },
       {
-        emoji: "🤝",
-        title: "Fishing is better with your people",
+        emoji: "🎣",
+        title: "No club needed",
         description:
-          "A family club so a kid can fish 'with' grandpa three states away. A crew of five friends. A 50-member club running a full season. Fishing gets people outside and together — the app is just how you stay connected between trips.",
+          "Sign up on your own and get your own TC Coach from day one. Fish solo, or with family and friends — the point isn't the app, it's getting out on the water.",
       },
     ],
   },
@@ -105,7 +115,7 @@ export const siteContent = {
         emoji: "🏆",
         title: "Unlock & level up",
         description:
-          "Every catch moves you closer to trophies, streaks, and daily missions. See your progress instantly — then come back tomorrow to keep the momentum going.",
+          "Every catch moves you closer to your next trophy and shapes the lessons TC Coach picks for you. See your progress right away — then come back next trip to keep it going.",
       },
     ],
   },
@@ -118,11 +128,12 @@ export const siteContent = {
       { emoji: "🎙️", text: "Voice-first logging — record catches without putting down your rod. Speak naturally and it handles the rest." },
       { emoji: "🌦️", text: "Real-time weather with barometric pressure, moon phases, and conditions scoring — know what the fish know before you hit the water." },
       { emoji: "🗺️", text: "Interactive catch map shows every fish you've logged, colored by species, with GPS pins on the water." },
-      { emoji: "🏆", text: "30 trophies to chase — from Photo Pro to Ten Bass Day. Your own catch photo becomes the trophy, and the room shows you the three you're closest to." },
-      { emoji: "🎯", text: "Daily missions nudge you toward trophies: 'Add a photo (8/10 for 📸 Photo Pro!)' — small actions that build long-term skills." },
+      { emoji: "🏆", text: "30 trophies to chase — from Photo Pro to 10 Bass Day. Your own catch photo becomes the trophy, and the room shows you the three you're closest to." },
+      { emoji: "📚", text: "Lessons picked for how you fish — a bass angler doesn't get buried in trout tips. Short reads you can finish at the ramp." },
+      { emoji: "🕰️", text: "Got old fishing photos? Log them. The catch keeps the photo's date, so last season's fish count too." },
       { emoji: "🌅", text: "A bite forecast on your home screen — one honest verdict on whether today is worth fishing, one reason why, and your best window." },
       { emoji: "🎬", text: "Video notes on the water — record a quick clip when you're on a pattern, build a personal library of techniques tied to real catches." },
-      { emoji: "💬", text: "Group chats for your crew — create public or private groups like 'Jig Fishing Crew' or 'Boaters 2026', share catch photos, and get SMS alerts for tournaments and announcements." },
+      { emoji: "💬", text: "Group chats for your crew — make a group like 'Jig Fishing Crew' or 'Weekend Crew' and share catch photos with the people you fish with." },
     ],
   },
   coachInsights: {
@@ -135,7 +146,8 @@ export const siteContent = {
       { emoji: "📊", text: "Pre-trip read-outs matched against YOUR history on YOUR water — not someone else's averages." },
       { emoji: "🏆", text: "It knows your trophy progress. Unlock Photo Pro and it celebrates. One catch away from a milestone? It'll remind you." },
       { emoji: "🔒", text: "Your spots never go anywhere — not to the internet, not to other anglers, not to us. Only you see your coaching." },
-      { emoji: "🤫", text: "How does it work? Beta members find out first." },
+      { emoji: "🎙️", text: "Talk it out. Type, or call TC Coach and just talk — then pick up any past chat right where you left off." },
+      { emoji: "🗺️", text: "New to a lake? Tell TC Coach your lake and how you like to fish, and it gives you a plan for this time of year — and says so when it doesn't know your water." },
     ],
   },
   gamificationLoop: {
@@ -149,19 +161,19 @@ export const siteContent = {
         emoji: "🏆",
         title: "30 trophies to earn",
         description:
-          "Photo Pro, Ten Bass Day, Lake Specialist, Skunk Proof — each trophy tracks real angling milestones. Earn them through effort, not luck.",
+          "Photo Pro, 10 Bass Day, Lake Specialist, Skunk-Proof — each trophy tracks a real fishing milestone. Earn them through effort, not luck.",
       },
       {
-        emoji: "🎯",
-        title: "Daily missions",
+        emoji: "📚",
+        title: "Lessons that fit you",
         description:
-          "Every day brings a new micro-challenge: log a catch, add a photo, write a reflection. Missions link to your closest trophies so every action counts twice.",
+          "TC Coach picks lessons for the fish you chase and the way you fish. The more you log, the better the picks get.",
       },
       {
         emoji: "🔥",
         title: "Streaks & momentum",
         description:
-          "Log catches on consecutive days and your streak grows. Milestone streaks (7, 14, 30 days) unlock coaching trophies and prove you're putting in the work.",
+          "Keep fishing and logging, and your streak grows. It's proof you're putting in the work.",
       },
       {
         emoji: "📸",
@@ -175,43 +187,32 @@ export const siteContent = {
     id: "clubs",
     title: "Fish with your people",
     lead:
-      "Nobody gets better alone. Start a club with five friends, fish a family club with your kid three states away, or run a full 50-member season — and when your club runs on Trophy Cast, the season runs itself instead of living in a spreadsheet and a group text. Denver Bassmasters already does it this way.",
+      "Trophy Cast is built to help every angler get better, and TC Coach is at the heart of it. You don't need a club. Fish on your own, or bring your family and friends along and cheer each other on. If you're in a club, its page in the app is there for info.",
     items: [
       {
+        emoji: "🧠",
+        title: "A coach for everyone",
+        description:
+          "Every angler gets their own TC Coach. It learns from each person's own catches, so a first-timer and a longtime angler both get help that fits them.",
+      },
+      {
+        emoji: "🤝",
+        title: "Family and friends",
+        description:
+          "Fish with the people you care about. Share the day, celebrate each other's catches, and cheer each other on.",
+      },
+      {
+        emoji: "🏠",
+        title: "Club pages",
+        description:
+          "Clubs have info pages in the app. Want to join a club? You join through the club itself — clubs handle their own membership.",
+      },
+      {
         emoji: "🏆",
-        title: "Tournament lifecycle",
-        description: "Create events, manage registrations, run weigh-ins with photo capture, publish results, and award AOY points — all in one place.",
-      },
-      {
-        emoji: "📈",
-        title: "Live AOY leaderboard",
+        title: "Tournaments & Angler of the Year",
         description:
-          "Angler of the Year standings with best-4 scoring, tie-breaking, and multi-day tournament support. Always current, never manual.",
+          "Clubs that run tournaments can post results and Angler of the Year standings in Trophy Cast, so members see them in one place.",
       },
-      {
-        emoji: "📋",
-        title: "Secretary & board tools",
-        description:
-          "Create and publish meeting agendas and minutes. Board back office with task workspaces, compliance dashboard, and role-specific dashboards for every officer.",
-      },
-      {
-        emoji: "⚙️",
-        title: "Everything else a club needs",
-        description:
-          "Officer dashboard, treasury, announcements, committee chat, group chats, SMS notifications, and member management. No spreadsheets, no group texts.",
-      },
-    ],
-  },
-  clubInABox: {
-    id: "club-in-a-box",
-    badge: "Founding clubs — 2026 season",
-    title: "Become a Founding Club",
-    description:
-      "We onboard clubs one at a time, personally — roster, schedule, and your first tournament set up with you before the next club comes in. That's why access is limited, and why founding clubs get more than early access.",
-    checklist: [
-      "🤝 Personal onboarding — we set your club up with you, start to finish",
-      "📞 A direct line to the founder while we build around your season",
-      "🏅 Founding-club status: locked founding terms and your club's name on this site",
     ],
   },
   screenshots: {
@@ -269,10 +270,10 @@ export const siteContent = {
           "Other fishing apps burn spots — yours never leave your account. Your GPS points, your fishing spots, and your patterns are locked to you. Not other users, not the internet, not us. Nobody.",
       },
       {
-        emoji: "🌍",
-        title: "Community patterns, not your secrets",
+        emoji: "🗑️",
+        title: "Leave any time",
         description:
-          "Regional insights come from anonymized, aggregated data. You might learn that green pumpkin is hot in Colorado this week — but nobody learns where you threw it.",
+          "Delete your account yourself in the app (Settings, then Delete my account), or from trophycast.app/delete-account. Your Coach notes, fish log, and spots are wiped.",
       },
       {
         emoji: "💻",
@@ -284,19 +285,19 @@ export const siteContent = {
   },
   midCta: {
     message:
-      "Anglers: grab a founding spot on the waitlist. Officers: bring your club and we'll set your whole season up with you.",
+      "Fish solo or bring your crew — no club needed. Trophy Cast is free while we're in beta.",
   },
   finalCta: {
-    id: "waitlist",
-    title: "Get in before everyone else",
+    id: "get-started",
+    title: "Start fishing with TC Coach",
     description:
-      "Trophy Cast is in private beta, onboarding founding clubs and founding anglers now. Club officers get a direct line and personal setup. Solo anglers join the waitlist and hear from us with access details.",
-    message: "Tell us about your club or crew, and we'll get you set up.",
+      "Make your account, tell TC Coach your lake and how you like to fish, and log your first fish. It takes a couple of minutes, and it's free while we're in beta.",
   },
   footer: {
     motto: "Where Every Cast Counts.",
     tagline: "Fish more. Learn faster. Connect deeper.",
-    aiDisclaimer: "Trophy Cast is in private beta and active testing.",
+    aiDisclaimer: "Trophy Cast is in a free beta and active testing.",
+    ageNote: "Trophy Cast is for anglers 13 and older.",
     links: [
       { label: "TC Coach", href: "/coach" },
       { label: "For anglers", href: "/anglers" },
@@ -304,6 +305,7 @@ export const siteContent = {
       { label: "Privacy", href: "/privacy" },
       { label: "Terms", href: "/terms" },
       { label: "SMS consent", href: "/sms-consent" },
+      { label: "Delete account", href: "/delete-account" },
       { label: "Email", href: "mailto:hello@trophycast.app" },
     ],
   },
