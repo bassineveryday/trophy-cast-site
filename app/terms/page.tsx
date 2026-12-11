@@ -72,7 +72,7 @@ export default function TermsPage() {
                     "We will protect your data with the same diligence as a production service.",
                     "We will notify you before any significant data migration or reset.",
                     "We will never sell or share your personal information with third parties.",
-                    "Beta access is free. We will give reasonable advance notice before introducing paid tiers.",
+                    "Trophy Cast stays free to use. TC Coach Plus is an optional paid plan (see section 4). We will never move a feature you use for free today behind a paid plan without at least 30 days' notice.",
                   ].map((item, i) => (
                     <li key={i} className="flex gap-2">
                       <Check className="text-trophyGold shrink-0 mt-0.5 h-4 w-4" strokeWidth={2.4} />
@@ -136,10 +136,61 @@ export default function TermsPage() {
             </ul>
           </div>
 
+          {/* TC Coach Plus (paid plan) */}
+          <div>
+            <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
+              4. TC Coach Plus (Paid Plan)
+            </h2>
+            <ul className="space-y-3">
+              <li>
+                <strong className="text-copyLight">What it is.</strong> Trophy Cast is free. TC Coach Plus is an optional paid plan. Today it gives you 100 TC Coach chats a day instead of 30. Everything else in Trophy Cast stays free. We only list perks that already work.
+              </li>
+              <li>
+                <strong className="text-copyLight">Who can buy it.</strong> You must be 18 or older. If we learn someone under 18 bought it, we cancel it and refund every payment.
+              </li>
+              <li>
+                <strong className="text-copyLight">Price.</strong> $4.99 a month, in US dollars. You see the price and the renewal terms before you pay.
+              </li>
+              <li>
+                <strong className="text-copyLight">It renews by itself.</strong> Your plan renews every month on the same day you started, and your card is charged $4.99 each time, until you cancel.
+              </li>
+              <li>
+                <strong className="text-copyLight">How to cancel.</strong> Open Trophy Cast on the web, go to Settings &rarr; Your Plan &rarr; Manage or cancel, and tap Cancel plan. You can also email hello@trophycast.app from the email on your account and we will cancel it for you. You never have to call anyone.
+              </li>
+              <li>
+                <strong className="text-copyLight">What happens when you cancel.</strong> You are not charged again. You keep TC Coach Plus until the end of the month you already paid for. Then your account goes back to Free. Your catches, photos, lessons, and TC Coach history stay right where they are. Nothing is deleted because you cancel.
+              </li>
+              <li>
+                <strong className="text-copyLight">Refunds.</strong> If you are charged by mistake (charged twice, or charged after you cancelled), we refund it in full. For your first payment, if you ask within 7 days, we refund it in full and end the plan. After that, we don&apos;t give refunds for part of a month; you keep the plan until the month ends. To ask, email hello@trophycast.app from the email on your account. Refunds go back to the card you paid with.
+              </li>
+              <li>
+                <strong className="text-copyLight">If a payment fails.</strong> We keep your plan on while our payment company tries your card again for a short time. If it still fails, your plan ends and you go back to Free. You can update your card in Settings &rarr; Your Plan.
+              </li>
+              <li>
+                <strong className="text-copyLight">If you delete your account.</strong> Deleting your account cancels TC Coach Plus right away, and you will not be charged again. We don&apos;t refund the rest of that month.
+              </li>
+              <li>
+                <strong className="text-copyLight">Price changes.</strong> If the price ever changes, we email you at least 30 days before your next charge at the new price. You can cancel before then and never pay the new price.
+              </li>
+              <li>
+                <strong className="text-copyLight">Who handles payments.</strong> Stripe handles all card payments. We never see or store your full card number.
+              </li>
+              <li>
+                <strong className="text-copyLight">Phone apps.</strong> Right now you can only buy TC Coach Plus on the web. If you have it, it works in the phone app too.
+              </li>
+              <li>
+                <strong className="text-copyLight">A yearly reminder.</strong> Once a year we email you to remind you that your plan renews, what it costs, and how to cancel.
+              </li>
+              <li>
+                <strong className="text-copyLight">Tournament fees are separate.</strong> Paying a club or tournament entry fee is not part of TC Coach Plus, and TC Coach Plus does not pay any entry fee.
+              </li>
+            </ul>
+          </div>
+
           {/* Data Ownership */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              4. Data Ownership
+              5. Data Ownership
             </h2>
             <p className="mb-4">
               <strong className="text-copyLight">You own your catch data.</strong> The fish you log,
@@ -170,7 +221,7 @@ export default function TermsPage() {
           {/* Acceptable Use */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              5. Acceptable Use
+              6. Acceptable Use
             </h2>
             <p className="mb-3">You agree not to:</p>
             <ul className="space-y-2">
@@ -198,7 +249,7 @@ export default function TermsPage() {
           {/* SMS */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              6. SMS Notifications
+              7. SMS Notifications
             </h2>
             <p className="mb-3">
               The Trophy Cast SMS Notifications program sends transactional club-management alerts to
@@ -253,7 +304,7 @@ export default function TermsPage() {
           {/* TC Coach / AI */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              7. TC Coach &amp; Fishing Advice Disclaimer
+              8. TC Coach &amp; Fishing Advice Disclaimer
             </h2>
             <p>
               TC Coach recommendations are provided for educational and informational purposes only.
@@ -281,7 +332,7 @@ export default function TermsPage() {
           {/* IP */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              8. Intellectual Property
+              9. Intellectual Property
             </h2>
             <p>
               The Trophy Cast name, TC Coach brand, logo, app design, and all original content
@@ -290,14 +341,14 @@ export default function TermsPage() {
             </p>
             <p className="mt-3">
               Your fishing photos, catch notes, and personal data remain yours. You grant us only
-              the limited license described in Section 4.
+              the limited license described in Section 5.
             </p>
           </div>
 
           {/* Service Availability */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              9. Service Availability
+              10. Service Availability
             </h2>
             <p>
               We aim for high availability but make no guarantees during beta. We reserve the right
@@ -309,7 +360,7 @@ export default function TermsPage() {
           {/* Liability */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              10. Limitation of Liability
+              11. Limitation of Liability
             </h2>
             <p>
               To the maximum extent permitted by law, Trophy Cast, Inc. shall not be liable for any
@@ -318,15 +369,14 @@ export default function TermsPage() {
             </p>
             <p className="mt-3">
               Our total liability to you for any claim arising from the use of the Service shall not
-              exceed the amount you paid for the Service in the preceding 12 months (currently $0
-              during beta).
+              exceed the amount you paid for the Service in the preceding 12 months (this is $0 if you have not bought TC Coach Plus).
             </p>
           </div>
 
           {/* Governing Law */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              11. Governing Law
+              12. Governing Law
             </h2>
             <p>
               These Terms are governed by the laws of the State of Colorado, without regard to
@@ -337,7 +387,7 @@ export default function TermsPage() {
           {/* Changes */}
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">
-              12. Changes to These Terms
+              13. Changes to These Terms
             </h2>
             <p>
               We will update these Terms as Trophy Cast evolves, especially as we exit beta.
@@ -349,7 +399,7 @@ export default function TermsPage() {
 
           {/* Contact */}
           <div>
-            <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">13. Contact</h2>
+            <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">14. Contact</h2>
             <p>
               Questions about these Terms? Contact us at{" "}
               <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">

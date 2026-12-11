@@ -117,6 +117,15 @@ export default function PrivacyPage() {
                 </p>
               </div>
               <div>
+                <p className="font-semibold text-copyLight mb-1">If You Buy TC Coach Plus</p>
+                <p>
+                  Your plan status (active, ending, or ended), your renewal date, and Stripe&rsquo;s
+                  customer and plan numbers for you. Stripe collects your name, email, card, and
+                  billing ZIP code on its own payment page. We never see or store your full card
+                  number.
+                </p>
+              </div>
+              <div>
                 <p className="font-semibold text-copyLight mb-1">Catch Data</p>
                 <p>
                   Species, weight, GPS location, lure, technique, water conditions, photos, and
@@ -272,6 +281,10 @@ export default function PrivacyPage() {
                   not just on a form. We do not knowingly collect personal information from anyone
                   under 13. If we learn that we have, we delete it.
                 </p>
+                <p className="mt-2">
+                  TC Coach Plus, our paid plan, is for adults 18 and up. Anglers under 18 can&rsquo;t
+                  buy it and keep free TC Coach.
+                </p>
               </li>
               <li>
                 <p className="font-semibold text-copyLight mb-1">
@@ -366,6 +379,13 @@ export default function PrivacyPage() {
                 retained. We may also keep information we are legally required to keep.
               </li>
               <li>
+                <strong className="text-copyLight">Payment records</strong> — if you cancel TC
+                Coach Plus, nothing else in your account changes. We keep a record that you had the
+                plan. Stripe and we keep payment records (dates and amounts, never your full card
+                number) for as long as tax and banking laws require, even after you delete your
+                account.
+              </li>
+              <li>
                 <strong className="text-copyLight">Backups</strong> — deleted data may persist in
                 encrypted backups for a short period before those backups age out.
               </li>
@@ -433,7 +453,8 @@ export default function PrivacyPage() {
                     hello@trophycast.app
                   </a>{" "}
                   from the email on your account. We act on deletion requests as soon as we verify
-                  them, and complete deletion within 30 days.
+                  them, and complete deletion within 30 days. Deleting your account also cancels
+                  TC Coach Plus, so you are not charged again.
                 </span>
               </li>
               <li className="flex gap-2">
@@ -496,6 +517,11 @@ export default function PrivacyPage() {
                 <strong className="text-copyLight">Cloudinary</strong> — stores and delivers your
                 catch photos and videos. Media is served through expiring signed links, not public
                 URLs (cloudinary.com)
+              </li>
+              <li>
+                <strong className="text-copyLight">Stripe</strong> — handles card payments for TC
+                Coach Plus and for tournament entry fees (stripe.com). Stripe keeps payment records
+                for as long as the law requires.
               </li>
               <li>
                 <strong className="text-copyLight">Resend</strong> — delivers transactional email
