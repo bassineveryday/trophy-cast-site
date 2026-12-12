@@ -16,7 +16,7 @@ export function Footer({ motto, tagline, aiDisclaimer, links }: FooterProps) {
           {tagline && <p className="text-sm text-trophyGold">{tagline}</p>}
           <p className="text-xs text-copyMuted">{aiDisclaimer}</p>
         </div>
-        <div className="flex gap-4">
+        <div className="flex flex-wrap gap-x-4 gap-y-2">
           {links.map((link) => (
             <Link key={link.href} href={link.href} className="transition hover:text-copyLight">
               {link.label}

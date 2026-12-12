@@ -33,25 +33,25 @@ export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
         </Link>
 
         <button
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-copyLight sm:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-copyLight lg:hidden"
           onClick={() => setOpen((prev) => !prev)}
           aria-label="Toggle navigation"
         >
           <span className="text-lg">{open ? "\u2715" : "\u2630"}</span>
         </button>
 
-        <div className="hidden items-center gap-8 text-sm text-copyMuted sm:flex">
+        <div className="hidden items-center gap-6 whitespace-nowrap text-sm text-copyMuted lg:flex">
           {navItems.map((item) => (
             <Link key={item.href} href={item.href} className="transition hover:text-copyLight">
               {item.label}
             </Link>
           ))}
-          <CTAButton href={waitlistCta.href} label={waitlistCta.label} variant="primary" />
+          <CTAButton href={waitlistCta.href} label={waitlistCta.label} variant="primary" className="whitespace-nowrap !px-6 !py-2.5 !text-base" />
         </div>
       </nav>
 
       {open && (
-        <div className="border-t border-white/5 bg-midnight/90 px-6 py-4 sm:hidden">
+        <div className="border-t border-white/5 bg-midnight/90 px-6 py-4 lg:hidden">
           <div className="flex flex-col gap-4 text-sm text-copyMuted">
             {navItems.map((item) => (
               <Link
