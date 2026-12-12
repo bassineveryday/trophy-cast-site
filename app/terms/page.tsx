@@ -22,7 +22,7 @@ export default function TermsPage() {
               Terms of Service
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> September 9, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 11, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -61,8 +61,8 @@ export default function TermsPage() {
               2. Beta Program
             </h2>
             <p className="mb-4">
-              Trophy Cast is currently in private beta. Beta access is by invitation only, currently
-              limited to fishing club members and early adopters.
+              Trophy Cast is currently in a free beta, open to anyone 13 or older, with or without a
+              fishing club.
             </p>
             <div className="space-y-4">
               <div>
@@ -156,7 +156,7 @@ export default function TermsPage() {
                 never identifies you individually.
               </li>
               <li>
-                If you delete your account, we act on it as soon as we verify the request and complete deletion within 30 days, as described in our Privacy Policy. Anonymized
+                You can delete your account in the app (Settings, then Account Actions, then &ldquo;Delete my account&rdquo;) or by email. If you delete your account, we act on it as soon as we verify the request and complete deletion within 30 days, as described in our Privacy Policy. Anonymized
                 aggregate contributions may remain in aggregate models but cannot be traced back to
                 you.
               </li>
