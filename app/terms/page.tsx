@@ -26,8 +26,8 @@ export default function TermsPage() {
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
-              <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                hello@trophycast.app
+              <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                cast@trophycast.app
               </a>
             </p>
             <div className="mt-4 border-l-2 border-trophyGold/40 pl-4 italic">
@@ -86,7 +86,7 @@ export default function TermsPage() {
                 <ul className="space-y-2">
                   {[
                     "Please don't publicly share screenshots of unreleased features. We're building in the open with our early community — but things change quickly and out-of-context previews can mislead.",
-                    "If you find a bug or security issue, please report it to hello@trophycast.app rather than exploiting it or sharing it publicly.",
+                    "If you find a bug or security issue, please report it to cast@trophycast.app rather than exploiting it or sharing it publicly.",
                     "Don't share your login credentials or beta access link with others.",
                     "Understand that features may change, be removed, or be redesigned during beta. Your feedback helps — we read every message.",
                   ].map((item, i) => (
@@ -128,8 +128,8 @@ export default function TermsPage() {
               </li>
               <li>
                 Notify us immediately at{" "}
-                <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                  hello@trophycast.app
+                <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                  cast@trophycast.app
                 </a>{" "}
                 if you believe your account has been compromised.
               </li>
@@ -231,8 +231,8 @@ export default function TermsPage() {
                 To opt out, toggle SMS Notifications off in Settings → Trust Center, or reply{" "}
                 <strong className="text-copyLight">STOP</strong> to any Trophy Cast message. For
                 support, reply <strong className="text-copyLight">HELP</strong> or contact{" "}
-                <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                  hello@trophycast.app
+                <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                  cast@trophycast.app
                 </a>
                 .
               </p>
@@ -352,8 +352,8 @@ export default function TermsPage() {
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">13. Contact</h2>
             <p>
               Questions about these Terms? Contact us at{" "}
-              <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                hello@trophycast.app
+              <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                cast@trophycast.app
               </a>
               .
             </p>

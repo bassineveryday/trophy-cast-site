@@ -17,7 +17,7 @@ const DBM_LOGO = '/dbm-logo-transparent.png';
 const CATCH_RATE_LOGO = '/tlo-logo.jpg';
 const HIGH_SCHOOL_LOGO = '/FRBC%20Logo.png';
 const CONTACT_NAME = 'Tai Hunt';
-const CONTACT_EMAIL = 'tai@trophycast.app';
+const CONTACT_EMAIL = 'cast@trophycast.app';
 
 const STEPS = [
   {
