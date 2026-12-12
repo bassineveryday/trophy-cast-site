@@ -501,6 +501,15 @@ export default function PrivacyPage() {
                 <strong className="text-copyLight">Resend</strong> — delivers transactional email
                 such as club announcements, weekly updates, and account notices (resend.com)
               </li>
+              <li>
+                <strong className="text-copyLight">Sentry</strong> — crash and error reports so we
+                can fix bugs: what broke, the device type and app version, and your account id
+                (sentry.io)
+              </li>
+              <li>
+                <strong className="text-copyLight">Stripe</strong> — takes card payments for
+                tournament tickets. Your card number goes to Stripe, never to us (stripe.com)
+              </li>
             </ul>
             <p className="mt-3 text-xs text-copyMuted">
               These providers process data on our behalf and are not permitted to use it for their

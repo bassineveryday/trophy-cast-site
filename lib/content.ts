@@ -10,7 +10,7 @@ export const siteContent = {
   seo: {
     title: "Trophy Cast — Become a Better Angler",
     description:
-      "TC Coach learns how you fish and gets smarter every time you go. Log a catch, see your patterns, chase 19 trophies, and fish alongside your people — your club, your family, your crew. Built with real anglers on real water. Where Every Cast Counts.",
+      "TC Coach learns how you fish and gets smarter every time you go. Log a catch, see your patterns, chase 30 trophies, and fish alongside your people — your club, your family, your crew. Built with real anglers on real water. Where Every Cast Counts.",
   },
   waitlist: {
     email: "hello@trophycast.app",
@@ -32,26 +32,31 @@ export const siteContent = {
     { label: "Trust", href: "/#trust" },
   ],
   hero: {
-    eyebrow: "Private beta · Founding anglers & clubs",
+    eyebrow: "Now in beta · Meet TC Coach",
     brandEyebrow: "Built on the water",
     title: "Every cast teaches your coach something.",
     description:
-      "TC Coach learns how YOU fish — your water, your patterns, the adjustments that actually work for you — and gets smarter every time you go. Log a fish in one breath, watch your own game come into focus, and fish it alongside your people.",
+      "TC Coach is your own fishing coach. The more you tell it, the smarter it gets about how you fish — your water, your patterns, the adjustments that actually work for you.",
     highlights: [
       {
-        label: "A coach in your corner",
-        value: "Every catch you log teaches TC Coach something about how YOU fish. It doesn't hand you generic tips — it shows you your own patterns and helps you fish them better.",
+        label: "A plan for your lake",
+        value: "Tell TC Coach your lake and how you like to fish. It gives you a plan for this time of year — and says so when it doesn't know your water.",
       },
       {
-        label: "Proof you're getting better",
-        value: "Your catches become your record: 19 trophies to chase, your personal bests, your best conditions, and a home water that fills in as you fish it.",
+        label: "Log a fish in seconds",
+        value: "Snap it, or pick an old photo. The catch keeps the photo's date, so past trips count too.",
       },
       {
-        label: "You don't fish alone",
-        value: "Start a club with five friends, fish a family club with your kid three states away, or run a full season with 50 members. Same app, whoever your people are.",
+        label: "Learn what works for you",
+        value: "Your catches become your record: your best lures, conditions and lakes — lake by lake — plus 30 trophies to chase.",
       },
     ],
-    statRibbon: "TC Coach voice calls · Bite forecast · One-breath catch logging · Your photo becomes the trophy · 19 trophies · Live tournament standings · Family clubs · Your spots stay yours.",
+    // The app itself (trophycast.app is this marketing site). Its first
+    // screen has Sign up first and Sign in right under it.
+    appHref: "https://trophy-cast-mvp-v2.vercel.app/",
+    signUpCta: "Sign up",
+    signInCta: "Sign in",
+    statRibbon: "TC Coach voice calls · Bite forecast · One-breath catch logging · Your photo becomes the trophy · 30 trophies · Live tournament standings · Family clubs · Your spots stay yours.",
   },
   what: {
     id: "what",
@@ -113,7 +118,7 @@ export const siteContent = {
       { emoji: "🎙️", text: "Voice-first logging — record catches without putting down your rod. Speak naturally and it handles the rest." },
       { emoji: "🌦️", text: "Real-time weather with barometric pressure, moon phases, and conditions scoring — know what the fish know before you hit the water." },
       { emoji: "🗺️", text: "Interactive catch map shows every fish you've logged, colored by species, with GPS pins on the water." },
-      { emoji: "🏆", text: "19 trophies to chase — from Photo Pro to Ten Bass Day. Your own catch photo becomes the trophy, and the room shows you the three you're closest to." },
+      { emoji: "🏆", text: "30 trophies to chase — from Photo Pro to Ten Bass Day. Your own catch photo becomes the trophy, and the room shows you the three you're closest to." },
       { emoji: "🎯", text: "Daily missions nudge you toward trophies: 'Add a photo (8/10 for 📸 Photo Pro!)' — small actions that build long-term skills." },
       { emoji: "🌅", text: "A bite forecast on your home screen — one honest verdict on whether today is worth fishing, one reason why, and your best window." },
       { emoji: "🎬", text: "Video notes on the water — record a quick clip when you're on a pattern, build a personal library of techniques tied to real catches." },
