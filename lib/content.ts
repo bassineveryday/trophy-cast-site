@@ -13,7 +13,7 @@ export const siteContent = {
       "TC Coach learns how you fish and gets smarter every time you go. Log a catch, see your patterns, chase 30 trophies, and fish alongside your people — your club, your family, your crew. Built with real anglers on real water. Where Every Cast Counts.",
   },
   waitlist: {
-    email: "hello@trophycast.app",
+    email: "cast@trophycast.app",
     subject: "Trophy Cast Waitlist",
     body: "I would like to join the Trophy Cast waitlist.",
     primaryCta: "Join the waitlist",
@@ -304,7 +304,7 @@ export const siteContent = {
       { label: "Privacy", href: "/privacy" },
       { label: "Terms", href: "/terms" },
       { label: "SMS consent", href: "/sms-consent" },
-      { label: "Email", href: "mailto:hello@trophycast.app" },
+      { label: "Email", href: "mailto:cast@trophycast.app" },
     ],
   },
 };

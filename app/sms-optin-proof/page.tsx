@@ -168,8 +168,8 @@ export default function SmsOptinProofPage() {
           </li>
           <li>
             <strong className="text-white">Support:</strong> Reply HELP or email{" "}
-            <a href="mailto:hello@trophycast.app" className="text-[#C9A646] underline">
-              hello@trophycast.app
+            <a href="mailto:cast@trophycast.app" className="text-[#C9A646] underline">
+              cast@trophycast.app
             </a>
           </li>
         </ul>
