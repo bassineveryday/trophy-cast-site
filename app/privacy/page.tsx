@@ -283,8 +283,9 @@ export default function PrivacyPage() {
                   angler can turn them on in Settings, under &ldquo;Your choices&rdquo;: streaks and
                   goals (features meant to keep you coming back), and saving exact spots (phone GPS,
                   photo GPS, and map pins). While exact spots are on, the app shows a &ldquo;Location
-                  on&rdquo; sign the whole time. Alerts for anglers under 18 start off, except
-                  messages. Text messages and club-wide broadcasts go to adults only. Until an angler
+                  on&rdquo; sign the whole time. Texts, phone alerts, and welcome or club emails go to adults
+                  only. Sign-in emails, like a password reset, go to everyone. Anglers under 18 see their
+                  messages inside the app. Until an angler
                   confirms their age, age-dependent features stay switched off. TC Coach does not
                   search the web for anglers under 18.
                 </p>
