@@ -285,7 +285,8 @@ export default function PrivacyPage() {
                   photo GPS, and map pins). While exact spots are on, the app shows a &ldquo;Location
                   on&rdquo; sign the whole time. Alerts for anglers under 18 start off, except
                   messages. Text messages and club-wide broadcasts go to adults only. Until an angler
-                  confirms their age, age-dependent features stay switched off.
+                  confirms their age, age-dependent features stay switched off. TC Coach does not
+                  search the web for anglers under 18.
                 </p>
               </li>
               <li>
@@ -428,7 +429,8 @@ export default function PrivacyPage() {
                 <span className="text-trophyGold shrink-0 mt-0.5">→</span>
                 <span>
                   <strong className="text-copyLight">Delete</strong> your account and all associated
-                  data. Email{" "}
+                  data. In the app, go to Settings, then Account Actions, and tap &ldquo;Delete my
+                  account&rdquo;. Or email{" "}
                   <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
                     hello@trophycast.app
                   </a>{" "}
@@ -478,8 +480,10 @@ export default function PrivacyPage() {
               <li>
                 <strong className="text-copyLight">Anthropic (Claude)</strong> — writes most TC
                 Coach chat replies. When a question needs current public facts (like rules or
-                conditions), TC Coach may search the web through Anthropic; it only does that when
-                none of your private data is in the question.
+                conditions), TC Coach may search the web through Anthropic for anglers 18 and
+                older. The search words are public facts only (a lake, a fish, a rule); your name,
+                catches, spots, and anything else you told TC Coach are never put in a search.
+                TC Coach never searches the web for anglers under 18.
               </li>
               <li>
                 <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — writes some

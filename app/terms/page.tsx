@@ -156,7 +156,7 @@ export default function TermsPage() {
                 never identifies you individually.
               </li>
               <li>
-                If you delete your account, we act on it as soon as we verify the request and complete deletion within 30 days, as described in our Privacy Policy. Anonymized
+                You can delete your account in the app (Settings, then Account Actions, then &ldquo;Delete my account&rdquo;) or by email. If you delete your account, we act on it as soon as we verify the request and complete deletion within 30 days, as described in our Privacy Policy. Anonymized
                 aggregate contributions may remain in aggregate models but cannot be traced back to
                 you.
               </li>
