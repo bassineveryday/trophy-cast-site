@@ -7,6 +7,7 @@ import { Section } from "@/components/Section";
 import { SignUpCta } from "@/components/SignUpCta";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { siteContent } from "@/lib/content";
+import { signUpHref } from "@/lib/appLinks";
 import { TC_LOGOS } from "@/lib/brandAssets";
 
 export default function Page() {
@@ -66,7 +67,7 @@ export default function Page() {
                 <p className="max-w-2xl text-xl leading-relaxed text-copyMuted">{siteContent.hero.description}</p>
               </div>
               <div className="flex flex-wrap gap-4">
-                <CTAButton href={siteContent.hero.appHref} label={siteContent.hero.signUpCta} variant="primary" />
+                <CTAButton href={signUpHref("site-hero")} label={siteContent.hero.signUpCta} variant="primary" />
                 <CTAButton href={siteContent.hero.appHref} label={siteContent.hero.signInCta} variant="secondary" />
               </div>
               <div className="grid gap-4 rounded-3xl border border-trophyGold/15 bg-deepPanel/50 p-6 text-sm text-copyMuted backdrop-blur-sm">
