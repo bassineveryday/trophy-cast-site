@@ -21,6 +21,40 @@
           "value": "public, max-age=86400"
         }
       ]
+    },
+    {
+      "source": "/br-test/(.*).js.br",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/javascript; charset=utf-8"
+        },
+        {
+          "key": "Content-Encoding",
+          "value": "br"
+        },
+        {
+          "key": "Vary",
+          "value": "Accept-Encoding"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/br-test/r.js",
+      "has": [
+        {
+          "type": "header",
+          "key": "accept-encoding",
+          "value": "(?<e>.*br.*)"
+        }
+      ],
+      "destination": "/br-test/pre.js.br"
+    },
+    {
+      "source": "/br-test/r.js",
+      "destination": "/br-test/plain.js"
     }
   ]
 }
