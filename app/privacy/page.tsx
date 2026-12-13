@@ -394,8 +394,8 @@ export default function PrivacyPage() {
               Beta Program
             </h2>
             <p>
-              Trophy Cast is currently in a free beta, open to anyone 13 or older, with or without a
-              fishing club. We protect your data with the same
+              Trophy Cast is currently in a free private beta for anglers 13 or older, with or without a
+              fishing club. It is not open to the public yet: new anglers can join the waitlist on this site. We protect your data with the same
               standards as a production service. In rare cases where data maintenance requires
               migration or reset, we will provide advance notice.
             </p>
