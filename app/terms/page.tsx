@@ -62,7 +62,7 @@ export default function TermsPage() {
             </h2>
             <p className="mb-4">
               Trophy Cast is currently in a free private beta for anglers 13 or older, with or without a
-              fishing club. It is not open to the public yet: new anglers can join the waitlist on this site.
+              fishing club. It is not open to the public yet; new anglers can join the waitlist on this site.
             </p>
             <div className="space-y-4">
               <div>
