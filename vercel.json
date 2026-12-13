@@ -23,7 +23,7 @@
       ]
     },
     {
-      "source": "/br-test/(.*).js.br",
+      "source": "/br-test/(pre\\.js\\.br|inplace\\.js|exec\\.js)",
       "headers": [
         {
           "key": "Content-Type",
@@ -32,29 +32,8 @@
         {
           "key": "Content-Encoding",
           "value": "br"
-        },
-        {
-          "key": "Vary",
-          "value": "Accept-Encoding"
         }
       ]
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/br-test/r.js",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept-encoding",
-          "value": "(?<e>.*br.*)"
-        }
-      ],
-      "destination": "/br-test/pre.js.br"
-    },
-    {
-      "source": "/br-test/r.js",
-      "destination": "/br-test/plain.js"
     }
   ]
 }
