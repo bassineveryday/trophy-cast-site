@@ -7,7 +7,7 @@ import { siteContent } from "@/lib/content";
 export const metadata = {
   title: "Join Trophy Cast",
   description:
-    "Sign up for Trophy Cast, free while in beta. TC Coach learns how you fish and gets smarter every time you go.",
+    "Join the Trophy Cast waitlist. TC Coach learns how you fish and gets smarter every time you go.",
 };
 
 /**
@@ -42,27 +42,21 @@ export default function JoinPage() {
               Join Trophy Cast
             </h1>
             <p className="mx-auto max-w-xl text-lg leading-relaxed text-copyMuted">
-              TC Coach learns how you fish and gets smarter every time you go out. Free while
-              we&apos;re in beta. Works in any web browser on your phone or computer.
+              TC Coach learns how you fish and gets smarter every time you go out. We&apos;re in
+              beta and not open to the public yet. Join the waitlist and we&apos;ll email you
+              when it&apos;s your turn.
             </p>
           </div>
 
           <div className="flex flex-wrap justify-center gap-4">
-            {/* Every flyer QR code lands here, so these go straight into the app
-                (sign-up is open there). The old "/#waitlist" button pointed at a
-                waitlist that no longer matches the app (break-test 2026-12-12). */}
-            <a
-              href={siteContent.hero.appHref}
+            {/* Every flyer QR code lands here. The app is not open to the public
+                yet (Tai, 2026-12-13), so this joins the waitlist. */}
+            <Link
+              href="/#waitlist"
               className="rounded-full bg-trophyGold px-8 py-3 font-heading text-sm font-bold uppercase tracking-[0.12em] text-midnight shadow-glow transition hover:brightness-110"
             >
-              {siteContent.hero.signUpCta}
-            </a>
-            <a
-              href={siteContent.hero.appHref}
-              className="rounded-full border border-trophyGold/40 px-8 py-3 font-heading text-sm font-bold uppercase tracking-[0.12em] text-trophyGold transition hover:bg-trophyGold/10"
-            >
-              {siteContent.hero.signInCta}
-            </a>
+              {siteContent.waitlist.primaryCta}
+            </Link>
             <Link
               href="/coach"
               className="basis-full font-heading text-sm font-bold uppercase tracking-[0.12em] text-copyMuted underline underline-offset-4 transition hover:text-trophyGold"

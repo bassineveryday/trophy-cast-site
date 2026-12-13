@@ -24,7 +24,7 @@ export function FeaturePageHero({ eyebrow, title, description }: FeaturePageHero
           </p>
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
             <CTAButton
-              href={siteContent.signUp.appHref}
+              href="#waitlist"
               label={siteContent.signUp.primaryCta}
               variant="primary"
               className="w-full max-w-[220px] sm:w-auto sm:max-w-none"

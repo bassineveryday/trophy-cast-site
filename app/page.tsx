@@ -7,7 +7,6 @@ import { Section } from "@/components/Section";
 import { SignUpCta } from "@/components/SignUpCta";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { siteContent } from "@/lib/content";
-import { signUpHref } from "@/lib/appLinks";
 import { TC_LOGOS } from "@/lib/brandAssets";
 
 export default function Page() {
@@ -67,8 +66,8 @@ export default function Page() {
                 <p className="max-w-2xl text-xl leading-relaxed text-copyMuted">{siteContent.hero.description}</p>
               </div>
               <div className="flex flex-wrap gap-4">
-                <CTAButton href={signUpHref("site-hero")} label={siteContent.hero.signUpCta} variant="primary" />
-                <CTAButton href={siteContent.hero.appHref} label={siteContent.hero.signInCta} variant="secondary" />
+                <CTAButton href={siteContent.signUp.waitlistHref} label={siteContent.signUp.primaryCta} variant="primary" />
+                <CTAButton href={siteContent.waitlist.secondaryHref} label={siteContent.waitlist.secondaryCta} variant="secondary" />
               </div>
               <div className="grid gap-4 rounded-3xl border border-trophyGold/15 bg-deepPanel/50 p-6 text-sm text-copyMuted backdrop-blur-sm">
                 {siteContent.hero.highlights.map((highlight) => (
@@ -184,7 +183,7 @@ export default function Page() {
             ))}
           </div>
           <div className="text-center">
-            <CTAButton href={siteContent.signUp.appHref} label={siteContent.signUp.primaryCta} variant="primary" />
+            <CTAButton href={siteContent.signUp.waitlistHref} label={siteContent.signUp.primaryCta} variant="primary" />
           </div>
         </div>
       </Section>
@@ -239,7 +238,7 @@ export default function Page() {
           <div className="rounded-3xl border border-trophyGold/15 bg-liftedPanel/50 p-8 shadow-glow sm:flex sm:items-center sm:justify-between">
             <p className="text-base text-copyMuted sm:max-w-xl">{siteContent.midCta.message}</p>
             <div className="mt-4 flex flex-col gap-3 sm:mt-0 sm:flex-row">
-              <CTAButton href={siteContent.signUp.appHref} label={siteContent.signUp.primaryCta} variant="primary" className="w-full sm:w-auto" />
+              <CTAButton href={siteContent.signUp.waitlistHref} label={siteContent.signUp.primaryCta} variant="primary" className="w-full sm:w-auto" />
             </div>
           </div>
         </div>

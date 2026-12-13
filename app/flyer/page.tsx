@@ -237,7 +237,7 @@ export default function FlyerPage() {
             }}>
               <span style={{ fontSize: 12 }}>🏆</span>
               <span style={{ color: '#C9A646', fontSize: 11, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase' }}>
-                Free beta · Sign up now
+                Now on the waitlist
               </span>
             </div>
 
@@ -431,7 +431,7 @@ export default function FlyerPage() {
                 textTransform: 'uppercase',
                 margin: '0 0 12px',
               }}>
-                Free while in beta — Sign up
+                Join the Waitlist — Be First In
               </p>
               <h2 style={{
                 fontSize: 36,
@@ -445,7 +445,7 @@ export default function FlyerPage() {
                 <span style={{ color: '#4FC3F7' }}>smarter.</span>
               </h2>
               <p style={{ color: '#8BA3B5', fontSize: 14, margin: '0 0 20px', lineHeight: 1.6 }}>
-                Trophy Cast is free while in beta. Sign up at{' '}
+                Trophy Cast is in beta. Join the waitlist at{' '}
                 <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> and get
                 coaching that actually knows your water. For anglers 13 and older.
               </p>
