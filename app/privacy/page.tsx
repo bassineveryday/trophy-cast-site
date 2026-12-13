@@ -515,6 +515,14 @@ export default function PrivacyPage() {
                 <strong className="text-copyLight">Stripe</strong> — takes card payments for
                 tournament tickets. Your card number goes to Stripe, never to us (stripe.com)
               </li>
+              <li>
+                <strong className="text-copyLight">OpenWeather</strong> — weather for a lake or a
+                catch. It gets a map point only, never your name or account (openweathermap.org)
+              </li>
+              <li>
+                <strong className="text-copyLight">Expo</strong> — delivers phone alerts to the
+                phone app. It gets your phone&rsquo;s alert address and the alert text (expo.dev)
+              </li>
             </ul>
             <p className="mt-3 text-xs text-copyMuted">
               These providers process data on our behalf and are not permitted to use it for their
