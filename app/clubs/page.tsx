@@ -59,7 +59,7 @@ export default function ClubsPage() {
 
 
       {/* ── CTA ──────────────────────────────────────────────── */}
-      <Section id="get-started" variant="accent">
+      <Section id="waitlist" variant="accent">
         <div className="space-y-6 text-center">
           <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">
             Bring your people

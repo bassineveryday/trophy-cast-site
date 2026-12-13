@@ -6,7 +6,6 @@ import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { siteContent } from "@/lib/content";
-import { signUpHref } from "@/lib/appLinks";
 import { TC_EMAIL_LOGOS } from "@/lib/brandAssets";
 
 const heading = Montserrat({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-heading" });
@@ -59,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             logoText: siteContent.brand.logoText,
           }}
           navItems={siteContent.nav}
-          waitlistCta={{ label: siteContent.hero.signUpCta, href: signUpHref("site-nav") }}
+          waitlistCta={{ label: siteContent.signUp.primaryCta, href: siteContent.signUp.waitlistHref }}
         />
         <main>{children}</main>
         <Footer {...siteContent.footer} />

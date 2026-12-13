@@ -10,25 +10,24 @@ export const siteContent = {
   seo: {
     title: "Trophy Cast — A Fishing Coach That Learns How You Fish",
     description:
-      "TC Coach is your own fishing coach. The more you tell it, the smarter it gets about how you fish. Get a plan for your lake, log a fish in seconds (even from an old photo), and learn what works for you, lake by lake. Free while we're in beta. Where Every Cast Counts.",
+      "TC Coach is your own fishing coach. The more you tell it, the smarter it gets about how you fish. Get a plan for your lake, log a fish in seconds (even from an old photo), and learn what works for you, lake by lake. Join the waitlist. Where Every Cast Counts.",
   },
-  // Kept so the old WaitlistForm component still type-checks. No page shows
-  // the waitlist any more: sign-up is open in the app itself.
+  // Tai, 2026-12-13: the app is NOT open to the public yet. Every "get
+  // started" button on this site joins the waitlist. Do not point buttons at
+  // the app until Tai says the app is open.
   waitlist: {
     email: "hello@trophycast.app",
     subject: "Trophy Cast Waitlist",
     body: "I would like to join the Trophy Cast waitlist.",
-    primaryCta: "Sign up free",
+    primaryCta: "Join the waitlist",
     secondaryCta: "Meet TC Coach",
     secondaryHref: "/coach",
   },
-  // Every "get started" button on the site goes to the app's front door,
-  // which shows Sign up first and Sign in right under it.
+  // The words under each page's waitlist form.
   signUp: {
-    appHref: "https://trophy-cast-mvp-v2.vercel.app/",
-    primaryCta: "Sign up free",
-    signInCta: "Sign in",
-    note: "Free while we're in beta. Works in any web browser on your phone or computer. For anglers 13 and older.",
+    waitlistHref: "/#waitlist",
+    primaryCta: "Join the waitlist",
+    note: "Trophy Cast is in beta and not open to the public yet. Join the waitlist and we'll email you when it's your turn. For anglers 13 and older.",
     questions: "Questions? Email hello@trophycast.app",
     questionsHref: "mailto:hello@trophycast.app",
   },
@@ -42,7 +41,7 @@ export const siteContent = {
     { label: "Trust", href: "/#trust" },
   ],
   hero: {
-    eyebrow: "Free beta · Meet TC Coach",
+    eyebrow: "Now in beta · Meet TC Coach",
     brandEyebrow: "Built on the water",
     title: "Every cast teaches your coach something.",
     description:
@@ -61,11 +60,6 @@ export const siteContent = {
         value: "Your catches become your record: your best lures, conditions and lakes — lake by lake — plus 30 trophies to chase.",
       },
     ],
-    // The app itself (trophycast.app is this marketing site). Its first
-    // screen has Sign up first and Sign in right under it.
-    appHref: "https://trophy-cast-mvp-v2.vercel.app/",
-    signUpCta: "Sign up",
-    signInCta: "Sign in",
     statRibbon: "Talk to TC Coach by voice · Pick up past chats · Bite forecast · Log a fish from an old photo · 30 trophies · Lessons that fit how you fish · Your spots stay yours.",
   },
   what: {
@@ -90,7 +84,7 @@ export const siteContent = {
         emoji: "🎣",
         title: "No club needed",
         description:
-          "Sign up on your own and get your own TC Coach from day one. Fish solo, or with family and friends — the point isn't the app, it's getting out on the water.",
+          "Join on your own and get your own TC Coach from day one. Fish solo, or with family and friends — the point isn't the app, it's getting out on the water.",
       },
     ],
   },
@@ -285,18 +279,19 @@ export const siteContent = {
   },
   midCta: {
     message:
-      "Fish solo or bring your crew — no club needed. Trophy Cast is free while we're in beta.",
+      "Fish solo or bring your crew — no club needed. Join the waitlist and we'll email you when it's your turn.",
   },
   finalCta: {
-    id: "get-started",
-    title: "Start fishing with TC Coach",
+    id: "waitlist",
+    title: "Get on the waitlist",
     description:
-      "Make your account, tell TC Coach your lake and how you like to fish, and log your first fish. It takes a couple of minutes, and it's free while we're in beta.",
+      "Trophy Cast is in beta and not open to the public yet. Leave your email and we'll let you know when it's your turn to meet TC Coach.",
+    message: "Leave your email and we'll be in touch.",
   },
   footer: {
     motto: "Where Every Cast Counts.",
     tagline: "Fish more. Learn faster. Connect deeper.",
-    aiDisclaimer: "Trophy Cast is in a free beta and active testing.",
+    aiDisclaimer: "Trophy Cast is in beta and not open to the public yet.",
     ageNote: "Trophy Cast is for anglers 13 and older.",
     links: [
       { label: "TC Coach", href: "/coach" },

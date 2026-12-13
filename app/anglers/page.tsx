@@ -143,13 +143,13 @@ export default function AnglersPage() {
       </Section>
 
       {/* ── CTA ──────────────────────────────────────────────── */}
-      <Section id="get-started" variant="accent">
+      <Section id="waitlist" variant="accent">
         <div className="space-y-6 text-center">
           <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">
             Ready to fish smarter?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Sign up free — no club needed, and TC Coach is with you from your first fish.
+            Join the waitlist — no club needed, and TC Coach is with you from your first fish.
           </p>
           <SignUpCta />
         </div>
