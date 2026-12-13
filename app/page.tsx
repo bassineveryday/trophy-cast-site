@@ -4,13 +4,12 @@ import { Container } from "@/components/Container";
 import { Icon } from "@/components/Icon";
 import { ScreenshotGrid } from "@/components/ScreenshotGrid";
 import { Section } from "@/components/Section";
-import { WaitlistForm } from "@/components/WaitlistForm";
+import { SignUpCta } from "@/components/SignUpCta";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { siteContent } from "@/lib/content";
 import { TC_LOGOS } from "@/lib/brandAssets";
 
 export default function Page() {
-  const waitlistHref = "#waitlist";
   return (
     <>
       {/* ── HERO ─────────────────────────────────────────────── */}
@@ -184,7 +183,7 @@ export default function Page() {
             ))}
           </div>
           <div className="text-center">
-            <CTAButton href={waitlistHref} label={siteContent.waitlist.primaryCta} variant="primary" />
+            <CTAButton href={siteContent.signUp.appHref} label={siteContent.signUp.primaryCta} variant="primary" />
           </div>
         </div>
       </Section>
@@ -199,7 +198,7 @@ export default function Page() {
             <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">{siteContent.clubs.title}</p>
             <p className="text-lg leading-relaxed text-copyLight">{siteContent.clubs.lead}</p>
           </div>
-          <div className="grid gap-6 lg:grid-cols-3">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {siteContent.clubs.items.map((item) => (
               <div key={item.title} className="card-hover gold-top-bar rounded-2xl border border-white/5 bg-deepPanel/80 p-6">
                 <span className="emoji-icon-lg">{item.emoji}</span>
@@ -213,24 +212,6 @@ export default function Page() {
 
       {/* ── Gold divider ─────────────────────────────────────── */}
       <div className="gold-divider" />
-
-      {/* ── CLUB IN A BOX ────────────────────────────────────── */}
-      <Section id={siteContent.clubInABox.id} variant="accent">
-        <div className="space-y-8">
-          <span className="inline-flex w-fit items-center gap-2 rounded-full border border-trophyGold/40 bg-trophyGold/10 px-5 py-1.5 text-xs font-bold uppercase tracking-[0.45em] text-trophyGold shadow-glow">
-            🚀 {siteContent.clubInABox.badge}
-          </span>
-          <h2 className="font-heading text-4xl font-extrabold text-copyLight sm:text-5xl">{siteContent.clubInABox.title}</h2>
-          <p className="max-w-3xl text-lg text-copyMuted">{siteContent.clubInABox.description}</p>
-          <ul className="grid gap-4 sm:grid-cols-3">
-            {siteContent.clubInABox.checklist.map((item) => (
-              <li key={item} className="card-hover rounded-2xl border border-trophyGold/20 bg-deepPanel/70 p-5 text-sm font-medium text-copyLight">
-                {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </Section>
 
       {/* ── SCREENSHOTS ──────────────────────────────────────── */}
       <Section id={siteContent.screenshots.id} variant="surfaceLifted">
@@ -257,8 +238,7 @@ export default function Page() {
           <div className="rounded-3xl border border-trophyGold/15 bg-liftedPanel/50 p-8 shadow-glow sm:flex sm:items-center sm:justify-between">
             <p className="text-base text-copyMuted sm:max-w-xl">{siteContent.midCta.message}</p>
             <div className="mt-4 flex flex-col gap-3 sm:mt-0 sm:flex-row">
-              <CTAButton href={siteContent.waitlist.clubHref} label={siteContent.waitlist.clubCta} variant="primary" className="w-full sm:w-auto" />
-              <CTAButton href={waitlistHref} label={siteContent.waitlist.primaryCta} variant="secondary" className="w-full sm:w-auto" />
+              <CTAButton href={siteContent.signUp.appHref} label={siteContent.signUp.primaryCta} variant="primary" className="w-full sm:w-auto" />
             </div>
           </div>
         </div>
@@ -269,10 +249,7 @@ export default function Page() {
         <div className="space-y-8 text-center">
           <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">{siteContent.finalCta.title}</p>
           <p className="mx-auto max-w-2xl text-lg leading-relaxed text-copyLight">{siteContent.finalCta.description}</p>
-          <div className="flex justify-center">
-            <CTAButton href={siteContent.waitlist.clubHref} label={siteContent.waitlist.clubCta} variant="primary" />
-          </div>
-          <WaitlistForm waitlist={siteContent.waitlist} message={siteContent.finalCta.message} />
+          <SignUpCta />
         </div>
       </Section>
       <ScrollToTop />

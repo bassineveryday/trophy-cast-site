@@ -1,14 +1,14 @@
 import { Container } from "./Container";
 import { CTAButton } from "./CTAButton";
+import { siteContent } from "@/lib/content";
 
 interface FeaturePageHeroProps {
   eyebrow: string;
   title: string;
   description: string;
-  waitlistHref?: string;
 }
 
-export function FeaturePageHero({ eyebrow, title, description, waitlistHref = "#waitlist" }: FeaturePageHeroProps) {
+export function FeaturePageHero({ eyebrow, title, description }: FeaturePageHeroProps) {
   return (
     <section className="relative overflow-hidden bg-midnight bg-heroMesh py-10 sm:py-14">
       <Container>
@@ -24,8 +24,8 @@ export function FeaturePageHero({ eyebrow, title, description, waitlistHref = "#
           </p>
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
             <CTAButton
-              href={waitlistHref}
-              label="Join the waitlist"
+              href={siteContent.signUp.appHref}
+              label={siteContent.signUp.primaryCta}
               variant="primary"
               className="w-full max-w-[220px] sm:w-auto sm:max-w-none"
             />
