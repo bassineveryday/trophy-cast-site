@@ -7,7 +7,7 @@ import { siteContent } from "@/lib/content";
 export const metadata = {
   title: "Join Trophy Cast",
   description:
-    "Join the Trophy Cast waitlist. TC Coach learns how you fish and gets smarter every time you go.",
+    "Sign up for Trophy Cast, free while in beta. TC Coach learns how you fish and gets smarter every time you go.",
 };
 
 /**
@@ -42,26 +42,41 @@ export default function JoinPage() {
               Join Trophy Cast
             </h1>
             <p className="mx-auto max-w-xl text-lg leading-relaxed text-copyMuted">
-              TC Coach learns how you fish and gets smarter every time you go out. We&apos;re in
-              private beta and onboarding founding anglers now.
+              TC Coach learns how you fish and gets smarter every time you go out. Free while
+              we&apos;re in beta. Works in any web browser on your phone or computer.
             </p>
           </div>
 
           <div className="flex flex-wrap justify-center gap-4">
-            <Link
-              href="/#waitlist"
+            {/* Every flyer QR code lands here, so these go straight into the app
+                (sign-up is open there). The old "/#waitlist" button pointed at a
+                waitlist that no longer matches the app (break-test 2026-12-12). */}
+            <a
+              href={siteContent.hero.appHref}
               className="rounded-full bg-trophyGold px-8 py-3 font-heading text-sm font-bold uppercase tracking-[0.12em] text-midnight shadow-glow transition hover:brightness-110"
             >
-              {siteContent.waitlist.primaryCta}
-            </Link>
+              {siteContent.hero.signUpCta}
+            </a>
+            <a
+              href={siteContent.hero.appHref}
+              className="rounded-full border border-trophyGold/40 px-8 py-3 font-heading text-sm font-bold uppercase tracking-[0.12em] text-trophyGold transition hover:bg-trophyGold/10"
+            >
+              {siteContent.hero.signInCta}
+            </a>
             <Link
               href="/coach"
-              className="rounded-full border border-trophyGold/40 px-8 py-3 font-heading text-sm font-bold uppercase tracking-[0.12em] text-trophyGold transition hover:bg-trophyGold/10"
+              className="basis-full font-heading text-sm font-bold uppercase tracking-[0.12em] text-copyMuted underline underline-offset-4 transition hover:text-trophyGold"
             >
               Meet TC Coach
             </Link>
           </div>
 
+          <p className="text-sm text-copyMuted">
+            For anglers 13 and older. Questions? Email{" "}
+            <a href="mailto:hello@trophycast.app" className="text-trophyGold underline">
+              hello@trophycast.app
+            </a>
+          </p>
           <p className="text-sm text-copyMuted">
             {siteContent.brand.motto}
           </p>
