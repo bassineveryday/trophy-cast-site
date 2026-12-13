@@ -22,7 +22,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> October 26, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 11, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -60,7 +60,7 @@ export default function PrivacyPage() {
                 "Your GPS locations and fishing spots stay inside your account.",
                 "Your tournament prep, scouting marks, and private strategy are sealed in your vault — never shared with other users or contributed to any public map.",
                 "Your catch patterns are never shared with other users without your explicit consent.",
-                "TC Coach gets smarter from anonymized patterns (what conditions work, which lures are trending). It never learns where your spots are.",
+                "TC Coach learns from your own fish and what you tell it. It does not learn from other anglers' data, and nothing about you reaches another angler through TC Coach.",
                 "You own your catch data. You can request deletion at any time.",
                 "SMS alerts are opt-in only — you control whether you receive them.",
               ].map((item, i) => (
@@ -96,7 +96,7 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">How TC Coach gets smarter without opening the Vault</p>
                 <p>
-                  TC Coach runs on two layers. Your Personal Coach sees your exact catches, conditions, and patterns — all private, sealed in your account. The platform layer learns from anonymized, aggregated signals: which lure categories are trending in a region, how pressure affects bite rates, which techniques work in fall turnover. No coordinates. No strategy. Never you individually. The platform learns what a laydown looks like. It never learns where yours is.
+                  Today TC Coach learns from two places only: your own account (your catches, conditions, and the things you tell it, all private to you) and fishing lessons our team writes. It does not learn from other anglers. If we ever add learning from patterns across many anglers, it will be adults only, it will never include spots or coordinates, and we will update this page before it starts.
                 </p>
               </div>
             </div>
@@ -158,8 +158,8 @@ export default function PrivacyPage() {
                 To send SMS alerts you have explicitly opted into (see SMS section below).
               </li>
               <li>
-                To improve Trophy Cast using anonymized, aggregated insights — never in a way that
-                identifies you personally.
+                To improve Trophy Cast using counts that do not identify you (for example, how many
+                new anglers log a first fish) — never in a way that identifies you personally.
               </li>
               <li>To respond to support requests when you contact us.</li>
             </ul>
@@ -275,11 +275,19 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <p className="font-semibold text-copyLight mb-1">
-                  Anglers 13 to 17 use the full app
+                  Anglers 13 to 17 choose what turns on
                 </p>
                 <p>
-                  A confirmed 13-to-17-year-old angler uses Trophy Cast the same way an adult does.
-                  Until an angler confirms their age, age-dependent features stay switched off.
+                  A confirmed 13-to-17-year-old angler can use TC Coach, log fish, and join tournaments.
+                  Following Colorado law for anglers under 18, two things start OFF and only the
+                  angler can turn them on in Settings, under &ldquo;Your choices&rdquo;: streaks and
+                  goals (features meant to keep you coming back), and saving exact spots (phone GPS,
+                  photo GPS, and map pins). While exact spots are on, the app shows a &ldquo;Location
+                  on&rdquo; sign the whole time. Texts, phone alerts, and welcome or club emails go to adults
+                  only. Sign-in emails, like a password reset, go to everyone. Anglers under 18 see their
+                  messages inside the app. Until an angler
+                  confirms their age, age-dependent features stay switched off. TC Coach does not
+                  search the web for anglers under 18.
                 </p>
               </li>
               <li>
@@ -386,8 +394,8 @@ export default function PrivacyPage() {
               Beta Program
             </h2>
             <p>
-              Trophy Cast is currently in private beta. During this period, the app is available by
-              invitation to club members and early adopters. We protect your data with the same
+              Trophy Cast is currently in a free beta, open to anyone 13 or older, with or without a
+              fishing club. We protect your data with the same
               standards as a production service. In rare cases where data maintenance requires
               migration or reset, we will provide advance notice.
             </p>
@@ -422,7 +430,13 @@ export default function PrivacyPage() {
                 <span className="text-trophyGold shrink-0 mt-0.5">→</span>
                 <span>
                   <strong className="text-copyLight">Delete</strong> your account and all associated
-                  data. We act on deletion requests as soon as we verify them, and complete deletion within 30 days.
+                  data. In the app, go to Settings, then Account Actions, and tap &ldquo;Delete my
+                  account&rdquo;. Or email{" "}
+                  <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
+                    hello@trophycast.app
+                  </a>{" "}
+                  from the email on your account. We act on deletion requests as soon as we verify
+                  them, and complete deletion within 30 days.
                 </span>
               </li>
               <li className="flex gap-2">
@@ -465,12 +479,23 @@ export default function PrivacyPage() {
                 opted-in members (twilio.com)
               </li>
               <li>
-                <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — powers TC Coach
-                responses and speech using anonymized prompts (no personal identifiers sent)
+                <strong className="text-copyLight">Anthropic (Claude)</strong> — writes most TC
+                Coach chat replies. When a question needs current public facts (like rules or
+                conditions), TC Coach may search the web through Anthropic for anglers 18 and
+                older. The search words are public facts only (a lake, a fish, a rule); your name,
+                catches, spots, and anything else you told TC Coach are never put in a search.
+                TC Coach never searches the web for anglers under 18.
               </li>
               <li>
-                <strong className="text-copyLight">Anthropic (Claude)</strong> — powers TC Coach
-                chat using anonymized prompts (no personal identifiers sent)
+                <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — writes some
+                TC Coach replies (and takes over if Claude is unavailable) and powers TC
+                Coach&rsquo;s voice.
+              </li>
+              <li>
+                <strong className="text-copyLight">What TC Coach sends them</strong> — only what is
+                needed to answer: your question, plus the fish, notes, and facts you have shared with
+                TC Coach. For club questions this can include club members&rsquo; names. We do not
+                send your email address or phone number.
               </li>
               <li>
                 <strong className="text-copyLight">Cloudinary</strong> — stores and delivers your
