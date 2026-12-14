@@ -22,7 +22,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 11, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 14, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -488,14 +488,17 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — writes some
-                TC Coach replies (and takes over if Claude is unavailable) and powers TC
-                Coach&rsquo;s voice.
+                TC Coach replies (and takes over if Claude is unavailable), powers TC
+                Coach&rsquo;s voice, and reads a scale, ruler, measuring board, notebook or
+                tournament card photo when you ask the app to read it for you.
               </li>
               <li>
                 <strong className="text-copyLight">What TC Coach sends them</strong> — only what is
                 needed to answer: your question, plus the fish, notes, and facts you have shared with
-                TC Coach. For club questions this can include club members&rsquo; names. We do not
-                send your email address or phone number.
+                TC Coach, and any photo you choose to show TC Coach with your message (anglers 18
+                and older only). The app removes the photo&rsquo;s hidden location data before it is
+                sent, and that photo is not saved in your chat history. For club questions this can
+                include club members&rsquo; names. We do not send your email address or phone number.
               </li>
               <li>
                 <strong className="text-copyLight">Cloudinary</strong> — stores and delivers your
