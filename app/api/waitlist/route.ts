@@ -8,6 +8,13 @@ const supabase = createClient(
 );
 
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const FISH = new Set(['bass', 'trout', 'walleye', 'ice', 'mixed']);
+
+// fish + src need two new columns on waitlist_subscribers (draft:
+// db/migrations/20261214_waitlist_fish_src.sql). The DB change needs Tai's
+// yes, so they are only saved once WAITLIST_EXTRA_COLUMNS=1 is set on Vercel
+// AFTER that migration is applied. Until then the form works exactly as before.
+const saveExtras = process.env.WAITLIST_EXTRA_COLUMNS === '1';
 
 export async function POST(request: Request) {
   try {
@@ -15,6 +22,8 @@ export async function POST(request: Request) {
     const rawEmail = String(body?.email ?? '').trim().toLowerCase();
     const joinAs = body?.joinAs === 'club' ? 'club' : 'waitlist';
     const rawClubName = String(body?.clubName ?? '').trim().slice(0, 200);
+    const fish = FISH.has(String(body?.fish)) ? String(body.fish) : null;
+    const src = String(body?.src ?? '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40) || null;
 
     if (!rawEmail) {
       return NextResponse.json({ error: 'Email is required' }, { status: 400 });
@@ -36,6 +45,7 @@ export async function POST(request: Request) {
           email: rawEmail,
           role: joinAs,
           club_name: joinAs === 'club' && rawClubName ? rawClubName : 'Trophy Cast',
+          ...(saveExtras ? { fish, src } : {}),
         },
         { onConflict: 'email' },
       );

@@ -6,6 +6,7 @@ import { ScreenshotGrid } from "@/components/ScreenshotGrid";
 import { Section } from "@/components/Section";
 import { SignUpCta } from "@/components/SignUpCta";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { WaitlistForm } from "@/components/WaitlistForm";
 import { siteContent } from "@/lib/content";
 import { TC_LOGOS } from "@/lib/brandAssets";
 
@@ -13,11 +14,11 @@ export default function Page() {
   return (
     <>
       {/* ── HERO ─────────────────────────────────────────────── */}
-      <section id="hero" className="relative overflow-hidden bg-midnight bg-heroMesh py-24 sm:py-36">
+      <section id="hero" className="relative overflow-hidden bg-midnight bg-heroMesh py-10 sm:py-36">
         <div className="hero-waterline" aria-hidden="true" />
         <div className="quiet-grid absolute inset-0 opacity-30" aria-hidden="true" />
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-midnight via-midnight/70 to-transparent" aria-hidden="true" />
-        <Container className="relative space-y-16">
+        <Container className="relative space-y-8 sm:space-y-16">
           {/* Logo + Name */}
           <div className="flex justify-center">
             <div className="brand-lockup mx-auto max-w-3xl rounded-[1.75rem] px-5 py-5 sm:rounded-[2rem] sm:px-10 sm:py-8">
@@ -54,19 +55,21 @@ export default function Page() {
 
           {/* Two-column hero body */}
           <div className="grid gap-16 lg:grid-cols-[1.1fr_0.9fr]">
-            <div className="space-y-10">
+            <div className="space-y-6 sm:space-y-10">
               <div className="inline-flex items-center gap-3 rounded-full border border-trophyGold/40 bg-trophyGold/10 px-5 py-2 text-xs font-bold uppercase tracking-[0.2em] text-trophyGold shadow-glow backdrop-blur-sm">
                 <Icon />
                 <span>{siteContent.hero.eyebrow}</span>
               </div>
               <div className="space-y-6">
-                <h2 className="font-heading text-5xl font-extrabold leading-[1.08] text-white sm:text-6xl lg:text-7xl">
+                <h2 className="font-heading text-4xl font-extrabold leading-[1.08] text-white sm:text-6xl lg:text-7xl">
                   {siteContent.hero.title}
                 </h2>
-                <p className="max-w-2xl text-xl leading-relaxed text-copyMuted">{siteContent.hero.description}</p>
+                <p className="max-w-2xl text-lg leading-relaxed text-copyMuted sm:text-xl">{siteContent.hero.description}</p>
               </div>
-              <div className="flex flex-wrap gap-4">
-                <CTAButton href={siteContent.signUp.waitlistHref} label={siteContent.signUp.primaryCta} variant="primary" />
+              {/* The waitlist form sits right here, so nobody has to scroll
+                  past 12 sections to join (82% left the page on 12-13). */}
+              <div id="join-top" className="max-w-xl space-y-3">
+                <WaitlistForm waitlist={siteContent.waitlist} compact />
                 <CTAButton href={siteContent.waitlist.secondaryHref} label={siteContent.waitlist.secondaryCta} variant="secondary" />
               </div>
               <div className="grid gap-4 rounded-3xl border border-trophyGold/15 bg-deepPanel/50 p-6 text-sm text-copyMuted backdrop-blur-sm">

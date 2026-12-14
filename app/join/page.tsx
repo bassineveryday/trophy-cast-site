@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { WaitlistForm } from "@/components/WaitlistForm";
 import Image from "next/image";
 import { Container } from "@/components/Container";
 import { TC_LOGOS } from "@/lib/brandAssets";
@@ -50,13 +51,11 @@ export default function JoinPage() {
 
           <div className="flex flex-wrap justify-center gap-4">
             {/* Every flyer QR code lands here. The app is not open to the public
-                yet (Tai, 2026-12-13), so this joins the waitlist. */}
-            <Link
-              href="/#waitlist"
-              className="rounded-full bg-trophyGold px-8 py-3 font-heading text-sm font-bold uppercase tracking-[0.12em] text-midnight shadow-glow transition hover:brightness-110"
-            >
-              {siteContent.waitlist.primaryCta}
-            </Link>
+                yet (Tai, 2026-12-13), so the waitlist form is right on this page
+                (one step, no extra tap). */}
+            <div className="w-full max-w-xl">
+              <WaitlistForm waitlist={siteContent.waitlist} compact />
+            </div>
             <Link
               href="/coach"
               className="basis-full font-heading text-sm font-bold uppercase tracking-[0.12em] text-copyMuted underline underline-offset-4 transition hover:text-trophyGold"

@@ -1,6 +1,7 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { siteContent } from "@/lib/content";
 
 interface WaitlistFormProps {
   waitlist: {
@@ -9,15 +10,35 @@ interface WaitlistFormProps {
     body: string;
     primaryCta: string;
   };
-  message: string;
+  message?: string;
+  /** Smaller layout for the top of a page (no intro line). */
+  compact?: boolean;
 }
 
-export function WaitlistForm({ waitlist, message }: WaitlistFormProps) {
+const FISH_VALUES = ["bass", "trout", "walleye", "ice", "mixed"] as const;
+type Fish = (typeof FISH_VALUES)[number];
+
+/** Reads ?src=tag from the page link (e.g. a social post or flyer) so we know
+ *  which links bring anglers. Only letters, numbers, - and _. */
+function readSrcTag(): string | null {
+  if (typeof window === "undefined") return null;
+  const raw = new URLSearchParams(window.location.search).get("src");
+  if (!raw) return null;
+  const clean = raw.toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40);
+  return clean || null;
+}
+
+export function WaitlistForm({ waitlist, message, compact = false }: WaitlistFormProps) {
   const [email, setEmail] = useState("");
-  const [joinAs, setJoinAs] = useState<"solo" | "club">("solo");
-  const [clubName, setClubName] = useState("");
+  const [fish, setFish] = useState<Fish | null>(null);
+  const [src, setSrc] = useState<string | null>(null);
   const [status, setStatus] = useState<"idle" | "loading" | "success">("idle");
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const w = siteContent.waitlistForm;
+
+  useEffect(() => {
+    setSrc(readSrcTag());
+  }, []);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -27,10 +48,8 @@ export function WaitlistForm({ waitlist, message }: WaitlistFormProps) {
     try {
       const response = await fetch("/api/waitlist", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({ email, joinAs, clubName }),
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, fish, src }),
       });
 
       if (!response.ok) {
@@ -40,7 +59,6 @@ export function WaitlistForm({ waitlist, message }: WaitlistFormProps) {
 
       setStatus("success");
       setEmail("");
-      setClubName("");
     } catch (error) {
       console.error(error);
       setStatus("idle");
@@ -50,88 +68,73 @@ export function WaitlistForm({ waitlist, message }: WaitlistFormProps) {
 
   if (status === "success") {
     return (
-      <div className="flex flex-col gap-4 rounded-3xl border border-trophyGold/20 bg-deepPanel/80 p-8 text-center sm:flex-row sm:items-center sm:justify-between sm:text-left">
-        <div>
-          <p className="font-heading text-lg text-trophyGold">You&apos;re on the list!</p>
-          <p className="text-sm text-copyMuted">We&apos;ll be in touch shortly.</p>
-        </div>
-        <button
-          onClick={() => setStatus("idle")}
-          className="text-sm text-copyLight underline decoration-trophyGold/50 underline-offset-4 hover:decoration-trophyGold"
-        >
-          Add another email
-        </button>
+      <div className="rounded-3xl border border-trophyGold/20 bg-deepPanel/80 p-6 text-left sm:p-8">
+        <p className="font-heading text-lg text-trophyGold">{w.successTitle}</p>
+        <p className="mt-2 text-sm text-copyLight">{w.successLead}</p>
+        <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm text-copyMuted">
+          {w.successSteps.map((step) => (
+            <li key={step}>{step}</li>
+          ))}
+        </ol>
+        <p className="mt-3 text-xs text-copyMuted">{w.successSpam}</p>
       </div>
     );
   }
 
-  const toggleBase =
-    "flex-1 rounded-full px-4 py-2 text-sm font-semibold transition sm:flex-none sm:px-6";
+  const chip =
+    "rounded-full border px-3 py-1.5 text-xs font-semibold transition sm:text-sm";
 
   return (
-    <div className="rounded-3xl border border-white/10 bg-deepPanel/80 p-6">
-      <div className="flex flex-col gap-6">
-        <p className="text-sm text-copyMuted">{message}</p>
+    <div className={`rounded-3xl border border-white/10 bg-deepPanel/80 text-left ${compact ? "p-5" : "p-6"}`}>
+      <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+        {!compact && message && <p className="text-sm text-copyMuted">{message}</p>}
 
-        <div className="flex w-full gap-2 rounded-full border border-white/10 bg-midnight/50 p-1 sm:w-fit">
+        <fieldset className="space-y-2">
+          <legend className="text-sm text-copyLight">
+            {w.fishQuestion} <span className="text-copyMuted">{w.optional}</span>
+          </legend>
+          <div className="flex flex-wrap gap-2">
+            {w.fishChoices.map((c) => (
+              <button
+                key={c.value}
+                type="button"
+                onClick={() => setFish(fish === c.value ? null : (c.value as Fish))}
+                aria-pressed={fish === c.value}
+                className={`${chip} ${
+                  fish === c.value
+                    ? "border-trophyGold bg-trophyGold text-midnight"
+                    : "border-white/15 text-copyMuted hover:text-copyLight"
+                }`}
+              >
+                {c.label}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+
+        {errorMessage && <p className="text-sm text-red-400">{errorMessage}</p>}
+        <div className="flex w-full flex-col gap-3 sm:flex-row">
+          <input
+            type="email"
+            required
+            autoComplete="email"
+            inputMode="email"
+            aria-label={w.emailPlaceholder}
+            placeholder={w.emailPlaceholder}
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            className="w-full rounded-full border border-white/10 bg-midnight/50 px-4 py-3 text-base text-copyLight placeholder:text-white/30 focus:border-trophyGold/50 focus:outline-none focus:ring-1 focus:ring-trophyGold/50 sm:flex-1"
+          />
           <button
-            type="button"
-            onClick={() => setJoinAs("solo")}
-            aria-pressed={joinAs === "solo"}
-            className={`${toggleBase} ${
-              joinAs === "solo" ? "bg-trophyGold text-midnight" : "text-copyMuted hover:text-copyLight"
-            }`}
+            type="submit"
+            disabled={status === "loading"}
+            className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-trophyGold px-6 py-3 text-sm font-semibold text-midnight transition hover:bg-trophyGold/90 disabled:opacity-50"
           >
-            Just me
-          </button>
-          <button
-            type="button"
-            onClick={() => setJoinAs("club")}
-            aria-pressed={joinAs === "club"}
-            className={`${toggleBase} ${
-              joinAs === "club" ? "bg-trophyGold text-midnight" : "text-copyMuted hover:text-copyLight"
-            }`}
-          >
-            My whole club
+            {status === "loading" ? w.joining : waitlist.primaryCta}
           </button>
         </div>
-
-        <div className="flex w-full flex-col gap-2">
-          {errorMessage && <p className="text-sm text-red-400">{errorMessage}</p>}
-          <form onSubmit={handleSubmit} className="flex w-full flex-col gap-3 sm:flex-row">
-            {joinAs === "club" && (
-              <input
-                type="text"
-                required
-                placeholder="Club name"
-                value={clubName}
-                onChange={(e) => setClubName(e.target.value)}
-                className="w-full rounded-full border border-white/10 bg-midnight/50 px-4 py-2 text-sm text-copyLight placeholder:text-white/20 focus:border-trophyGold/50 focus:outline-none focus:ring-1 focus:ring-trophyGold/50 sm:w-56"
-              />
-            )}
-            <input
-              type="email"
-              required
-              placeholder="Enter your email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className="w-full rounded-full border border-white/10 bg-midnight/50 px-4 py-2 text-sm text-copyLight placeholder:text-white/20 focus:border-trophyGold/50 focus:outline-none focus:ring-1 focus:ring-trophyGold/50 sm:w-64"
-            />
-            <button
-              type="submit"
-              disabled={status === "loading"}
-              className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-trophyGold px-6 py-2 text-sm font-semibold text-midnight transition hover:bg-trophyGold/90 disabled:opacity-50"
-            >
-              {status === "loading" ? "Joining..." : waitlist.primaryCta}
-            </button>
-          </form>
-          {joinAs === "club" && (
-            <p className="text-xs text-copyMuted">
-              Club officers: we&apos;ll reach out personally to set your whole season up with you.
-            </p>
-          )}
-        </div>
-      </div>
+        <p className="text-xs text-copyMuted">{w.finePrint}</p>
+      </form>
     </div>
   );
 }
