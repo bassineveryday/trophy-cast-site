@@ -26,8 +26,8 @@ export default function PrivacyPage() {
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
-              <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                hello@trophycast.app
+              <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                cast@trophycast.app
               </a>
             </p>
             <div className="mt-4 border-l-2 border-trophyGold/40 pl-4 italic">
@@ -225,8 +225,8 @@ export default function PrivacyPage() {
                   Message frequency varies based on club activity and typically ranges from 5 to 20
                   messages per month across all recipients. Message and data rates may apply. For
                   help, reply <strong className="text-copyLight">HELP</strong> or contact{" "}
-                  <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                    hello@trophycast.app
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                    cast@trophycast.app
                   </a>
                   .
                 </p>
@@ -313,8 +313,8 @@ export default function PrivacyPage() {
                 <p className="font-semibold text-copyLight mb-1">Parents and guardians</p>
                 <p>
                   A parent or guardian may contact us at{" "}
-                  <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                    hello@trophycast.app
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                    cast@trophycast.app
                   </a>{" "}
                   to review, correct, or delete their child&rsquo;s information, or to close the
                   account. We will act on that request.
@@ -432,8 +432,8 @@ export default function PrivacyPage() {
                   <strong className="text-copyLight">Delete</strong> your account and all associated
                   data. In the app, go to Settings, then Account Actions, and tap &ldquo;Delete my
                   account&rdquo;. Or email{" "}
-                  <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                    hello@trophycast.app
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                    cast@trophycast.app
                   </a>{" "}
                   from the email on your account. We act on deletion requests as soon as we verify
                   them, and complete deletion within 30 days.
@@ -449,8 +449,8 @@ export default function PrivacyPage() {
             </ul>
             <p className="mt-4">
               To exercise any of these rights, email{" "}
-              <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                hello@trophycast.app
+              <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                cast@trophycast.app
               </a>
               .
             </p>
@@ -552,8 +552,8 @@ export default function PrivacyPage() {
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">Contact</h2>
             <p>
               Questions about this Privacy Policy? Contact us at{" "}
-              <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                hello@trophycast.app
+              <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                cast@trophycast.app
               </a>
               .
             </p>

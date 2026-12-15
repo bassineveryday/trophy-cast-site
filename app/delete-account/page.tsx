@@ -42,8 +42,8 @@ export default function DeleteAccountPage() {
             <ol className="list-decimal pl-5 space-y-2">
               <li>
                 Email{" "}
-                <a href="mailto:hello@trophycast.app?subject=Delete%20my%20Trophy%20Cast%20account" className="text-trophyGold hover:underline">
-                  hello@trophycast.app
+                <a href="mailto:cast@trophycast.app?subject=Delete%20my%20Trophy%20Cast%20account" className="text-trophyGold hover:underline">
+                  cast@trophycast.app
                 </a>{" "}
                 from the email address you use to sign in.
               </li>

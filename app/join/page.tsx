@@ -67,8 +67,8 @@ export default function JoinPage() {
 
           <p className="text-sm text-copyMuted">
             For anglers 13 and older. Questions? Email{" "}
-            <a href="mailto:hello@trophycast.app" className="text-trophyGold underline">
-              hello@trophycast.app
+            <a href="mailto:cast@trophycast.app" className="text-trophyGold underline">
+              cast@trophycast.app
             </a>
           </p>
           <p className="text-sm text-copyMuted">

@@ -42,7 +42,7 @@ const programRules = [
   "Opt-in methods: (1) in-app toggle at Settings → Trust Center → SMS Notifications; (2) reply YES to an officer welcome blast.",
   "Use case: transactional club-management alerts only. No marketing campaigns.",
   "Frequency: message frequency varies based on club activity and typically ranges from 5 to 20 messages per month across all recipients.",
-  "Support: reply HELP or email hello@trophycast.app.",
+  "Support: reply HELP or email cast@trophycast.app.",
   "Opt out: reply STOP or disable SMS Notifications in Settings → Trust Center.",
 ];
 
@@ -103,8 +103,8 @@ export default function SmsConsentPage() {
                 <a href="/terms" className="text-trophyGold hover:underline">
                   Terms of Service
                 </a>
-                <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                  hello@trophycast.app
+                <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                  cast@trophycast.app
                 </a>
               </div>
             </div>
@@ -257,8 +257,8 @@ export default function SmsConsentPage() {
                   </p>
                   <p>
                     For help, reply <strong className="text-copyLight">HELP</strong> or email{" "}
-                    <a href="mailto:hello@trophycast.app" className="text-trophyGold hover:underline">
-                      hello@trophycast.app
+                    <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                      cast@trophycast.app
                     </a>
                     .
                   </p>

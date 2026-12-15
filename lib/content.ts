@@ -16,7 +16,7 @@ export const siteContent = {
   // started" button on this site joins the waitlist. Do not point buttons at
   // the app until Tai says the app is open.
   waitlist: {
-    email: "hello@trophycast.app",
+    email: "cast@trophycast.app",
     subject: "Trophy Cast Waitlist",
     body: "I would like to join the Trophy Cast waitlist.",
     primaryCta: "Join the waitlist",
@@ -28,8 +28,8 @@ export const siteContent = {
     waitlistHref: "/#waitlist",
     primaryCta: "Join the waitlist",
     note: "Trophy Cast is in beta and not open to the public yet. Join the waitlist and we'll email you when it's your turn. For anglers 13 and older.",
-    questions: "Questions? Email hello@trophycast.app",
-    questionsHref: "mailto:hello@trophycast.app",
+    questions: "Questions? Email cast@trophycast.app",
+    questionsHref: "mailto:cast@trophycast.app",
   },
   nav: [
     { label: "TC Coach", href: "/coach" },
@@ -301,7 +301,7 @@ export const siteContent = {
       { label: "Terms", href: "/terms" },
       { label: "SMS consent", href: "/sms-consent" },
       { label: "Delete account", href: "/delete-account" },
-      { label: "Email", href: "mailto:hello@trophycast.app" },
+      { label: "Email", href: "mailto:cast@trophycast.app" },
     ],
   },
 };
