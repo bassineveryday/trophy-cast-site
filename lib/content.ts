@@ -23,6 +23,30 @@ export const siteContent = {
     secondaryCta: "Meet TC Coach",
     secondaryHref: "/coach",
   },
+  // Words inside the waitlist form itself (components/WaitlistForm.tsx).
+  // Fish choices match the app's first Coach questions.
+  waitlistForm: {
+    fishQuestion: "What do you fish for most?",
+    optional: "(optional)",
+    fishChoices: [
+      { value: "bass", label: "Bass" },
+      { value: "trout", label: "Trout" },
+      { value: "walleye", label: "Walleye" },
+      { value: "ice", label: "Ice fishing" },
+      { value: "mixed", label: "A bit of everything" },
+    ],
+    emailPlaceholder: "Your email",
+    joining: "Joining...",
+    finePrint: "For anglers 13 and older. No spam. One email when it's your turn.",
+    successTitle: "You're on the list.",
+    successLead: "Here's what happens next:",
+    successSteps: [
+      "We let anglers in a few at a time.",
+      "When it's your turn, you get an email from Trophy Cast with your link.",
+      "TC Coach asks you 4 quick questions, then builds your first plan.",
+    ],
+    successSpam: "Not seeing it? Check your spam or promotions folder.",
+  },
   // The words under each page's waitlist form.
   signUp: {
     waitlistHref: "/#waitlist",
