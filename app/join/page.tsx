@@ -43,11 +43,14 @@ export default function JoinPage() {
             </h1>
             <p className="mx-auto max-w-xl text-lg leading-relaxed text-copyMuted">
               TC Coach learns how you fish and gets smarter every time you go out. We&apos;re in
-              private beta and onboarding founding anglers now.
+              beta and not open to the public yet. Join the waitlist and we&apos;ll email you
+              when it&apos;s your turn.
             </p>
           </div>
 
           <div className="flex flex-wrap justify-center gap-4">
+            {/* Every flyer QR code lands here. The app is not open to the public
+                yet (Tai, 2026-12-13), so this joins the waitlist. */}
             <Link
               href="/#waitlist"
               className="rounded-full bg-trophyGold px-8 py-3 font-heading text-sm font-bold uppercase tracking-[0.12em] text-midnight shadow-glow transition hover:brightness-110"
@@ -56,12 +59,18 @@ export default function JoinPage() {
             </Link>
             <Link
               href="/coach"
-              className="rounded-full border border-trophyGold/40 px-8 py-3 font-heading text-sm font-bold uppercase tracking-[0.12em] text-trophyGold transition hover:bg-trophyGold/10"
+              className="basis-full font-heading text-sm font-bold uppercase tracking-[0.12em] text-copyMuted underline underline-offset-4 transition hover:text-trophyGold"
             >
               Meet TC Coach
             </Link>
           </div>
 
+          <p className="text-sm text-copyMuted">
+            For anglers 13 and older. Questions? Email{" "}
+            <a href="mailto:cast@trophycast.app" className="text-trophyGold underline">
+              cast@trophycast.app
+            </a>
+          </p>
           <p className="text-sm text-copyMuted">
             {siteContent.brand.motto}
           </p>

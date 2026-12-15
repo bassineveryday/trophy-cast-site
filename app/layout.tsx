@@ -58,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             logoText: siteContent.brand.logoText,
           }}
           navItems={siteContent.nav}
-          waitlistCta={{ label: siteContent.hero.signUpCta, href: siteContent.hero.appHref }}
+          waitlistCta={{ label: siteContent.signUp.primaryCta, href: siteContent.signUp.waitlistHref }}
         />
         <main>{children}</main>
         <Footer {...siteContent.footer} />

@@ -13,8 +13,8 @@ const DOMAIN = 'https://trophycast.app';
 
 export const CLUB_WEB_LOGOS = {
   DBM: '/dbm-logo-transparent.png',
-  DBMJ: "/Denver%20Bassmaster%20Junior%27s%20logo%20transparent..png",
-  DBMHS: "/Denver%20Bassmaster%20Junior%27s%20logo%20transparent..png",
+  DBMJ: "/dbm-juniors-logo-transparent.png",
+  DBMHS: "/dbm-juniors-logo-transparent.png",
 } as const;
 
 export const CLUB_EMAIL_LOGOS = {

@@ -2,7 +2,7 @@ import { DeviceFrame } from "@/components/DeviceFrame";
 import { FeaturePageHero } from "@/components/FeaturePageHero";
 import { Section } from "@/components/Section";
 import { TCCoachBadge } from "@/components/TCCoachBadge";
-import { WaitlistForm } from "@/components/WaitlistForm";
+import { SignUpCta } from "@/components/SignUpCta";
 import { siteContent } from "@/lib/content";
 
 export default function CoachPage() {
@@ -93,7 +93,7 @@ export default function CoachPage() {
             Join the waitlist — TC Coach gets smarter every time you fish.
           </p>
           <TCCoachBadge label="Gold sparkle = TC Coach" className="mx-auto" />
-          <WaitlistForm waitlist={siteContent.waitlist} message={siteContent.finalCta.message} />
+          <SignUpCta />
         </div>
       </Section>
     </>

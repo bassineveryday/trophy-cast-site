@@ -353,8 +353,8 @@ export default function FlyerPage() {
               },
               {
                 icon: '⚡',
-                title: 'Daily missions & 30 trophies',
-                body: 'Missions keep you sharp between trips. Trophies mark the catches that matter most.',
+                title: 'Lessons & 30 trophies',
+                body: 'Lessons picked for how you fish. Trophies mark the catches that matter most.',
               },
             ].map((item) => (
               <div
@@ -441,13 +441,13 @@ export default function FlyerPage() {
                 lineHeight: 1.15,
                 letterSpacing: '-0.5px',
               }}>
-                Be first to fish<br />
+                Start fishing<br />
                 <span style={{ color: '#4FC3F7' }}>smarter.</span>
               </h2>
               <p style={{ color: '#8BA3B5', fontSize: 14, margin: '0 0 20px', lineHeight: 1.6 }}>
-                Trophy Cast is in private beta. Join the waitlist at{' '}
-                <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> and be the
-                first angler to experience coaching that actually knows your water.
+                Trophy Cast is in beta. Join the waitlist at{' '}
+                <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> and get
+                coaching that actually knows your water. For anglers 13 and older.
               </p>
 
               {/* URL chip */}
