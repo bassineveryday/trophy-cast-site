@@ -22,7 +22,7 @@ export default function TermsPage() {
               Terms of Service
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 11, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 17, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -61,8 +61,9 @@ export default function TermsPage() {
               2. Beta Program
             </h2>
             <p className="mb-4">
-              Trophy Cast is currently in a free private beta for anglers 13 or older, with or without a
-              fishing club. It is not open to the public yet; new anglers can join the waitlist on this site.
+              Trophy Cast is in beta and open to anglers 13 or older, with or without a fishing club.
+              Some things cost money, like a paid tournament sign-up; the price is always shown before
+              you pay.
             </p>
             <div className="space-y-4">
               <div>
