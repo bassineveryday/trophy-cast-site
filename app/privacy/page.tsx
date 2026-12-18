@@ -411,9 +411,8 @@ export default function PrivacyPage() {
               Beta Program
             </h2>
             <p>
-              Trophy Cast is in beta and open to anglers 13 or older, with or without a fishing club.
-              Some things cost money, like a paid tournament sign-up; the price is always shown before
-              you pay. We protect your data with the same
+              Trophy Cast is in beta for anglers 13 or older, with or without a fishing club. A paid
+              tournament sign-up is open now; the price is always shown before you pay. We protect your data with the same
               standards as a production service. In rare cases where data maintenance requires
               migration or reset, we will provide advance notice.
             </p>

@@ -61,9 +61,8 @@ export default function TermsPage() {
               2. Beta Program
             </h2>
             <p className="mb-4">
-              Trophy Cast is in beta and open to anglers 13 or older, with or without a fishing club.
-              Some things cost money, like a paid tournament sign-up; the price is always shown before
-              you pay.
+              Trophy Cast is in beta for anglers 13 or older, with or without a fishing club. A paid
+              tournament sign-up is open now; the price is always shown before you pay.
             </p>
             <div className="space-y-4">
               <div>
