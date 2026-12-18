@@ -22,7 +22,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 14, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 17, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -270,7 +270,24 @@ export default function PrivacyPage() {
                   You must be at least 13 years old to create a Trophy Cast account. Sign-up blocks
                   anyone younger, and that block is enforced in our database as well as in the app —
                   not just on a form. We do not knowingly collect personal information from anyone
-                  under 13. If we learn that we have, we delete it.
+                  under 13, except the one case below. If we learn that we have, we delete it.
+                </p>
+              </li>
+              <li>
+                <p className="font-semibold text-copyLight mb-1">
+                  A child under 13 on a parent&rsquo;s tournament ticket
+                </p>
+                <p>
+                  A parent or guardian buying a tournament ticket can add a child under 13 to their
+                  order. For that child we keep only a first name and last initial on the event&rsquo;s
+                  sign-up list, so the organizers know who is fishing. The child gets no account, no
+                  email, no phone number, no photo or video, and no TC Coach. Only the event&rsquo;s
+                  organizers and Trophy Cast staff can see the name. A parent can ask us to delete it at
+                  any time by emailing{' '}
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold underline">
+                    cast@trophycast.app
+                  </a>
+                  .
                 </p>
               </li>
               <li>
@@ -394,8 +411,8 @@ export default function PrivacyPage() {
               Beta Program
             </h2>
             <p>
-              Trophy Cast is currently in a free private beta for anglers 13 or older, with or without a
-              fishing club. It is not open to the public yet; new anglers can join the waitlist on this site. We protect your data with the same
+              Trophy Cast is in beta for anglers 13 or older, with or without a fishing club. A paid
+              tournament sign-up is open now; the price is always shown before you pay. We protect your data with the same
               standards as a production service. In rare cases where data maintenance requires
               migration or reset, we will provide advance notice.
             </p>
