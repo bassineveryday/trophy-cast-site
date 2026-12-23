@@ -309,8 +309,8 @@ export default function PrivacyPage() {
                 <p className="mt-2">
                   For anglers under 18, TC Coach is typed only. Talking to TC Coach, logging a fish by
                   voice, reading a photo for you, and looking up gear are for anglers 18 and older. One
-                  exception: when you enter a tournament fish, the app can read its length from your
-                  measuring board picture.
+                  exception: when you log a fish, the app can read its length, and may suggest what
+                  kind it is, from your picture or video of it on a ruler or measuring board.
                 </p>
               </li>
               <li>
@@ -508,10 +508,10 @@ export default function PrivacyPage() {
                 older. The search words are public facts only (a lake, a fish, a rule); your name,
                 catches, spots, and anything else you told TC Coach are never put in a search.
                 TC Coach never searches the web for anglers under 18. It also reads the length of a
-                fish from pictures of it on a measuring board, for anglers 18 and older. That helps
-                fill in the length, and lets a tournament director check the length you typed.
-                For anglers 13 to 17 it does this for tournament fish only, and we do not save those
-                still pictures ourselves. The fish video you send in is still saved with your fish.
+                fish, and may suggest what kind it is, from pictures of it on a ruler or measuring
+                board, for anglers 13 and older. That helps fill in the length, and lets a tournament
+                director check the length you typed. For anglers 13 to 17, we do not save extra copies
+                of the pictures it reads. A fish photo or video you add is still saved with your fish.
                 Anthropic deletes what we send it within 30 days, unless it must keep it longer to
                 enforce its rules or follow the law.
               </li>
