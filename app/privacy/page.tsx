@@ -513,7 +513,7 @@ export default function PrivacyPage() {
                 director check the length you typed. For anglers 13 to 17, we do not save extra copies
                 of the pictures it reads. A fish photo or video you add is still saved with your fish.
                 For anglers 18 and older it also writes short lines about your catches, your day, your
-                patterns, your trips, and your challenges, plus club answers, announcements, meeting
+                patterns, and your challenges, plus club answers, announcements, meeting
                 minutes, and lessons. It picks the lake and depth out of a voice note once it is in
                 words, helps TC Coach save what you have told it and look up fishing notes, looks up
                 gear, and reads a scale, gear, tournament card, or notebook photo when you ask the app
