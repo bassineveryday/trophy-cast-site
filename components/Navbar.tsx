@@ -16,8 +16,8 @@ export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
   const [open, setOpen] = useState(false);
   return (
     <header id="top" className="sticky top-0 z-50 border-b border-white/5 bg-midnight/70 backdrop-blur-xl">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 sm:px-10">
-        <Link href="/" className="flex items-center gap-3 text-copyLight">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between gap-6 px-6 py-4 sm:px-10">
+        <Link href="/" className="flex shrink-0 items-center gap-3 text-copyLight">
           <Image
             src={TC_LOGOS.icon256}
             alt="Trophy Cast logo"
@@ -41,7 +41,7 @@ export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
           <span className="text-lg">{open ? "\u2715" : "\u2630"}</span>
         </button>
 
-        <div className="hidden items-center gap-6 whitespace-nowrap text-sm text-copyMuted lg:flex">
+        <div className="hidden items-center gap-4 whitespace-nowrap text-sm text-copyMuted lg:flex xl:gap-6">
           {navItems.map((item) => (
             <Link key={item.href} href={item.href} className="transition hover:text-copyLight">
               {item.label}

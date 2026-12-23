@@ -194,7 +194,7 @@ export default function DBMFlyerPage() {
               { icon: '🏆', title: 'One path, five levels of competition', body: 'Start at the club level. Fish well enough and you qualify for the Colorado Bass Nation (CBN) State Tournament. From there: Regionals → Nationals → and if you\'re that good, a shot at the Bassmaster Classic. It all starts right here.' },
               { icon: '🎣', title: 'A club that makes you better', body: 'Every monthly meeting features a guest speaker — technique breakdowns, electronics, seasonal patterns. Away card tournaments include education too. This isn\'t a cutthroat club — it\'s a mentorship culture. We compete, but we grow together.' },
               { icon: '📲', title: 'Get connected, get involved', body: 'DBM is building a modern club — group chats, committees, and centralized communication so members stay connected year-round. Join a committee and help shape the direction of the club. Your voice matters here.' },
-              { icon: '📱', title: 'Official Club App — Trophy Cast', body: 'Card tournament results, AOY standings, your personal stats, club communication, and a growing knowledge base — all in the Trophy Cast app. Everything you need to track your season and stay tight with the club, in your pocket.' },
+              { icon: '📱', title: 'Official Club App — Trophy Cast', body: 'See card tournament results, AOY standings, your own stats, and club chat in the Trophy Cast app. You also get TC Coach, a fishing coach that learns how you fish.' },
             ].map((item) => (
               <div key={item.title} style={{
                 background: 'rgba(18,38,8,0.75)', border: '1px solid rgba(136,172,46,0.25)',
@@ -258,8 +258,8 @@ export default function DBMFlyerPage() {
                 Official Club App — Trophy Cast
               </p>
               <p style={{ color: '#8A9E6A', fontSize: 11.5, margin: 0, lineHeight: 1.5 }}>
-                Denver BassMasters runs tournaments, AOY standings, and member management on{' '}
-                <strong style={{ color: '#F5F5EE' }}>Trophy Cast</strong> — the official app of DBM. Live weigh-ins, club chat, and standings at your fingertips.
+                Denver BassMasters members see tournament results, AOY standings, and club chat in{' '}
+                <strong style={{ color: '#F5F5EE' }}>Trophy Cast</strong>, the official app of DBM. TC Coach is in there too, and it learns how you fish.
               </p>
             </div>
             <div style={{ background: 'rgba(14,18,8,0.7)', border: '1px solid rgba(212,175,55,0.22)', borderRadius: 8, padding: '6px 14px', flexShrink: 0, textAlign: 'center' }}>
