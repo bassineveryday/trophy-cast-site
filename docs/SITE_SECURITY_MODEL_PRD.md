@@ -7,7 +7,7 @@
 
 - **Public routes** (`/api/waitlist`, `/api/dbm/subscribe`, `/api/tlo/register`, `/api/bug-report`, `/api/surveys/[id]`): unauthenticated by design (public forms) — `bug-report` verifies a member JWT and writes the server-derived `user.id`.
 - **Admin routes** (15 under `/api/admin/*`): one shared `ADMIN_PASSWORD`, sent **in the JSON body**, compared with `crypto.timingSafeEqual` (one route drifted to `!==`). No rate limit or lockout on any of them.
-- **Support/impersonation** (`/api/support/magic-link`): `SUPPORT_ADMIN_SECRET` in an `x-admin-secret` header, non-constant-time compare.
+- **Member sign-in tools: none.** Removed 2026-12-23 (see `ADMIN_AND_SUPPORT_TOOLS_PRD.md`).
 - **Client admin gate** (`lib/useAdminAuth.ts`): password in `sessionStorage` key `tc_admin_pw`, re-sent per request. No middleware — page shells render for anyone; the API layer is the only real wall.
 
 ## ✅ Fixed 2026-08-14 (found and closed the same day)
@@ -16,7 +16,7 @@
 2. **`surveys/[id]/send` accepted ANY valid JWT** — any signed-in account (including a self-registered junior) could activate a draft survey and Resend-blast every `waitlist_subscribers` row for that club. The same `verifyAuth` was copy-pasted into `analyze` (→ paid OpenAI + overwrote `ai_summary`) and `suggest` (→ free OpenAI proxy). **Now:** the survey's `club_id` is resolved *before* authorization and all three call `requireClubOfficer` / `requireAnyOfficer`. A bare JWT no longer passes anywhere.
 3. **`surveys` GET was unauthenticated** — returned every survey, draft, `ai_summary` and `created_by` for any `club_id` in the query string. **Now:** officer-gated like its POST/PATCH siblings; the password rides in the `x-admin-password` header (GET has no body) and the admin page was updated to send it.
 4. **Public survey POST let anyone overwrite another member's answers** — `respondentId` is caller-supplied and unverified, and the upsert keyed on it. **Now:** one submission per respondent — a second attempt returns **409** instead of replacing the first. Plus a 10/min rate limit.
-5. **`support/magic-link` — account-takeover surface.** Non-constant-time secret compare (a timing oracle on an endpoint that issues a login link for ANY account) and a **PostgREST filter injection**: raw user input was interpolated straight into the `.or()` phone lookup. **Now:** `checkSecret` (constant-time), the filter is built from **digits only** with a length guard, and a 5/min rate limit.
+5. **`support/magic-link`** — secret compare and phone lookup hardened. (The route itself was removed 2026-12-23.)
 6. **`admin/polish-bullets` used a plain `!==`** — the one drifted password compare in the repo. **Now:** constant-time via the shared helper.
 7. **Permissive CORS** — `origin.endsWith('.vercel.app')` reflected *any* attacker's preview deployment while `Allow-Headers` includes `Authorization`. **Now:** preview origins must match this project's own deployment prefixes; `Vary: Origin` added.
 8. **`tlo/register` HTML-injected the admin inbox** — name/phone/email interpolated raw into the notification email. **Now:** escaped through `esc()`. Both `tlo/register` and `dbm/subscribe` gained the email-format check `waitlist` already had, plus rate limits; `waitlist` got one too.
@@ -26,13 +26,12 @@
 ## 🟡 Still open (MEDIUM — accepted for now)
 
 - **One shared `ADMIN_PASSWORD` across 14 routes, sent in the request body** (so it lands in any body logging). Rate limiting now blunts brute force, but the real fix is per-user admin identity rather than a shared secret.
-- **Two secrets, two transports** (`ADMIN_PASSWORD` body/header + `SUPPORT_ADMIN_SECRET` header) for the same trust level — consolidate.
-- **`/support` and `/admin/member-access` are duplicate impersonation tools** behind different secrets; the impersonation log still records a static env `admin_email`, so it cannot say who actually pulled a link.
 - **No schema validation** (zod) anywhere — all validation is hand-rolled.
 - **Rate limiting is per-instance and in-memory** — a speed bump on serverless, not a wall. Durable limiting needs a shared store.
 - **No unsubscribe endpoint** for the email lists this site writes to.
 
 ## Invariants for any new site route
+- **Never add a route that signs in as, or makes a sign-in link for, another account.**
 - **Import auth from `lib/apiAuth.ts`. Never hand-roll a password compare or a token check** — that duplication is exactly what produced these holes.
 - Never expose the service-role key to the client; validate at the boundary; `upsert` with `onConflict` (AGENTS.md rule 4).
 - **A valid JWT proves authentication, never authorization.** Signup is open, so "somebody is logged in" includes minors and walk-ups. A route acting on club data calls `requireClubOfficer(request, body, clubId)` where `clubId` is derived from the RECORD, not the request body.

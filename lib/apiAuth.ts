@@ -42,12 +42,6 @@ export function checkPassword(provided: string, expected: string = ADMIN_PASSWOR
   return crypto.timingSafeEqual(a, b);
 }
 
-/** Constant-time compare for any shared secret (e.g. SUPPORT_ADMIN_SECRET). */
-export function checkSecret(provided: string | null, expected: string | undefined): boolean {
-  if (!expected || !provided) return false;
-  return checkPassword(provided, expected);
-}
-
 /** True when the request body carries the shared admin password. */
 export function hasAdminPassword(body: { password?: unknown } | null | undefined): boolean {
   const pw = body?.password;
