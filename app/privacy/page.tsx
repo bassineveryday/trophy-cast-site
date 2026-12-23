@@ -309,8 +309,8 @@ export default function PrivacyPage() {
                 <p className="mt-2">
                   For anglers under 18, TC Coach is typed only. Talking to TC Coach, logging a fish by
                   voice, reading a photo for you, and looking up gear are for anglers 18 and older. One
-                  exception: when you enter a tournament fish, the app can read its length from your
-                  measuring board picture.
+                  exception: when you log a fish, the app can read its length, and may suggest what
+                  kind it is, from your picture or video of it on a ruler or measuring board.
                 </p>
               </li>
               <li>
@@ -508,10 +508,10 @@ export default function PrivacyPage() {
                 older. The search words are public facts only (a lake, a fish, a rule); your name,
                 catches, spots, and anything else you told TC Coach are never put in a search.
                 TC Coach never searches the web for anglers under 18. It also reads the length of a
-                fish from pictures of it on a measuring board, for anglers 18 and older. That helps
-                fill in the length, and lets a tournament director check the length you typed.
-                For anglers 13 to 17 it does this for tournament fish only, and we do not save those
-                still pictures ourselves. The fish video you send in is still saved with your fish.
+                fish, and may suggest what kind it is, from pictures of it on a ruler or measuring
+                board, for anglers 13 and older. That helps fill in the length, and lets a tournament
+                director check the length you typed. For anglers 13 to 17, we do not save extra copies
+                of the pictures it reads. A fish photo or video you add is still saved with your fish.
                 For anglers 18 and older it also writes short lines about your catches, club answers,
                 announcements, meeting minutes, and lessons, picks the lake and depth out of a voice
                 note once it is in words, looks up gear, and reads a scale, gear, or tournament card
@@ -522,8 +522,8 @@ export default function PrivacyPage() {
               <li>
                 <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — for anglers 18
                 and older only. It writes some TC Coach replies, steps in when Claude is unavailable
-                for any job listed above except reading a measuring board, powers TC Coach&rsquo;s
-                voice, turns your speech into words, helps TC Coach save and find what you have told
+                for any job listed above except reading a ruler or measuring board, powers TC
+                Coach&rsquo;s voice, turns your speech into words, helps TC Coach save and find what you have told
                 it, and reads a notebook photo when you ask the app to read it for you. These
                 features are off for accounts of anglers under 18, and for accounts where the angler
                 has not confirmed their age.
