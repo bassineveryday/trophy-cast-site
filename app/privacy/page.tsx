@@ -512,16 +512,21 @@ export default function PrivacyPage() {
                 fill in the length, and lets a tournament director check the length you typed.
                 For anglers 13 to 17 it does this for tournament fish only, and we do not save those
                 still pictures ourselves. The fish video you send in is still saved with your fish.
+                For anglers 18 and older it also writes short lines about your catches, club answers,
+                announcements, meeting minutes, and lessons, picks the lake and depth out of a voice
+                note once it is in words, looks up gear, and reads a scale, gear, or tournament card
+                photo when you ask the app to read it for you.
                 Anthropic deletes what we send it within 30 days, unless it must keep it longer to
                 enforce its rules or follow the law.
               </li>
               <li>
                 <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — for anglers 18
-                and older only. It writes some TC Coach replies (and takes over if Claude is
-                unavailable), powers TC Coach&rsquo;s voice, turns your speech into words, helps TC
-                Coach save and find what you have told it, looks up gear, and reads a scale,
-                notebook, gear or tournament card photo when you ask the app to read it for you. These features are off for accounts of anglers under 18, and for
-                accounts where the angler has not confirmed their age.
+                and older only. It writes some TC Coach replies, steps in when Claude is unavailable
+                for any job listed above except reading a measuring board, powers TC Coach&rsquo;s
+                voice, turns your speech into words, helps TC Coach save and find what you have told
+                it, and reads a notebook photo when you ask the app to read it for you. These
+                features are off for accounts of anglers under 18, and for accounts where the angler
+                has not confirmed their age.
               </li>
               <li>
                 <strong className="text-copyLight">What TC Coach sends them</strong> — only what is
