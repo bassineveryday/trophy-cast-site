@@ -308,7 +308,9 @@ export default function PrivacyPage() {
                 </p>
                 <p className="mt-2">
                   For anglers under 18, TC Coach is typed only. Talking to TC Coach, logging a fish by
-                  voice, reading a photo for you, and looking up gear are for anglers 18 and older.
+                  voice, reading a photo for you, and looking up gear are for anglers 18 and older. One
+                  exception: when you enter a tournament fish, the app can read its length from your
+                  measuring board picture.
                 </p>
               </li>
               <li>
@@ -508,6 +510,8 @@ export default function PrivacyPage() {
                 TC Coach never searches the web for anglers under 18. It also reads the length of a
                 fish from pictures of it on a measuring board, for anglers 18 and older. That helps
                 fill in the length, and lets a tournament director check the length you typed.
+                For anglers 13 to 17 it does this for tournament fish only, and we do not save those
+                still pictures ourselves. The fish video you send in is still saved with your fish.
                 Anthropic deletes what we send it within 30 days, unless it must keep it longer to
                 enforce its rules or follow the law.
               </li>
