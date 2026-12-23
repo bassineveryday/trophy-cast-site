@@ -20,19 +20,18 @@
 
 ### Member-facing utility
 - `/survey/[id]` — public survey response page; anyone with the UUID can read an `active` survey and respond. Detail + the identity hole: `SITE_SECURITY_MODEL_PRD.md`.
-- `/support` — internal magic-link tool with **no route protection** (the form asks for the admin secret; the API validates it). Detail: `ADMIN_AND_SUPPORT_TOOLS_PRD.md`.
 
 ### Flyers — print/screenshot surfaces, publicly reachable
 - `/flyer` + `/flyer/print` · `/flyer/dbm` + `/flyer/dbm/print` — the SOP-compliant pairs (`FLYER_AND_MARKETING_SOP.md`).
 - `/flyer/dbm-juniors` — ⚠️ QR points at **`trophy-cast-mvp-v2.vercel.app`** (stale preview host, not prod), hardcodes Tai's name/email/phone, and has no `/print` sibling the SOP mandates.
 - `/flyer/catch-rate` — TLO half-sheet; its header comment documents a known gap (`/auth` drops the eventId).
 
-### Admin — 6 pages, client-side password gate
-`/admin` (the dashboard, ~2,100 lines) · `/admin/bugs` · `/admin/member-access` · `/admin/survey` · `/admin/survey/[id]/results` · `/admin/weekly-email` (~1,100 lines). All detailed in `ADMIN_AND_SUPPORT_TOOLS_PRD.md`.
+### Admin — 5 pages, client-side password gate
+`/admin` (the dashboard, ~2,100 lines) · `/admin/bugs` · `/admin/survey` · `/admin/survey/[id]/results` · `/admin/weekly-email` (~1,100 lines). All detailed in `ADMIN_AND_SUPPORT_TOOLS_PRD.md`.
 
 ## Data this site touches
 
-Every API route instantiates its **own service-role Supabase client inline** (three with `?? 'placeholder'` fallbacks, so a missing env var fails at runtime rather than boot). Tables read or written from the site: `waitlist_subscribers`, `bug_reports`, `profiles`, `user_sessions`, `surveys`, `survey_questions`, `survey_responses`, `support_impersonation_log`, plus read-only analytics over `catches`, `coach_interactions`, `ai_conversations`, `messages`, `conversations`, `announcements`, `tournament_registrations`, `tournament_events`.
+Every API route instantiates its **own service-role Supabase client inline** (three with `?? 'placeholder'` fallbacks, so a missing env var fails at runtime rather than boot). Tables read or written from the site: `waitlist_subscribers`, `bug_reports`, `profiles`, `user_sessions`, `surveys`, `survey_questions`, `survey_responses`, plus read-only analytics over `catches`, `coach_interactions`, `ai_conversations`, `messages`, `conversations`, `announcements`, `tournament_registrations`, `tournament_events`.
 
 External services: **Resend** (all email, from `cast@trophycast.app`), **Mailchimp** (DBM list), **OpenAI** (`gpt-4o-mini` for survey analysis/suggestions and weekly updates), **GitHub API** (weekly updates). No Twilio in this repo.
 
@@ -50,12 +49,13 @@ Build/tooling: no CI workflows exist (`.github/` holds only copilot files), no `
 
 ## Known drift & dead weight
 
+- Builds download the fonts from Google (`next/font/google` in `app/layout.tsx`). Google sometimes returns a font link with no file ending, and the build then stops with `An error occurred in next/font` / `Cannot read properties of null (reading '1')` (seen on Vercel 2026-12-23; other builds within minutes passed). A failed build leaves the live site as it was. The lasting fix is to keep the font files in this repo and load them with `next/font/local`.
 - `README.md` describes a *"static landing page"* whose *"waitlist CTA opens a mailto"* — inaccurate for 22 pages, 21 API routes, and real Supabase writes.
 - `WEBSITE_BRIEF.md` (2026-04-08) section order and gold `#D4AF37` are **superseded** by the July PRD (clubs before coach) and the `#C9A646` migration — not marked stale.
 - `FLYER_AND_MARKETING_SOP.md` lists only 4 flyers (missing dbm-juniors, catch-rate) and the retired gold.
 - `FLYER_COPY.md` (a Feb expo handout) and `LOGO_DEEP_DIVE_HANDOFF.md` (self-declared COMPLETED) are closed-out historical artifacts still filed alongside live references.
 - Six `flyer-*.png` screenshot scratch files sit at the repo root.
-- `/signup` + `/sign-up` duplicate; `/support` + `/admin/member-access` are the same capability behind two different secrets.
+- `/signup` + `/sign-up` duplicate.
 
 ## Related docs
 `SITE_SECURITY_MODEL_PRD.md` (⚠️ read this one) · `SIGNUP_AND_REGISTRATION_PRD.md` · `ADMIN_AND_SUPPORT_TOOLS_PRD.md` · `SITE_REFRESH_PRD_2026-07.md` (owns `/`) · `FLYER_AND_MARKETING_SOP.md` · `BRAND_GUIDE.md` · app repo `docs/product/INDEX.md`.

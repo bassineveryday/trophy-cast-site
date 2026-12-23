@@ -110,7 +110,6 @@ user-visible hits. Run it before any PR that touches copy.
 | `/clubs` | Your people — family clubs, a crew, a full club season. | Connection-first | **this doc** |
 | `/join` | **Trophy Cast only.** Where every flyer and QR lands. | Coach-first | **this doc** |
 | `/privacy`, `/terms`, `/sms-consent`, `/sms-optin-proof` | Legal + carrier compliance. | Neutral | ⬜ **unowned — see §7** |
-| `/support` | Staff impersonation tool at a public, guessable URL. | Internal | `ADMIN_AND_SUPPORT_TOOLS_PRD.md` |
 | `/flyer/*` | Print + screen flyers. | Per-flyer | `FLYER_AND_MARKETING_SOP.md` |
 | `/admin/*` | Officer/staff tools behind a shared password. | Internal | `ADMIN_AND_SUPPORT_TOOLS_PRD.md` |
 
@@ -232,17 +231,13 @@ _Verified 2026-09-09 against the app repo._
   those are filed with Twilio.
   - ⬜ Still open: `/sms-optin-proof` renders on hardcoded hex outside the design system while
     inheriting the marketing nav, so a carrier reviewer sees two pages that look like two sites.
-- ⚠️ **PARTLY CLOSED 2026-09-09 — `/support` is a member-impersonation console at a public,
-  guessable URL.** It now returns `noindex, nofollow` (as do all `/admin/*` and `/survey/*`), and
-  `robots.txt` disallows them. **That stops search engines; it does not stop a person who guesses the
-  URL.** The page still has no server-side auth — the admin secret is only checked by the API it
-  calls. Proper fix is a server-side gate on the route itself.
+- ✅ **CLOSED 2026-12-23 — `/support` was removed**, along with the other member sign-in tools.
 - 🔴 ✅ **FOUND AND REMOVED 2026-09-09 — a live Cloudinary API secret was committed in a PUBLIC repo.**
   Three one-off logo scripts (`fix-eagle-claw.mjs`, `fix-dbm-logos.mjs`, `remove-logo-backgrounds.mjs`)
   hardcoded `CLOUD_NAME`, `API_KEY` and `API_SECRET` as plaintext literals — no `process.env` anywhere.
-  `gh repo view` confirms this repo is **PUBLIC**. All three deleted. ⛔ **Deleting them does NOT undo
-  the exposure — the secret is still in git history and must be assumed compromised. Tai must rotate
-  the Cloudinary API secret.** That is the one item here only he can do.
+  `gh repo view` confirms this repo is **PUBLIC**. All three deleted. The old key was replaced and
+  switched off the same day (app repo `.github/LESSONS-LEARNED.md`, 2026-09-09), so the copy left in
+  git history no longer works.
 - ⬜ **No `robots.txt`** — ✅ closed; `app/robots.ts` and `app/sitemap.ts` now build as real routes,
   sitemap lists the 8 public pages only. Link-preview card fixed (solid image, `summary_large_image`,
   `siteName`/`url`), though the image is 300×300 where X wants ~1200×630 — a purpose-built share
