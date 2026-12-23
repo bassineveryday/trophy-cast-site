@@ -505,15 +505,18 @@ export default function PrivacyPage() {
                 conditions), TC Coach may search the web through Anthropic for anglers 18 and
                 older. The search words are public facts only (a lake, a fish, a rule); your name,
                 catches, spots, and anything else you told TC Coach are never put in a search.
-                TC Coach never searches the web for anglers under 18.
+                TC Coach never searches the web for anglers under 18. It also reads the length of a
+                fish from pictures of it on a measuring board, for anglers 18 and older. That helps
+                fill in the length, and lets a tournament director check the length you typed.
+                Anthropic deletes what we send it within 30 days, unless it must keep it longer to
+                enforce its rules or follow the law.
               </li>
               <li>
                 <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — for anglers 18
                 and older only. It writes some TC Coach replies (and takes over if Claude is
                 unavailable), powers TC Coach&rsquo;s voice, turns your speech into words, helps TC
-                Coach save and find what you have told it, looks up gear, and reads a scale, ruler,
-                measuring board, notebook, gear or tournament card photo when you ask the app to
-                read it for you. These features are off for accounts of anglers under 18, and for
+                Coach save and find what you have told it, looks up gear, and reads a scale,
+                notebook, gear or tournament card photo when you ask the app to read it for you. These features are off for accounts of anglers under 18, and for
                 accounts where the angler has not confirmed their age.
               </li>
               <li>
