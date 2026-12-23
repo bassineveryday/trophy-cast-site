@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { Montserrat, Raleway } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
 import { Navbar } from "@/components/Navbar";
@@ -8,8 +8,22 @@ import { Footer } from "@/components/Footer";
 import { siteContent } from "@/lib/content";
 import { TC_EMAIL_LOGOS } from "@/lib/brandAssets";
 
-const heading = Montserrat({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-heading" });
-const body = Raleway({ subsets: ["latin"], weight: ["400", "500"], variable: "--font-body" });
+// Google Fonts files (Montserrat, Raleway; Open Font License), kept here so a build never
+// depends on Google's font server. next/font/google failed a Vercel build on Dec 23, 2026.
+const heading = localFont({
+  src: [
+    { path: "./fonts/montserrat-latin.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/montserrat-latin.woff2", weight: "700", style: "normal" },
+  ],
+  variable: "--font-heading",
+});
+const body = localFont({
+  src: [
+    { path: "./fonts/raleway-latin.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/raleway-latin.woff2", weight: "500", style: "normal" },
+  ],
+  variable: "--font-body",
+});
 
 /** Link-preview image: solid background so it reads on any chat app's canvas. */
 const SHARE_IMAGE = {
