@@ -49,6 +49,7 @@ Build/tooling: no CI workflows exist (`.github/` holds only copilot files), no `
 
 ## Known drift & dead weight
 
+- Builds download the fonts from Google (`next/font/google` in `app/layout.tsx`). Google sometimes returns a font link with no file ending, and the build then stops with `An error occurred in next/font` / `Cannot read properties of null (reading '1')` (seen on Vercel 2026-12-23; other builds within minutes passed). A failed build leaves the live site as it was. The lasting fix is to keep the font files in this repo and load them with `next/font/local`.
 - `README.md` describes a *"static landing page"* whose *"waitlist CTA opens a mailto"* — inaccurate for 22 pages, 21 API routes, and real Supabase writes.
 - `WEBSITE_BRIEF.md` (2026-04-08) section order and gold `#D4AF37` are **superseded** by the July PRD (clubs before coach) and the `#C9A646` migration — not marked stale.
 - `FLYER_AND_MARKETING_SOP.md` lists only 4 flyers (missing dbm-juniors, catch-rate) and the retired gold.
