@@ -289,7 +289,7 @@ export default function SurveyPage() {
         </button>
 
         <p className="text-xs text-[#546674] text-center mt-4">
-          Your responses are stored securely by Trophy Cast and reviewed by Denver Bassmasters officers.
+          Your responses are stored securely by Trophy Cast and reviewed by the officers of the club that sent this survey.
         </p>
       </div>
     </div>

@@ -1,5 +1,7 @@
 # Trophy Cast — Flyer & Marketing Materials SOP
 
+> **2026-12-23:** `/flyer/dbm` and `/flyer/dbm/print` are retired and now send people to the home page (Tai took Denver Bassmasters off the site). Wherever this page says to copy them, copy `app/flyer/page.tsx` and `app/flyer/print/page.tsx` instead.
+
 _Last updated: March 12, 2026_
 
 This document is the Standard Operating Procedure for designing, building, and deploying promotional flyers and marketing materials for Trophy Cast. Follow this every time so the process is consistent and nothing important gets missed.
@@ -18,7 +20,7 @@ All flyers and marketing materials live as **Next.js pages** inside `trophy-cast
 - Built-in **Download PNG** button (3× resolution) for print/email
 - Built-in **Print** button for home printing with correct page margins
 - QR codes, sponsor logos, and copy are all version-controlled
-- Shareable URLs: hand someone `trophycast.app/flyer/dbm` and they can print it themselves
+- Shareable URLs: hand someone `trophycast.app/flyer` and they can print it themselves
 
 ---
 

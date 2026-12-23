@@ -11,7 +11,7 @@ const sampleMessages = [
   "Trophy Cast: Norton Lake tournament start time moved to 6AM due to weather. Msg & data rates may apply. Reply HELP for help, STOP to cancel.",
   "Trophy Cast [URGENT]: Tomorrow's Bartlett Lake tournament is cancelled. Check the app for details. Reply HELP for help, STOP to cancel.",
   "Trophy Cast: You're now opted in to club SMS alerts. Msg frequency varies. Msg & data rates may apply. Reply HELP for help, STOP to cancel.",
-  "Trophy Cast: Reminder - Denver BassMasters monthly meeting this Wednesday at 7PM. Msg & data rates may apply. Reply HELP for help, STOP to cancel.",
+  "Trophy Cast: Reminder - your club's monthly meeting is this Wednesday at 7PM. Msg & data rates may apply. Reply HELP for help, STOP to cancel.",
   "Trophy Cast: Pairings are live for Chatfield Reservoir. Open the app to confirm your boat and partner. Msg & data rates may apply. Reply HELP for help, STOP to cancel.",
 ];
 
@@ -283,7 +283,7 @@ export default function SmsConsentPage() {
               <div className="rounded-2xl border border-white/8 bg-midnight/55 p-5">
                 <p className="font-semibold text-copyLight">Campaign sample messages</p>
                 <p className="mt-2 text-sm text-copyMuted">
-                  These examples match the wording used for campaign verification.
+                  These examples show the kind of messages the program sends.
                 </p>
                 <ul className="mt-3 space-y-3 text-sm">
                   {sampleMessages.map((message) => (
@@ -302,14 +302,13 @@ export default function SmsConsentPage() {
                 Live App Context
               </p>
               <h2 className="mt-2 font-heading text-2xl font-extrabold text-white">
-                Additional public proof that Trophy Cast is a live club-management app
+                More screens from the live Trophy Cast app
               </h2>
             </div>
-            <div className="grid gap-4 md:grid-cols-3">
+            <div className="grid gap-4 md:grid-cols-2">
               {[
                 { src: "/screenshots/home-bite.png", title: "Home dashboard" },
                 { src: "/screenshots/tc-coach.png", title: "TC Coach" },
-                { src: "/screenshots/clubhouse.png", title: "Club operations" },
               ].map((image) => (
                 <div key={image.src} className="overflow-hidden rounded-2xl border border-white/8 bg-midnight/50">
                   <div className="relative h-64">
@@ -317,7 +316,7 @@ export default function SmsConsentPage() {
                       src={image.src}
                       alt={image.title}
                       fill
-                      sizes="(max-width: 768px) 100vw, 33vw"
+                      sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover object-top"
                     />
                   </div>
