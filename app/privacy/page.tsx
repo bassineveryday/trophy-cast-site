@@ -512,10 +512,12 @@ export default function PrivacyPage() {
                 board, for anglers 13 and older. That helps fill in the length, and lets a tournament
                 director check the length you typed. For anglers 13 to 17, we do not save extra copies
                 of the pictures it reads. A fish photo or video you add is still saved with your fish.
-                For anglers 18 and older it also writes short lines about your catches, club answers,
-                announcements, meeting minutes, and lessons, picks the lake and depth out of a voice
-                note once it is in words, looks up gear, and reads a scale, gear, or tournament card
-                photo when you ask the app to read it for you.
+                For anglers 18 and older it also writes short lines about your catches, your day, your
+                patterns, your trips, and your challenges, plus club answers, announcements, meeting
+                minutes, and lessons. It picks the lake and depth out of a voice note once it is in
+                words, helps TC Coach save what you have told it and look up fishing notes, looks up
+                gear, and reads a scale, gear, tournament card, or notebook photo when you ask the app
+                to read it for you.
                 Anthropic deletes what we send it within 30 days, unless it must keep it longer to
                 enforce its rules or follow the law.
               </li>
@@ -523,10 +525,9 @@ export default function PrivacyPage() {
                 <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — for anglers 18
                 and older only. It writes some TC Coach replies, steps in when Claude is unavailable
                 for any job listed above except reading a ruler or measuring board, powers TC
-                Coach&rsquo;s voice, turns your speech into words, helps TC Coach save and find what you have told
-                it, and reads a notebook photo when you ask the app to read it for you. These
-                features are off for accounts of anglers under 18, and for accounts where the angler
-                has not confirmed their age.
+                Coach&rsquo;s voice, turns your speech into words, and helps search club records and
+                fishing notes. These features are off for accounts of anglers under 18, and for
+                accounts where the angler has not confirmed their age.
               </li>
               <li>
                 <strong className="text-copyLight">What TC Coach sends them</strong> — only what is
