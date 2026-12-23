@@ -30,8 +30,6 @@ export async function POST(request: Request) {
   try {
     const body = await request.json();
     const rawEmail = String(body?.email ?? '').trim().toLowerCase();
-    const joinAs = body?.joinAs === 'club' ? 'club' : 'waitlist';
-    const rawClubName = String(body?.clubName ?? '').trim().slice(0, 200);
     const fish = FISH.has(String(body?.fish)) ? String(body.fish) : null;
     const src = String(body?.src ?? '').toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40) || null;
 
@@ -48,27 +46,23 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Too many requests. Try again shortly.' }, { status: 429 });
     }
 
-    // Was this email already on the list? (so a repeat join never re-sends)
-    let isNew = false;
-    if (sendWelcome) {
-      const { count } = await supabase
-        .from('waitlist_subscribers')
-        .select('id', { count: 'exact', head: true })
-        .eq('email', rawEmail);
-      isNew = (count ?? 0) === 0;
-    }
-
-    const { error } = await supabase
+    // This public form only ADDS an email to the general waitlist. An email that
+    // is already on the list keeps its row exactly as it is. The reply is the
+    // same either way, so the form never says who is on the list.
+    const { data: added, error } = await supabase
       .from('waitlist_subscribers')
       .upsert(
         {
           email: rawEmail,
-          role: joinAs,
-          club_name: joinAs === 'club' && rawClubName ? rawClubName : 'Trophy Cast',
+          role: 'waitlist',
+          club_name: 'Trophy Cast',
           ...(saveExtras ? { fish, src } : {}),
         },
-        { onConflict: 'email' },
-      );
+        { onConflict: 'email', ignoreDuplicates: true },
+      )
+      .select('id');
+    // Only a newly added row comes back, so a repeat join never re-sends.
+    const isNew = (added?.length ?? 0) > 0;
 
     if (error) {
       console.error('[waitlist] Supabase upsert failed:', error);

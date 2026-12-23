@@ -7,14 +7,14 @@
 
 | Path | Page | API | Writes | Sends |
 |---|---|---|---|---|
-| General waitlist | `/` + all feature pages (`WaitlistForm`) | `POST /api/waitlist` | upsert `waitlist_subscribers` on `email` | — |
+| General waitlist | `/` + all feature pages (`WaitlistForm`) | `POST /api/waitlist` | adds a row to `waitlist_subscribers`; an email already on the list keeps its row unchanged | — |
 | DBM club join | `/join` | `POST /api/dbm/subscribe` | Mailchimp list upsert + program tag, then upsert `waitlist_subscribers` | Resend confirmation to the registrant |
 | TLO Catch Rate | `/join/tlo` | `POST /api/tlo/register` | upsert `waitlist_subscribers` | Resend ×2 — `TLO_ADMIN_EMAIL` + registrant |
 | In-app bug report | (native app, not a site page) | `POST /api/bug-report` | `bug_reports` | Resend to `SUPPORT_ADMIN_EMAIL` |
 
 ## Rules that hold today
 
-- **Waitlist is the best-validated route:** regex email check, `joinAs` allow-listed to `club|waitlist`, `clubName` trimmed and capped at 200 chars.
+- **Waitlist is the best-validated route:** regex email check, throttled, and it only ever adds to the general waitlist (2026-12-23).
 - **DBM programs** are adult / juniors (ages 8–14) / high school, each mapped to a Mailchimp tag (`2026-Print-Flyer*`); the program value is allow-listed via a lookup map with a safe default.
 - **TLO species** are allow-listed to `bass|walleye|trout|carp`; the $20-per-species fee is computed client-side for display only — money is collected in person, never by this site.
 - **Bug report** is the model to copy: verifies a member JWT, writes the **server-derived** `user.id` (never a client value), rate-limits 1 per 60s per user, regex-validates the screenshot data-URL and caps it at 3.5 MB.
