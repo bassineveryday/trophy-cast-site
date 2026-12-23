@@ -307,7 +307,7 @@ export default function SmsConsentPage() {
             </div>
             <div className="grid gap-4 md:grid-cols-3">
               {[
-                { src: "/screenshots/home-dashboard.png", title: "Home dashboard" },
+                { src: "/screenshots/home-bite.png", title: "Home dashboard" },
                 { src: "/screenshots/tc-coach.png", title: "TC Coach" },
                 { src: "/screenshots/clubhouse.png", title: "Club operations" },
               ].map((image) => (

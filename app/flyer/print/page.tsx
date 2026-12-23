@@ -345,8 +345,8 @@ function FlyerCard() {
         <div style={{ display: 'flex', alignItems: 'center', gap: 4, flexWrap: 'wrap', justifyContent: 'center' }}>
           {[
             { num: '1', text: 'Plan your trip — advanced weather by TC Coach' },
-            { num: '2', text: 'Log a catch in under 15 seconds' },
-            { num: '3', text: 'Review your voice log anywhere' },
+            { num: '2', text: 'Log a fish in seconds' },
+            { num: '3', text: 'Look back at any catch, anywhere' },
           ].map((step, i, arr) => (
             <div key={step.num} style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
               <span style={{
@@ -394,15 +394,15 @@ function FlyerCard() {
         {/* Feature list */}
         <div style={{ padding: '5px 20px 12px', display: 'flex', flexDirection: 'column', background: CREAM }}>
           <p style={{ fontSize: 11, fontWeight: 900, color: NAVY, letterSpacing: '0.14em', textTransform: 'uppercase', margin: '0 0 4px', borderBottom: `2px solid ${GOLD}`, paddingBottom: 3 }}>
-            No other app does this.
+            What you get.
           </p>
           {[
-            { num: '01', title: 'Every cast. Auto-captured.', desc: 'Just say: species, lure, color, weight & water temp. Trophy Cast auto-logs GPS, time, weather, and barometric pressure around it — zero extra typing.' },
-            { num: '02', title: 'Your coach. Built on YOUR data.', desc: 'TC Coach learns from YOUR catches only — combining your voice log with pressure, weather, moon phase, wind & more.' },
+            { num: '01', title: 'Log a fish in seconds.', desc: 'Snap it, type it, or use an old photo. With location on, Trophy Cast adds the time, weather, and barometric pressure for you. 18 and older can say it out loud.' },
+            { num: '02', title: 'Your coach. Built on YOUR data.', desc: 'TC Coach learns from YOUR catches only — with the pressure, weather, moon phase, and wind from that day.' },
             { num: '03', title: 'Memory that never forgets.', desc: 'Every catch, every lure, every condition — logged and remembered. Your coach pulls from ALL of it to give you smarter advice every time out.' },
-            { num: '04', title: 'Today\'s conditions vs. your history.', desc: 'Pressure dropping? Front moving in? TC Coach looks back at every time you fished conditions just like today — and tells you what worked.' },
-            { num: '05', title: 'One app runs your whole club.', desc: 'Tournaments, meetings, Angler of the Year, live scoring, team chat — all in one spot. Never miss a tournament update again.' },
-            { num: '06', title: 'Built by anglers. Your grind stays yours.', desc: 'Built by real fishermen. Not influencers. And your GPS locations, sweet spots, practice routes? Sealed to your account. Nobody else sees them — not other anglers, not us.' },
+            { num: '04', title: 'Today\'s conditions vs. your history.', desc: 'Pressure dropping? Front moving in? Ask TC Coach. It looks back at your own fish from days like this one.' },
+            { num: '05', title: 'No club needed.', desc: 'Fish on your own or with family. Everyone 13 and older gets their own TC Coach, from day one.' },
+            { num: '06', title: 'Built by anglers. Your spots stay yours.', desc: 'Your GPS locations and practice routes are private to your account. We never show them to other anglers or put them on a public map.' },
           ].map((f, i, arr) => (
             <div key={f.num} style={{
               display: 'flex', gap: 6, alignItems: 'flex-start',
@@ -452,16 +452,9 @@ function FlyerCard() {
             {FLYER_SIGNUP_LABEL}
           </p>
           <p style={{ fontSize: 9, color: GOLD, fontWeight: 700, margin: '0 0 8px', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
-            Free early access
+            Join the waitlist · 13+
           </p>
 
-          {/* Clubs running on TC */}
-          <div style={{ borderTop: `1px solid ${MID_TEAL}`, paddingTop: 5, width: '100%', marginBottom: 6 }}>
-            <p style={{ fontSize: 8, fontWeight: 900, color: TEAL, letterSpacing: '0.08em', textTransform: 'uppercase', margin: '0 0 3px' }}>Clubs on Trophy Cast</p>
-            <p style={{ fontSize: 8.5, fontWeight: 800, color: NAVY, margin: '0 0 1px', fontFamily: "'Montserrat', sans-serif" }}>Denver BassMasters</p>
-            <p style={{ fontSize: 8.5, fontWeight: 800, color: NAVY, margin: '0 0 1px', fontFamily: "'Montserrat', sans-serif" }}>DBM Juniors</p>
-            <p style={{ fontSize: 8.5, fontWeight: 800, color: NAVY, margin: 0, fontFamily: "'Montserrat', sans-serif" }}>Front Range Bass Club</p>
-          </div>
 
           <div style={{ borderTop: `1px solid #eee`, paddingTop: 6, width: '100%' }}>
             <p style={{ fontSize: 8, fontWeight: 800, color: NAVY, margin: '0 0 3px', textTransform: 'uppercase', letterSpacing: '0.06em' }}>

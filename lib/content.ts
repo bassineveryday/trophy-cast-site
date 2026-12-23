@@ -59,9 +59,8 @@ export const siteContent = {
     { label: "TC Coach", href: "/coach" },
     { label: "For anglers", href: "/anglers" },
     { label: "How it works", href: "/#how" },
+    { label: "See the app", href: "/#screenshots" },
     { label: "Your people", href: "/clubs" },
-    { label: "The loop", href: "/#loop" },
-    { label: "Screenshots", href: "/#screenshots" },
     { label: "Trust", href: "/#trust" },
   ],
   hero: {
@@ -84,7 +83,7 @@ export const siteContent = {
         value: "Your catches become your record: your best lures, conditions and lakes — lake by lake — plus 30 trophies to chase.",
       },
     ],
-    statRibbon: "Talk to TC Coach by voice · Pick up past chats · Bite forecast · Log a fish from an old photo · 30 trophies · Lessons that fit how you fish · Your spots stay yours.",
+    statRibbon: "A plan for your lake · Pick up past chats · Bite forecast · Log a fish from an old photo · 30 trophies · Lessons that fit how you fish · Your spots stay yours.",
   },
   what: {
     id: "what",
@@ -108,7 +107,7 @@ export const siteContent = {
         emoji: "🎣",
         title: "No club needed",
         description:
-          "Join on your own and get your own TC Coach from day one. Fish solo, or with family and friends — the point isn't the app, it's getting out on the water.",
+          "Fish on your own and get your own TC Coach from day one. Got a family that fishes? You can make a family group too.",
       },
     ],
   },
@@ -121,13 +120,13 @@ export const siteContent = {
         emoji: "📸",
         title: "Fish & log",
         description:
-          "Snap a photo, speak your catch details — species, weight, lure, what you were thinking. Trophy Cast captures weather, GPS, barometric pressure, and moon phase automatically.",
+          "Snap a photo, pick an old one, or type it in. With location on, Trophy Cast adds the weather, barometric pressure, and moon phase for you.",
       },
       {
         emoji: "🧠",
-        title: "TC Coach responds",
+        title: "Ask TC Coach",
         description:
-          "Your coach reads the catch, the conditions, and your day — then gives you one specific insight. Not generic tips. YOUR patterns.",
+          "Ask about your catch, your lake, or your next trip. TC Coach answers from the fish you've logged and the conditions, not generic tips.",
       },
       {
         emoji: "🏆",
@@ -143,16 +142,17 @@ export const siteContent = {
     description:
       "Whether you fish bass, walleye, trout, or everything in between — Trophy Cast adapts to how you fish, not the other way around. The more you use it, the more it gives back.",
     bulletPoints: [
-      { emoji: "🎙️", text: "Voice-first logging — record catches without putting down your rod. Speak naturally and it handles the rest." },
-      { emoji: "🌦️", text: "Real-time weather with barometric pressure, moon phases, and conditions scoring — know what the fish know before you hit the water." },
-      { emoji: "🗺️", text: "Interactive catch map shows every fish you've logged, colored by species, with GPS pins on the water." },
-      { emoji: "🏆", text: "30 trophies to chase — from Photo Pro to 10 Bass Day. Your own catch photo becomes the trophy, and the room shows you the three you're closest to." },
-      { emoji: "📚", text: "Lessons picked for how you fish — a bass angler doesn't get buried in trout tips. Short reads you can finish at the ramp." },
       { emoji: "🕰️", text: "Got old fishing photos? Log them. The catch keeps the photo's date, so last season's fish count too." },
       { emoji: "🌅", text: "A bite forecast on your home screen — one honest verdict on whether today is worth fishing, one reason why, and your best window." },
-      { emoji: "🎬", text: "Video notes on the water — record a quick clip when you're on a pattern, build a personal library of techniques tied to real catches." },
-      { emoji: "💬", text: "Group chats for your crew — make a group like 'Jig Fishing Crew' or 'Weekend Crew' and share catch photos with the people you fish with." },
+      { emoji: "🏆", text: "30 trophies to chase — from First Catch to 10 Bass Day. The Trophy Room shows you the three you're closest to." },
+      { emoji: "📚", text: "Lessons picked for how you fish — a bass angler doesn't get buried in trout tips. Short reads you can finish at the ramp." },
+      { emoji: "🌦️", text: "Weather that matters for fishing — barometric pressure, wind, and moon phase, saved with each catch when location is on." },
+      { emoji: "🗺️", text: "A catch map only you can see. Fish logged with a location show up as pins, colored by species." },
+      { emoji: "🎬", text: "Video notes — record a quick clip when you're on a pattern and keep your own library of what worked." },
+      { emoji: "🎙️", text: "Hands full? Anglers 18 and older can say the catch out loud and Trophy Cast fills it in. Anyone can type it." },
+      { emoji: "📸", text: "Proud of one? Make a share card with your fish, the size, and the lake name. Never your exact spot." },
     ],
+    seeAll: { label: "Everything for anglers", href: "/anglers" },
   },
   coachInsights: {
     id: "coach",
@@ -160,26 +160,27 @@ export const siteContent = {
     description:
       "Log a catch and something quietly gets smarter. TC Coach remembers what you throw, where your confidence is, what worked when the pressure dropped — and coaches you like it's been in the boat all season. It doesn't tell you how to fish. It shows you how YOU fish, and helps you do it better.",
     bullets: [
-      { emoji: "🎯", text: "The more you fish, the better it knows you. Every catch teaches it something new about how you operate on the water." },
-      { emoji: "📊", text: "Pre-trip read-outs matched against YOUR history on YOUR water — not someone else's averages." },
-      { emoji: "🏆", text: "It knows your trophy progress. Unlock Photo Pro and it celebrates. One catch away from a milestone? It'll remind you." },
-      { emoji: "🔒", text: "Your spots never go anywhere — not to the internet, not to other anglers, not to us. Only you see your coaching." },
-      { emoji: "🎙️", text: "Talk it out. Type, or call TC Coach and just talk — then pick up any past chat right where you left off." },
       { emoji: "🗺️", text: "New to a lake? Tell TC Coach your lake and how you like to fish, and it gives you a plan for this time of year — and says so when it doesn't know your water." },
+      { emoji: "🎯", text: "The more you fish, the better it knows you. Every catch you log gives it more to work with." },
+      { emoji: "📊", text: "Ask before a trip. It looks at the season, the weather, and YOUR fish from that water — not someone else's averages." },
+      { emoji: "🔒", text: "Your spots stay yours. TC Coach never shows them, or your chats, to another angler." },
+      { emoji: "💬", text: "Pick up any past chat right where you left off." },
+      { emoji: "🎙️", text: "Anglers 18 and older can also talk to TC Coach out loud. Everyone 13 and up can type." },
     ],
+    seeAll: { label: "More about TC Coach", href: "/coach" },
   },
   gamificationLoop: {
     id: "loop",
-    title: "The engagement loop",
-    tagline: "Catch → Log → Learn → Unlock → Repeat",
+    title: "See yourself get better",
+    tagline: "Catch → Log → Learn",
     description:
-      "Trophy Cast isn't just a fishing log — it's a system designed to get you outside more. Every catch feeds your coach, moves you toward trophies, and builds your fishing identity. The loop is simple: the more you fish, the more you unlock. The more you unlock, the more you want to fish.",
+      "Trophy Cast isn't just a fishing log. Every fish you log teaches your coach, moves you toward trophies, and adds to a record of what works for you.",
     features: [
       {
         emoji: "🏆",
         title: "30 trophies to earn",
         description:
-          "Photo Pro, 10 Bass Day, Lake Specialist, Skunk-Proof — each trophy tracks a real fishing milestone. Earn them through effort, not luck.",
+          "First Catch, 10 Bass Day, Lake Specialist, Skunk-Proof — each trophy tracks a real fishing milestone. Earn them through effort, not luck.",
       },
       {
         emoji: "📚",
@@ -191,13 +192,13 @@ export const siteContent = {
         emoji: "🔥",
         title: "Streaks & momentum",
         description:
-          "Keep fishing and logging, and your streak grows. It's proof you're putting in the work.",
+          "Keep fishing and logging, and your streak grows. Anglers 13 to 17 choose whether to turn streaks on.",
       },
       {
         emoji: "📸",
         title: "Share your wins",
         description:
-          "Unlock a trophy? Generate a screenshot-ready share card — your trophy name, your photo, your stats. Show your crew what you earned.",
+          "Made a good catch? Make a share card with your fish, its size, and the lake name. Never your exact spot.",
       },
     ],
   },
@@ -205,7 +206,7 @@ export const siteContent = {
     id: "clubs",
     title: "Fish with your people",
     lead:
-      "Trophy Cast is built to help every angler get better, and TC Coach is at the heart of it. You don't need a club. Fish on your own, or bring your family and friends along and cheer each other on. If you're in a club, its page in the app is there for info.",
+      "Trophy Cast is built to help every angler get better, and TC Coach is at the heart of it. You don't need a club. Fish on your own, or make a family group. If you're in a club, its page in the app is there for info.",
     items: [
       {
         emoji: "🧠",
@@ -215,9 +216,9 @@ export const siteContent = {
       },
       {
         emoji: "🤝",
-        title: "Family and friends",
+        title: "Family groups",
         description:
-          "Fish with the people you care about. Share the day, celebrate each other's catches, and cheer each other on.",
+          "Make a family group and see the family's big fish together on one wall. Kids under 13 don't get their own account.",
       },
       {
         emoji: "🏠",
@@ -237,44 +238,14 @@ export const siteContent = {
     id: "screenshots",
     title: "See the app",
     caption:
-      "Real screens from the live Trophy Cast app — built with anglers, tested on the water.",
+      "Real screens from the Trophy Cast app. The angler, the fish, and the Coach answer shown are made up.",
     images: [
-      {
-        src: "/screenshots/home-dashboard.png",
-        alt: "Trophy Cast home dashboard with weather, streak tracking, and trophy carousel",
-        label: "Home dashboard",
-        comingSoon: false,
-      },
-      {
-        src: "/screenshots/log-catch.png",
-        alt: "Voice-first catch logging with photo capture",
-        label: "Catch logging",
-        comingSoon: false,
-      },
-      {
-        src: "/screenshots/tc-coach.png",
-        alt: "TC Coach insights drawn from your own catch history",
-        label: "TC Coach",
-        comingSoon: false,
-      },
-      {
-        src: "/screenshots/trophy-room.png",
-        alt: "Trophy Room — 30 trophies to earn, with collection progress",
-        label: "Trophy Room",
-        comingSoon: false,
-      },
-      {
-        src: "/screenshots/tournament-info.png",
-        alt: "Tournament info with schedule, launch times, and registration",
-        label: "Tournaments",
-        comingSoon: false,
-      },
-      {
-        src: "/screenshots/my-catches.png",
-        alt: "My Catches — every catch sorted and filtered by species, lure, and water",
-        label: "My Catches",
-        comingSoon: false,
-      },
+      { src: "/screenshots/coach-plan.png", alt: "TC Coach chat with a plan for Chatfield Reservoir built from the angler's own fish", label: "A plan from TC Coach", comingSoon: false },
+      { src: "/screenshots/tc-coach.png", alt: "The TC Coach page", label: "Your coach's home base", comingSoon: false },
+      { src: "/screenshots/log-catch.png", alt: "Log a fish: from an old photo, by voice for adults, or typed in", label: "Log a fish your way", comingSoon: false },
+      { src: "/screenshots/home-bite.png", alt: "Today's bite call for the angler's home lake", label: "Today's bite call", comingSoon: false },
+      { src: "/screenshots/catch-weather.png", alt: "A saved catch with its weather, pressure, wind, and moon phase", label: "Every catch keeps its weather", comingSoon: false },
+      { src: "/screenshots/trophy-room.png", alt: "Trophy Room showing the three trophies the angler is closest to", label: "Trophy Room", comingSoon: false },
     ],
   },
   trust: {
@@ -285,25 +256,25 @@ export const siteContent = {
         emoji: "🔒",
         title: "Your spots stay yours",
         description:
-          "Other fishing apps burn spots — yours never leave your account. Your GPS points, your fishing spots, and your patterns are locked to you. Not other users, not the internet, not us. Nobody.",
+          "Your fishing spots, map pins, and patterns are private to your account. We never show them to other anglers, put them on a public map, or sell them.",
       },
       {
         emoji: "🗑️",
         title: "Leave any time",
         description:
-          "Delete your account yourself in the app (Settings, then Delete my account), or from trophycast.app/delete-account. Your Coach notes, fish log, and spots are wiped.",
+          "Delete your account yourself in the app (Settings, then Delete my account), or from trophycast.app/delete-account. Your Coach notes, fish log, and spots go with it.",
       },
       {
         emoji: "💻",
         title: "Works on any device",
         description:
-          "Open Trophy Cast in any browser — phone, tablet, or desktop. No app store download required. You're fishing in seconds.",
+          "Open Trophy Cast in any browser — phone, tablet, or desktop. No app store needed.",
       },
     ],
   },
   midCta: {
     message:
-      "Fish solo or bring your crew — no club needed. Join the waitlist and we'll email you when it's your turn.",
+      "Fish solo or with family — no club needed. Join the waitlist and we'll email you when it's your turn.",
   },
   finalCta: {
     id: "waitlist",

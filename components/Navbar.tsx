@@ -17,7 +17,7 @@ export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
   return (
     <header id="top" className="sticky top-0 z-50 border-b border-white/5 bg-midnight/70 backdrop-blur-xl">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 sm:px-10">
-        <Link href="#top" className="flex items-center gap-3 text-copyLight">
+        <Link href="/" className="flex items-center gap-3 text-copyLight">
           <Image
             src={TC_LOGOS.icon256}
             alt="Trophy Cast logo"
@@ -28,7 +28,7 @@ export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
           />
           <div className="hidden sm:block">
             <p className="font-heading text-base font-bold tracking-wide text-copyLight">{brand.name}</p>
-            <p className="text-[11px] uppercase tracking-[0.24em] text-trophyGold/80">{brand.motto}</p>
+            <p className="whitespace-nowrap text-[9px] uppercase tracking-[0.12em] text-trophyGold/80">{brand.motto}</p>
           </div>
         </Link>
 
@@ -36,6 +36,7 @@ export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
           className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-copyLight lg:hidden"
           onClick={() => setOpen((prev) => !prev)}
           aria-label="Toggle navigation"
+          aria-expanded={open}
         >
           <span className="text-lg">{open ? "\u2715" : "\u2630"}</span>
         </button>

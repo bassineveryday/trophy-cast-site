@@ -54,7 +54,7 @@ export default function Page() {
           </div>
 
           {/* Two-column hero body */}
-          <div className="grid gap-16 lg:grid-cols-[1.1fr_0.9fr]">
+          <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:items-start lg:gap-16">
             <div className="space-y-6 sm:space-y-10">
               <div className="inline-flex items-center gap-3 rounded-full border border-trophyGold/40 bg-trophyGold/10 px-5 py-2 text-xs font-bold uppercase tracking-[0.2em] text-trophyGold shadow-glow backdrop-blur-sm">
                 <Icon />
@@ -116,9 +116,10 @@ export default function Page() {
           <div className="space-y-5">
             <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">{siteContent.coachInsights.title}</p>
             <p className="text-lg leading-relaxed text-copyLight">{siteContent.coachInsights.description}</p>
+            <CTAButton href={siteContent.coachInsights.seeAll.href} label={`${siteContent.coachInsights.seeAll.label} →`} variant="secondary" />
           </div>
           <ul className="space-y-4">
-            {siteContent.coachInsights.bullets.map((bullet) => (
+            {siteContent.coachInsights.bullets.slice(0, 4).map((bullet) => (
               <li key={bullet.text} className="card-hover flex items-start gap-4 rounded-2xl border border-white/5 bg-deepPanel/80 p-5">
                 <span className="emoji-icon shrink-0">{bullet.emoji}</span>
                 <span className="text-copyMuted">{bullet.text}</span>
@@ -156,9 +157,10 @@ export default function Page() {
           <div className="space-y-5">
             <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">{siteContent.anglers.title}</p>
             <p className="text-lg leading-relaxed text-copyLight">{siteContent.anglers.description}</p>
+            <CTAButton href={siteContent.anglers.seeAll.href} label={`${siteContent.anglers.seeAll.label} →`} variant="secondary" />
           </div>
           <ul className="space-y-4">
-            {siteContent.anglers.bulletPoints.map((point) => (
+            {siteContent.anglers.bulletPoints.slice(0, 4).map((point) => (
               <li key={point.text} className="card-hover flex items-start gap-4 rounded-2xl border border-white/5 bg-deepPanel/70 p-5">
                 <span className="emoji-icon shrink-0">{point.emoji}</span>
                 <span className="text-copyMuted">{point.text}</span>

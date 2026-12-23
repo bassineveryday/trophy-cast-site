@@ -16,11 +16,12 @@ export function ScreenshotGrid({ caption, images }: ScreenshotGridProps) {
   return (
     <div className="space-y-6">
       <p className="text-sm text-copyMuted">{caption}</p>
-      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {/* Phones: one row you swipe. Stacked, six tall screens added about 4,300 px of scrolling. */}
+      <div className="-mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 pb-3 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3" tabIndex={0} role="region" aria-label={caption}>
         {images.map((image) => (
           <figure
             key={image.src}
-            className="section-surface relative overflow-hidden rounded-3xl border border-white/5 p-5 text-center"
+            className="section-surface relative w-[70%] shrink-0 snap-center overflow-hidden sm:w-auto rounded-3xl border border-white/5 p-5 text-center"
           >
             {image.comingSoon && (
               <div className="absolute right-0 top-0 z-10 rounded-bl-xl bg-trophyGold px-3 py-1 text-xs font-bold uppercase tracking-wider text-midnight shadow-lg">

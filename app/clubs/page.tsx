@@ -1,8 +1,13 @@
-import { DeviceFrame } from "@/components/DeviceFrame";
 import { FeaturePageHero } from "@/components/FeaturePageHero";
 import { Section } from "@/components/Section";
 import { SignUpCta } from "@/components/SignUpCta";
 import { siteContent } from "@/lib/content";
+
+export const metadata = {
+  title: "Fish with your people — Trophy Cast",
+  description:
+    "No club needed. Fish on your own or with family, and everyone gets their own TC Coach.",
+};
 
 export default function ClubsPage() {
   return (
@@ -37,27 +42,6 @@ export default function ClubsPage() {
         </div>
       </Section>
 
-      {/* ── Screenshots ──────────────────────────────────────── */}
-      <Section variant="surfaceLifted">
-        <div className="flex flex-wrap items-start justify-center gap-8">
-          <DeviceFrame
-            src="/screenshots/clubhouse.png"
-            alt="Club home screen on phone"
-            type="phone"
-            label="Clubhouse on your phone"
-            className="w-48"
-          />
-          <DeviceFrame
-            src="/screenshots/ask-dbm.png"
-            alt="Ask DBM chat on phone"
-            type="phone"
-            label="Dock Talk — Ask DBM"
-            className="w-48"
-          />
-        </div>
-      </Section>
-
-
       {/* ── CTA ──────────────────────────────────────────────── */}
       <Section id="waitlist" variant="accent">
         <div className="space-y-6 text-center">
@@ -65,7 +49,7 @@ export default function ClubsPage() {
             Bring your people
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Everyone makes their own account and gets their own TC Coach. Then fish together.
+            Everyone 13 and older makes their own account and gets their own TC Coach.
           </p>
           <SignUpCta />
         </div>
