@@ -5,6 +5,12 @@ import { TCCoachBadge } from "@/components/TCCoachBadge";
 import { SignUpCta } from "@/components/SignUpCta";
 import { siteContent } from "@/lib/content";
 
+export const metadata = {
+  title: "TC Coach — Trophy Cast",
+  description:
+    "TC Coach is your own fishing coach. It learns from the fish you log and helps you plan your next trip.",
+};
+
 export default function CoachPage() {
   return (
     <>
@@ -33,19 +39,15 @@ export default function CoachPage() {
           </div>
           <div className="flex flex-col items-center gap-6">
             <DeviceFrame
-              src="/screenshots/tc-coach.png"
-              alt="TC Coach chat interface on phone"
+              src="/screenshots/coach-plan.png"
+              alt="TC Coach chat with a plan built from the angler's own fish"
               type="phone"
               label="Ask TC Coach anything"
               className="w-52"
             />
-            <DeviceFrame
-              src="/screenshots/performance-edge.png"
-              alt="Performance Edge coaching hub on desktop"
-              type="browser"
-              label="Performance Edge — desktop view"
-              className="w-full max-w-md"
-            />
+            <p className="max-w-xs text-center text-xs text-copyMuted">
+              A real screen from the app. The angler, fish, and answer are made up.
+            </p>
           </div>
         </div>
       </Section>
@@ -59,7 +61,7 @@ export default function CoachPage() {
             </p>
             <p className="max-w-3xl text-sm text-copyMuted">
               Straight answer: TC Coach reads what you logged and what the day looks like, and tells
-              you what it sees in your own fishing. It will not tell you the fish are biting, and it
+              you what it sees in your own fishing. It will not promise you the fish are biting, and it
               will not hand you somebody else&apos;s spot.
             </p>
           </div>
