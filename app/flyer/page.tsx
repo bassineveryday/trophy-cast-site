@@ -55,7 +55,7 @@ export default function FlyerPage() {
   return (
     <>
       {/* ── Page chrome (not printed) ── */}
-      {/* dangerouslySetInnerHTML (same as app/flyer/dbm/print/page.tsx): injecting
+      {/* dangerouslySetInnerHTML (same as app/flyer/print/page.tsx): injecting
           the CSS raw avoids React SSR-escaping quotes/brackets inside <style> text,
           which would otherwise cause a hydration mismatch. */}
       <style dangerouslySetInnerHTML={{ __html: `

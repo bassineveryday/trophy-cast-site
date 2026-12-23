@@ -10,6 +10,12 @@ const nextConfig = {
     return [
       { source: '/hwh', destination: HWH_SIGN_UP, permanent: false },
       { source: '/HWH', destination: HWH_SIGN_UP, permanent: false },
+      // Retired 2026-12-23 (Tai): the Denver Bassmasters flyer said things that are not true. Old links land on
+      // the home page. Its printed QR code went to the club's own site, never here. The flyer is in git history.
+      { source: '/flyer/dbm', destination: '/', permanent: false },
+      { source: '/flyer/dbm/print', destination: '/', permanent: false },
+      // Retired 2026-12-12: old one-day juniors flyer (Trophy Cast is 13+ only).
+      { source: '/flyer/dbm-juniors', destination: '/', permanent: false },
     ];
   },
 };
