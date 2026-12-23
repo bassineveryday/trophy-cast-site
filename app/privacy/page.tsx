@@ -22,7 +22,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 17, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 23, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -306,6 +306,10 @@ export default function PrivacyPage() {
                   confirms their age, age-dependent features stay switched off. TC Coach does not
                   search the web for anglers under 18.
                 </p>
+                <p className="mt-2">
+                  For anglers under 18, TC Coach is typed only. Talking to TC Coach, logging a fish by
+                  voice, reading a photo for you, and looking up gear are for anglers 18 and older.
+                </p>
               </li>
               <li>
                 <p className="font-semibold text-copyLight mb-1">
@@ -504,10 +508,13 @@ export default function PrivacyPage() {
                 TC Coach never searches the web for anglers under 18.
               </li>
               <li>
-                <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — writes some
-                TC Coach replies (and takes over if Claude is unavailable), powers TC
-                Coach&rsquo;s voice, and reads a scale, ruler, measuring board, notebook or
-                tournament card photo when you ask the app to read it for you.
+                <strong className="text-copyLight">Google Cloud (Vertex AI)</strong> — for anglers 18
+                and older only. It writes some TC Coach replies (and takes over if Claude is
+                unavailable), powers TC Coach&rsquo;s voice, turns your speech into words, helps TC
+                Coach save and find what you have told it, looks up gear, and reads a scale, ruler,
+                measuring board, notebook, gear or tournament card photo when you ask the app to
+                read it for you. These features are off for accounts of anglers under 18, and for
+                accounts where the angler has not confirmed their age.
               </li>
               <li>
                 <strong className="text-copyLight">What TC Coach sends them</strong> — only what is

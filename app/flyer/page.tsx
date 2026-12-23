@@ -328,8 +328,8 @@ export default function FlyerPage() {
             {[
               {
                 icon: '🎣',
-                title: 'Voice-first catch logging',
-                body: 'Log catches on the water in one breath. Trophy Cast remembers every detail.',
+                title: 'Log a fish in seconds',
+                body: 'Snap it, type it, or use an old photo. 18 and older can say it out loud.',
               },
               {
                 icon: 'coach',
@@ -343,13 +343,13 @@ export default function FlyerPage() {
               },
               {
                 icon: '🏆',
-                title: 'Tournaments & clubs built in',
-                body: 'Weigh-ins, AOY standings, member management, and live leaderboards — no spreadsheets.',
+                title: 'No club needed',
+                body: 'Fish on your own or with family. Everyone 13 and older gets their own TC Coach.',
               },
               {
                 icon: '💬',
-                title: 'Dock Talk community',
-                body: 'Real anglers, real clubs. Local tournaments, discussions, and DMs — no influencers.',
+                title: 'A plan for your lake',
+                body: 'Tell TC Coach your lake and how you fish. It says so when it doesn\'t know your water.',
               },
               {
                 icon: '⚡',
@@ -468,7 +468,7 @@ export default function FlyerPage() {
 
               {/* Social handles */}
               <p style={{ color: 'rgba(139,163,181,0.6)', fontSize: 11, margin: '12px 0 0' }}>
-                @TrophyCastApp  ·  Built by fishermen, for fishermen.
+                @TrophyCastApp  ·  For anglers 13 and older.
               </p>
             </div>
 
@@ -490,8 +490,7 @@ export default function FlyerPage() {
               margin: 0,
               lineHeight: 1.5,
             }}>
-              &ldquo;Built on real anglers. Not influencers. Denver BassMasters runs their
-              whole club here — tournaments, AOY, member management, and more.&rdquo;
+              Built by an angler, for anglers. Your spots stay yours.
             </p>
           </div>
 
@@ -505,7 +504,7 @@ export default function FlyerPage() {
           }}>
             {[
               { emoji: '🎣', value: '80+ screens', label: 'built for anglers' },
-              { emoji: '⚡', value: 'Voice-first', label: 'log in one breath' },
+              { emoji: '⚡', value: 'Old photos', label: 'count too' },
               { emoji: 'coach', value: 'TC Coach', label: 'knows your water' },
               { emoji: '🏆', value: '30 trophies', label: 'real milestones' },
             ].map((chip) => (
@@ -583,7 +582,7 @@ export default function FlyerPage() {
             <li><strong style={{ color: '#C9D3DA' }}>Screenshot it:</strong> Zoom out in your browser (Ctrl/Cmd −) until the full card fits, then screenshot. Paste directly into Canva.</li>
             <li><strong style={{ color: '#C9D3DA' }}>Save as PDF:</strong> Click &ldquo;Save as PDF / Print&rdquo; above → destination: &ldquo;Save as PDF&rdquo; → Letter size. Import into Canva or print directly.</li>
             <li><strong style={{ color: '#C9D3DA' }}>Canva tip:</strong> In Canva, create a new &ldquo;Letter&rdquo; design, import this screenshot as the background, then layer your own text/logo on top if needed.</li>
-            <li><strong style={{ color: '#C9D3DA' }}>QR code</strong> points live to <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> — the Trophy Cast signup page.</li>
+            <li><strong style={{ color: '#C9D3DA' }}>QR code</strong> points live to <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> — the Trophy Cast waitlist page.</li>
           </ul>
         </div>
 

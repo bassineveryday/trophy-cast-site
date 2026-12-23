@@ -22,7 +22,7 @@ export default function TermsPage() {
               Terms of Service
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 17, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 23, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -151,14 +151,13 @@ export default function TermsPage() {
                 to store, process, and use your data solely to operate and improve the Service.
               </li>
               <li>
-                We may use anonymized, aggregated fishing insights (e.g., &ldquo;green pumpkin is
-                trending in Colorado&rdquo;) to power regional TC Coach recommendations. This data
-                never identifies you individually.
+                TC Coach learns from your own fish and what you tell it, not from other anglers. We may
+                use counts that do not identify you (for example, how many new anglers log a first
+                fish) to improve Trophy Cast.
               </li>
               <li>
-                You can delete your account in the app (Settings, then Account Actions, then &ldquo;Delete my account&rdquo;) or by email. If you delete your account, we act on it as soon as we verify the request and complete deletion within 30 days, as described in our Privacy Policy. Anonymized
-                aggregate contributions may remain in aggregate models but cannot be traced back to
-                you.
+                You can delete your account in the app (Settings, then Account Actions, then &ldquo;Delete my account&rdquo;) or by email. If you delete your account, we act on it as soon as we verify the request and complete deletion within 30 days, as described in our Privacy Policy. Counts
+                that do not identify you may be kept.
               </li>
               <li>
                 Tournament results and club records may be retained by your club after account

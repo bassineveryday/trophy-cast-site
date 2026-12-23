@@ -4,13 +4,19 @@ import { Section } from "@/components/Section";
 import { SignUpCta } from "@/components/SignUpCta";
 import { siteContent } from "@/lib/content";
 
+export const metadata = {
+  title: "For anglers — Trophy Cast",
+  description:
+    "Log a fish in seconds, even from an old photo. Trophy Cast keeps the weather with it and shows you what works for you.",
+};
+
 export default function AnglersPage() {
   return (
     <>
       <FeaturePageHero
         eyebrow="Built for anglers first"
-        title={siteContent.anglers.description}
-        description="Log it in one breath. See your own patterns come into focus. Chase the next trophy. The app gets more useful the longer you use it."
+        title="Bass, walleye, trout, or a bit of everything"
+        description="Log a fish in seconds. See your own patterns come into focus. Chase the next trophy. The more you use it, the more it gives back."
       />
 
       {/* ── Feature bullets ──────────────────────────────────── */}
@@ -45,11 +51,11 @@ export default function AnglersPage() {
               {[
                 {
                   title: "Fast capture",
-                  description: "Photo-first and voice-assisted logging keeps the process lightweight while the bite is still on.",
+                  description: "Snap a photo or type it in while the bite is still on. Anglers 18 and older can also say it out loud.",
                 },
                 {
                   title: "Context preserved",
-                  description: "Time, place, and a 7-field weather snapshot stay attached automatically, while water temp remains something the angler can enter when they have the reading.",
+                  description: "With location on, the time, place, and weather are saved with the fish. You can add the water temp if you have it.",
                 },
                 {
                   title: "Season continuity",
@@ -70,17 +76,17 @@ export default function AnglersPage() {
           <div className="flex justify-center gap-6">
             <DeviceFrame
               src="/screenshots/log-catch.png"
-              alt="Quick Capture voice logging on phone"
+              alt="Log a fish screen: old photo, voice, or typed in"
               type="phone"
               label="Log on the water"
               className="w-48"
             />
             <DeviceFrame
-              src="/screenshots/review-catch.png"
-              alt="Review and edit catch on desktop"
-              type="browser"
-              label="Edit at home"
-              className="hidden w-72 self-center sm:block"
+              src="/screenshots/catch-weather.png"
+              alt="A saved catch with its weather, pressure, wind, and moon phase"
+              type="phone"
+              label="See it all at home"
+              className="hidden w-48 sm:block"
             />
           </div>
         </div>
@@ -93,13 +99,13 @@ export default function AnglersPage() {
             Why anglers stick with it
           </p>
           <p className="max-w-2xl text-sm text-copyMuted">
-            The product is built to make honest logging feel worth it, because the payoff shows up
-            later in your stats and season review instead of as empty busywork.
+            Logging a fish takes seconds. The payoff shows up later, in your stats and in better
+            answers from TC Coach.
           </p>
           <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {[
               "Confidence grows because the same log becomes your season record, not a throwaway note.",
-              "Cross-species support lets one angler keep everything in one system instead of splitting by app or spreadsheet.",
+              "Bass, trout, walleye, and ice fish all live in one place. No second app, no spreadsheet.",
               "Your notes and spots stay private to you. Nothing is shared unless you choose to share it.",
               "The more consistent your logging gets, the easier your patterns are to trust later.",
             ].map((bullet) => (
