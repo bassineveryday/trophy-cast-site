@@ -4,8 +4,8 @@ import type { NextRequest } from 'next/server';
 /**
  * Brute-force brake on the password-protected surfaces.
  *
- * WHY THIS EXISTS (2026-09-10). Every `/api/admin/*` route and the support
- * magic-link route are guarded by a SHARED password, compared constant-time and
+ * WHY THIS EXISTS (2026-09-10). Every `/api/admin/*` route is
+ * guarded by a SHARED password, compared constant-time and
  * failing closed — that part was already correct. What was missing was a limit on
  * how many times you may guess it. Measured against production: **12 wrong
  * passwords in a row against `/api/admin/dashboard-stats` returned 401 twelve
@@ -69,5 +69,5 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ['/api/admin/:path*', '/api/support/:path*'],
+  matcher: ['/api/admin/:path*'],
 };

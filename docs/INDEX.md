@@ -12,7 +12,7 @@
 
 ## 🚪 Flows
 - ✅ [SIGNUP_AND_REGISTRATION_PRD.md](SIGNUP_AND_REGISTRATION_PRD.md) — waitlist, DBM join, TLO Catch Rate, bug report: what each writes and sends.
-- ⚠️ [ADMIN_AND_SUPPORT_TOOLS_PRD.md](ADMIN_AND_SUPPORT_TOOLS_PRD.md) — the 6 admin pages, the magic-link impersonation tooling, and how "admin" is decided (a shared password, not an identity).
+- ⚠️ [ADMIN_AND_SUPPORT_TOOLS_PRD.md](ADMIN_AND_SUPPORT_TOOLS_PRD.md) — the 5 admin pages and how "admin" is decided (a shared password, not an identity).
 
 ## 🎨 Brand & marketing
 - ✅ [BRAND_GUIDE.md](BRAND_GUIDE.md) — canonical logo/brand reference per surface (2026-07-13, the most current brand doc). Color truth lives in the app repo.
