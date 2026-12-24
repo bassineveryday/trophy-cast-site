@@ -5,7 +5,7 @@ import { Check, X } from "lucide-react";
 export const metadata = {
   title: "Privacy Policy — Trophy Cast",
   description:
-    "Trophy Cast Privacy Policy. Your data belongs to you. We never sell or share your personal information with third parties.",
+    "Trophy Cast Privacy Policy. Your data belongs to you. We never sell your personal information, and we never share it for marketing.",
 };
 
 export default function PrivacyPage() {

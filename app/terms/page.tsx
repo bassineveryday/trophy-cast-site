@@ -72,7 +72,7 @@ export default function TermsPage() {
                   {[
                     "We will protect your data with the same diligence as a production service.",
                     "We will notify you before any significant data migration or reset.",
-                    "We will never sell or share your personal information with third parties.",
+                    "We will never sell your personal information, and we will never share it for marketing. Some companies help us run Trophy Cast, like the ones that store your data and send our emails. Our Privacy Policy says who they are.",
                     "Beta access is free. We will give reasonable advance notice before introducing paid tiers.",
                   ].map((item, i) => (
                     <li key={i} className="flex gap-2">
