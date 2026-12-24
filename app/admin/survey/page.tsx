@@ -264,6 +264,7 @@ function SurveyList({ password }: { password: string }) {
   const [loading, setLoading] = useState(true);
   const [actionLoading, setActionLoading] = useState<string | null>(null);
   const [message, setMessage] = useState('');
+  const [loadError, setLoadError] = useState('');
 
   const fetchSurveys = useCallback(async () => {
     setLoading(true);
@@ -273,10 +274,18 @@ function SurveyList({ password }: { password: string }) {
       const res = await fetch('/api/admin/surveys?club_id=DBM', {
         headers: { 'x-admin-password': password },
       });
-      const data = await res.json();
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        // A refused read is not "no surveys". The one-minute brake in middleware.ts
+        // counts these reads too, so a few quick actions in a row can land here.
+        // Keep the list already on screen and say what happened.
+        setLoadError(data.error || 'Could not load surveys. Try again.');
+        return;
+      }
+      setLoadError('');
       setSurveys(data.surveys ?? []);
     } catch {
-      setSurveys([]);
+      setLoadError('Network error. Could not load surveys.');
     } finally {
       setLoading(false);
     }
@@ -308,13 +317,21 @@ function SurveyList({ password }: { password: string }) {
   const handleClose = async (surveyId: string) => {
     if (!confirm('Close this survey? No more responses will be accepted.')) return;
     setActionLoading(surveyId);
+    setMessage('');
     try {
       const res = await fetch('/api/admin/surveys', {
         method: 'PATCH',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ password, surveyId, status: 'closed' }),
       });
-      if (res.ok) fetchSurveys();
+      if (!res.ok) {
+        const data = await res.json().catch(() => ({}));
+        setMessage(`❌ ${data.error || 'Could not close the survey. Try again.'}`);
+        return;
+      }
+      fetchSurveys();
+    } catch {
+      setMessage('❌ Network error.');
     } finally {
       setActionLoading(null);
     }
@@ -327,6 +344,16 @@ function SurveyList({ password }: { password: string }) {
   };
 
   if (loading) return <div className="text-[#546674] text-center py-8">Loading surveys...</div>;
+  if (loadError && surveys.length === 0) {
+    return (
+      <div className="text-center py-8">
+        <p className="text-red-300 text-sm">{loadError}</p>
+        <button onClick={fetchSurveys} className="mt-3 px-3 py-1.5 bg-[#2A4A5F] text-[#C9D3DA] text-sm rounded-lg hover:bg-[#3A5A6F]">
+          Try again
+        </button>
+      </div>
+    );
+  }
   if (surveys.length === 0) return <div className="text-[#546674] text-center py-8">No surveys yet. Create one above!</div>;
 
   return (
@@ -336,6 +363,7 @@ function SurveyList({ password }: { password: string }) {
       </h2>
 
       {message && <div className="text-sm px-4 py-2 rounded-lg bg-[#132532] text-[#C9D3DA]">{message}</div>}
+      {loadError && <div className="text-sm px-4 py-2 rounded-lg bg-[#132532] text-red-300">{loadError} This list may be out of date.</div>}
 
       {surveys.map((s) => (
         <div key={s.id} className="bg-[#162D3D] border border-[#2A4A5F] rounded-xl p-5">
