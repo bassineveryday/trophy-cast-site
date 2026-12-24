@@ -325,11 +325,15 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <p className="font-semibold text-copyLight mb-1">
-                  Shared youth surfaces show first names only
+                  What other people see about anglers 13 to 17
                 </p>
                 <p>
-                  Where catches appear to a club or a family group, minors are shown by first name
-                  only, and a catch location is never included.
+                  In a youth club, other members see a first name and last initial, with no profile
+                  photo. In an adult club and its tournaments, other people there see the full name
+                  and profile photo, the same as for an adult, on fish feeds, leaderboards, results,
+                  and messages. In a family group, the family sees the angler&rsquo;s name and photo.
+                  A fish shared with a club can show its photo and the name of the lake, but the
+                  exact spot is never included.
                 </p>
               </li>
               <li>
