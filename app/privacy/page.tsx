@@ -334,6 +334,8 @@ export default function PrivacyPage() {
                   name and profile photo. That includes fish feeds, leaderboards, results, sign-up
                   and boat lists, chats, and the angler&rsquo;s profile. Some lists show less. In a
                   family group, the family sees the angler&rsquo;s name and photo.
+                  The family also sees that angler&rsquo;s biggest fish (photo, kind, size and date) and their
+                  points, even if the angler didn&rsquo;t share it.
                   A fish shared with a club can show its photo and the name of the lake, but the
                   exact spot is never included.
                 </p>
