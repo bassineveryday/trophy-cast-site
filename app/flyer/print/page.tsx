@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { toPng } from 'html-to-image';
+import { CopyrightYear } from '@/components/CopyrightYear';
 import { TC_LOGOS } from '@/lib/brandAssets';
 import { FLYER_SIGNUP_LABEL, FLYER_SIGNUP_QR_IMAGE } from '@/lib/flyerSignup';
 
@@ -488,7 +489,7 @@ function FlyerCard() {
         flexShrink: 0,
       }}>
         <span style={{ color: GOLD, fontSize: 9.5, fontWeight: 800, letterSpacing: '0.08em' }}>Trophy Cast, Inc.</span>
-        <span style={{ color: CREAM, fontSize: 8.5, opacity: 0.6, fontFamily: "'Raleway', sans-serif" }}>© 2026 · Built for anglers, by anglers.</span>
+        <span style={{ color: CREAM, fontSize: 8.5, opacity: 0.6, fontFamily: "'Raleway', sans-serif" }}>© <CopyrightYear /> · Built for anglers, by anglers.</span>
         <span style={{ color: GOLD, fontSize: 9.5, fontWeight: 800 }}>www.trophycast.app</span>
       </div>
     </div>
