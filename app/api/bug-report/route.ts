@@ -1,26 +1,12 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 import { createClient } from '@supabase/supabase-js';
+import { corsHeaders } from '@/lib/apiAuth';
 import { bugReportHtml, bugReportText, BugReportData } from '@/lib/emails/bugReportNotification';
 
 const resend = process.env.RESEND_API_KEY
   ? new Resend(process.env.RESEND_API_KEY)
   : null;
-
-function corsHeaders(origin: string | null): Record<string, string> {
-  const isAllowed =
-    origin &&
-    (origin === 'https://trophycast.app' ||
-      origin.endsWith('.vercel.app') ||
-      /^http:\/\/localhost:\d+$/.test(origin));
-
-  const allowedOrigin = isAllowed ? origin : 'https://trophycast.app';
-  return {
-    'Access-Control-Allow-Origin': allowedOrigin,
-    'Access-Control-Allow-Methods': 'POST, OPTIONS',
-    'Access-Control-Allow-Headers': 'Content-Type, Authorization',
-  };
-}
 
 // Handle CORS preflight
 export async function OPTIONS(request: Request) {
