@@ -23,7 +23,7 @@ export default function TermsPage() {
               Terms of Service
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 23, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 24, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -72,8 +72,8 @@ export default function TermsPage() {
                   {[
                     "We will protect your data with the same diligence as a production service.",
                     "We will notify you before any significant data migration or reset.",
-                    "We will never sell or share your personal information with third parties.",
-                    "Beta access is free. We will give reasonable advance notice before introducing paid tiers.",
+                    "We will never sell your personal information, and we will never share it for marketing. Some companies help us run Trophy Cast, like the ones that store your data and send our emails. Our Privacy Policy says who they are.",
+                    "The app is free to use during beta. Some tournaments cost money to enter. We will give reasonable advance notice before we add a paid plan.",
                   ].map((item, i) => (
                     <li key={i} className="flex gap-2">
                       <Check className="text-trophyGold shrink-0 mt-0.5 h-4 w-4" strokeWidth={2.4} />
@@ -318,8 +318,7 @@ export default function TermsPage() {
             </p>
             <p className="mt-3">
               Our total liability to you for any claim arising from the use of the Service shall not
-              exceed the amount you paid for the Service in the preceding 12 months (currently $0
-              during beta).
+              exceed the amount you paid for the Service in the preceding 12 months.
             </p>
           </div>
 
