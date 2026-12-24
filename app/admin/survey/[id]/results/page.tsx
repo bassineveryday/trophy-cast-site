@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
-import { ArrowLeft, BarChart3, Sparkles, Loader2, Users } from 'lucide-react';
+import { ArrowLeft, BarChart3, Sparkles, Users } from 'lucide-react';
 import { useAdminAuth } from '@/lib/useAdminAuth';
 
 interface QuestionStat {
@@ -140,7 +140,6 @@ export default function SurveyResultsPage() {
   const { password, unlocked, unlock } = useAdminAuth();
   const [data, setData] = useState<SurveyResultData | null>(null);
   const [loading, setLoading] = useState(true);
-  const [analyzing, setAnalyzing] = useState(false);
   const [error, setError] = useState('');
 
   const fetchResults = useCallback(async () => {
@@ -163,27 +162,6 @@ export default function SurveyResultsPage() {
   useEffect(() => {
     if (unlocked) fetchResults();
   }, [unlocked, fetchResults]);
-
-  const handleAnalyze = async () => {
-    setAnalyzing(true);
-    try {
-      const res = await fetch(`/api/admin/surveys/${id}/analyze`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ password }),
-      });
-      const json = await res.json();
-      if (res.ok) {
-        fetchResults(); // Refresh to show new AI summary
-      } else {
-        setError(json.error);
-      }
-    } catch {
-      setError('Analysis failed.');
-    } finally {
-      setAnalyzing(false);
-    }
-  };
 
   if (!unlocked) return <PasswordGate onUnlock={unlock} />;
 
@@ -223,21 +201,11 @@ export default function SurveyResultsPage() {
                 <h3 className="text-sm font-semibold text-purple-300 flex items-center gap-1.5">
                   <Sparkles className="w-4 h-4" /> Ask DBM — Intelligence Report
                 </h3>
-                <button
-                  onClick={handleAnalyze}
-                  disabled={analyzing}
-                  className="flex items-center gap-1.5 px-3 py-1.5 bg-purple-800 text-purple-100 text-xs font-semibold rounded-lg hover:bg-purple-700 disabled:opacity-50"
-                >
-                  {analyzing ? <Loader2 className="w-3 h-3 animate-spin" /> : <Sparkles className="w-3 h-3" />}
-                  {data.survey.ai_summary ? 'Re-analyze' : 'Generate Analysis'}
-                </button>
               </div>
               {data.survey.ai_summary ? (
                 <div className="text-sm text-[#C9D3DA] whitespace-pre-wrap leading-relaxed">{data.survey.ai_summary}</div>
               ) : (
-                <p className="text-sm text-[#546674] italic">
-                  No analysis yet. Click &ldquo;Generate Analysis&rdquo; to have Ask DBM compile a full report from all responses.
-                </p>
+                <p className="text-sm text-[#546674] italic">The survey reader is switched off.</p>
               )}
             </div>
 

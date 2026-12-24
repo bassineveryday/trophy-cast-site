@@ -1,4 +1,5 @@
 import { TC_EMAIL_LOGOS } from '../brandAssets';
+import { copyrightYear } from '../copyrightYear';
 
 export interface WaitlistConfirmationOpts {
   /** Absolute URL for the club's logo — shown above the TC logo when set */
@@ -83,11 +84,8 @@ export function waitlistConfirmationHtml(
                 </table>
               </div>
 
-              <p style="margin:0 0 16px 0;font-size:14px;color:#94a3b8;line-height:1.6;">
-                Honestly — thank you. It means the world that you took the time to check out Trophy Cast and sign up. You'll be one of the first people notified when we open to the public, and I don't take that trust lightly.
-              </p>
               <p style="margin:0 0 28px 0;font-size:14px;color:#94a3b8;line-height:1.6;">
-                We're launching with our first club in March 2026. You're already ahead of the line.
+                Honestly — thank you. It means the world that you took the time to check out Trophy Cast and sign up. You'll be one of the first people notified when we open to the public, and I don't take that trust lightly.
               </p>
 
               <div style="background:#0a0e1a;border-radius:12px;padding:16px;border:1px solid #1e2d40;margin:0 0 20px 0;">
@@ -120,7 +118,7 @@ export function waitlistConfirmationHtml(
                 <a href="https://trophycast.app" style="color:#C9A646;text-decoration:none;">trophycast.app</a>
               </p>
               <p style="margin:0;font-size:11px;color:#1e2d40;">
-                &copy; 2026 Trophy Cast, Inc. &middot;
+                &copy; ${copyrightYear()} Trophy Cast, Inc. &middot;
                 <a href="mailto:cast@trophycast.app?subject=Unsubscribe" style="color:#334155;text-decoration:underline;">Unsubscribe from future emails</a>
               </p>
             </td>
@@ -149,8 +147,6 @@ What to expect:
 
 Honestly — thank you. It means the world that you took the time to check out Trophy Cast and sign up. You'll be one of the first people notified when we open to the public.
 
-We're launching with our first club in March 2026. You're already ahead of the line.
-
 App vs website:
 - Use the app on phone or computer: ${APP_URL}
 - Trophy Cast website: ${WEBSITE_URL}
@@ -161,7 +157,7 @@ Tai Hunt
 Founder, Trophy Cast, Inc.
 ${WEBSITE_URL}
 
-© 2026 Trophy Cast, Inc.
+© ${copyrightYear()} Trophy Cast, Inc.
 To unsubscribe from future emails, reply with "Unsubscribe" in the subject line.
 `;
 }

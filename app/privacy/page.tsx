@@ -1,4 +1,5 @@
 import { Container } from "@/components/Container";
+import { CopyrightYear } from "@/components/CopyrightYear";
 import { Check, X } from "lucide-react";
 
 export const metadata = {
@@ -605,7 +606,7 @@ export default function PrivacyPage() {
               .
             </p>
             <p className="mt-2 text-xs text-copyMuted">
-              © 2026 Trophy Cast, Inc. All rights reserved.
+              © <CopyrightYear /> Trophy Cast, Inc. All rights reserved.
             </p>
           </div>
 

@@ -33,7 +33,7 @@
 
 Every API route instantiates its **own service-role Supabase client inline** (three with `?? 'placeholder'` fallbacks, so a missing env var fails at runtime rather than boot). Tables read or written from the site: `waitlist_subscribers`, `bug_reports`, `profiles`, `user_sessions`, `surveys`, `survey_questions`, `survey_responses`, plus read-only analytics over `catches`, `coach_interactions`, `ai_conversations`, `messages`, `conversations`, `announcements`, `tournament_registrations`, `tournament_events`.
 
-External services: **Resend** (all email, from `cast@trophycast.app`), **Mailchimp** (DBM list), **OpenAI** (`gpt-4o-mini` for survey analysis/suggestions and weekly updates), **GitHub API** (weekly updates). No Twilio in this repo.
+External services: **Resend** (all email, from `cast@trophycast.app`), **Mailchimp** (DBM list), **OpenAI** (`gpt-4o-mini` for survey question suggestions, bullet polishing and weekly updates; survey analysis was switched off 2026-12-24), **GitHub API** (weekly updates). No Twilio in this repo.
 
 ## Rules & invariants (from `AGENTS.md`, 2026-05-29)
 

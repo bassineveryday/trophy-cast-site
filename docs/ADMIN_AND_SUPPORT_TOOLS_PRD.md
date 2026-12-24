@@ -10,7 +10,7 @@
 | `/admin` (~2,100 lines) | The dashboard: recharts graphs over 9 admin APIs — dashboard stats, analytics trends, growth metrics, usage insights, feature analytics, user activity, subscriber count, bug reports, Google Workspace folder IDs | `profiles`, `user_sessions`, `waitlist_subscribers`, `bug_reports`, `catches`, `coach_interactions`, `ai_conversations`, `messages`, `conversations`, `announcements`, `tournament_registrations`, `tournament_events` |
 | `/admin/bugs` | Bug triage queue, incl. `member_email`, `member_name`, `device_info`, `club_id` | `bug_reports`, `profiles` |
 | `/admin/survey` | Survey CRUD + AI question suggestions + send-blast | `surveys`, `survey_questions`, `waitlist_subscribers` |
-| `/admin/survey/[id]/results` | Results view + AI analysis, writes `ai_summary` back | `surveys`, `survey_questions`, `survey_responses` |
+| `/admin/survey/[id]/results` | Results view. The AI analysis was switched off 2026-12-24 (old saved `ai_summary` text still shows) | `surveys`, `survey_questions`, `survey_responses` |
 | `/admin/weekly-email` (~1,100 lines) | Weekly/promo composer: 6 audience types, deep-dive feature picker, Resend batch send (100/chunk), optional scheduled send | `waitlist_subscribers`, `profiles` |
 
 ## How access is decided
