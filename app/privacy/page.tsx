@@ -339,6 +339,10 @@ export default function PrivacyPage() {
                   A fish shared with a club can show its photo and the name of the lake, but the
                   exact spot is never included.
                 </p>
+                <p className="mt-2">
+                  In a family chat, everyone in that chat can read what an angler 13 to 17 posts there.
+                  Only people in that family&rsquo;s group can be added.
+                </p>
               </li>
               <li>
                 <p className="font-semibold text-copyLight mb-1">Parents and guardians</p>
