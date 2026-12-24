@@ -223,7 +223,7 @@ export default function TermsPage() {
                 your events. Message and data rates may apply.
               </p>
               <p>
-                To stop, turn off Text alerts in Settings → Trust Center, or reply{" "}
+                To stop, turn off Text alerts in Settings → Text alerts and privacy, or reply{" "}
                 <strong className="text-copyLight">STOP</strong> to any Trophy Cast text. For help,
                 reply <strong className="text-copyLight">HELP</strong> or email{" "}
                 <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">

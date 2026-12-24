@@ -204,7 +204,7 @@ export default function PrivacyPage() {
                 <p className="mb-2">You can turn texts on in any of these places:</p>
                 <ul className="space-y-2 mb-3">
                   {[
-                    "The Text alerts switch in Settings → Trust Center, in Edit Profile, or in your notification settings",
+                    "The Text alerts switch in Settings → Text alerts and privacy, in Edit Profile, or in your notification settings",
                     "The texts box when you set up your account",
                     "A one-time question in the app",
                     "The texts box when you sign up for Hard Water Hunters",
@@ -226,7 +226,7 @@ export default function PrivacyPage() {
                 <p className="font-semibold text-copyLight mb-1">How to Opt Out</p>
                 <p>
                   Turn off Text alerts in{" "}
-                  <strong className="text-copyLight">Settings → Trust Center</strong> at any time,
+                  <strong className="text-copyLight">Settings → Text alerts and privacy</strong> at any time,
                   or reply <strong className="text-copyLight">STOP</strong> to any Trophy Cast text.
                 </p>
               </div>
@@ -494,7 +494,7 @@ export default function PrivacyPage() {
                 <span className="text-trophyGold shrink-0 mt-0.5">→</span>
                 <span>
                   <strong className="text-copyLight">Opt out</strong> of analytics, TC Coach
-                  features, or SMS notifications at any time via Settings → Trust Center.
+                  features, or SMS notifications at any time via Settings → Text alerts and privacy.
                 </span>
               </li>
             </ul>

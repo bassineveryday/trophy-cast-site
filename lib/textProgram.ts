@@ -2,11 +2,12 @@
 export const FINE_PRINT =
   "Msg frequency varies. Msg & data rates may apply. Reply HELP for help, STOP to cancel.";
 
-export const SIGN_UP_WAYS = [
+export const SIGN_UP_WAYS: { title: string; where: string; words: string; more?: string }[] = [
   {
     title: "The Text alerts switch",
-    where: "In Settings → Trust Center, in Edit Profile, or in your notification settings.",
+    where: "In Settings → Text alerts and privacy, in Edit Profile, or in your notification settings.",
     words: `Text alerts. ${FINE_PRINT}`,
+    more: `In notification settings the switch says: “Text me when it's urgent. Texts from Trophy Cast for tournament-day updates, results, pairings, catch reviews, meetings, chat and urgent club news.” The same fine print is under it.`,
   },
   {
     title: "The texts box when you set up your account",
@@ -32,7 +33,7 @@ export const TEXT_RULES = [
   "Your choice: you don't need texts to have an account or fish a tournament.",
   "Starting setting: texts start off for new accounts. If you had texts on before we started saving each yes, we paused them. Open the app and tap yes to turn them back on.",
   "How often: it depends on your club and your events. Some months you may get none. Message and data rates may apply.",
-  "To stop: reply STOP to any Trophy Cast text, or turn off Text alerts in Settings → Trust Center.",
+  "To stop: reply STOP to any Trophy Cast text, or turn off Text alerts in Settings → Text alerts and privacy.",
   "For help: reply HELP or email cast@trophycast.app.",
   "Phone needed: a valid mobile number must be on your profile before you can turn texts on.",
 ];

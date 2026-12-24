@@ -23,6 +23,7 @@ export function TextProgram() {
               <p className="mt-2">
                 Words shown: <span className="text-copyLight">&ldquo;{way.words}&rdquo;</span>
               </p>
+              {way.more ? <p className="mt-2">{way.more}</p> : null}
             </li>
           ))}
         </ol>
