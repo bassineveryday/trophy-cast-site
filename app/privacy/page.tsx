@@ -341,8 +341,7 @@ export default function PrivacyPage() {
                 </p>
                 <p className="mt-2">
                   Some things show up for the family by themselves, without the angler choosing it: how
-                  many fish that angler caught this week, their fishing records and trophies, and their
-                  longest run of fishing days in a row. When the family runs a contest, every fish the
+                  many fish that angler caught this week, and their fishing records and trophies. When the family runs a contest, every fish the
                   angler logs that counts shows up there too, with the kind, the size, and the date and
                   time it was caught.
                 </p>
