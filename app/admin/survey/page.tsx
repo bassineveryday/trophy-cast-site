@@ -320,26 +320,6 @@ function SurveyList({ password }: { password: string }) {
     }
   };
 
-  const handleAnalyze = async (surveyId: string) => {
-    setActionLoading(surveyId);
-    setMessage('');
-    try {
-      const res = await fetch(`/api/admin/surveys/${surveyId}/analyze`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ password }),
-      });
-      const data = await res.json();
-      if (!res.ok) { setMessage(`❌ ${data.error}`); return; }
-      setMessage('✅ Analysis complete!');
-      fetchSurveys();
-    } catch {
-      setMessage('❌ Network error.');
-    } finally {
-      setActionLoading(null);
-    }
-  };
-
   const statusColors: Record<string, string> = {
     draft: 'bg-yellow-900/40 text-yellow-300 border-yellow-700',
     active: 'bg-green-900/40 text-green-300 border-green-700',
@@ -411,17 +391,6 @@ function SurveyList({ password }: { password: string }) {
             >
               <BarChart3 className="w-3.5 h-3.5" /> View Results
             </Link>
-
-            {(s.status === 'active' || s.status === 'closed') && (
-              <button
-                onClick={() => handleAnalyze(s.id)}
-                disabled={actionLoading === s.id}
-                className="flex items-center gap-1.5 px-3 py-1.5 bg-purple-800 text-purple-100 text-sm font-semibold rounded-lg hover:bg-purple-700 disabled:opacity-50"
-              >
-                {actionLoading === s.id ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Sparkles className="w-3.5 h-3.5" />}
-                Ask DBM — Analysis
-              </button>
-            )}
           </div>
 
           {s.ai_summary && (
