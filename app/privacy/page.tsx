@@ -340,6 +340,13 @@ export default function PrivacyPage() {
                   exact spot is never included.
                 </p>
                 <p className="mt-2">
+                  Some things show up for the family by themselves, without the angler choosing it: how
+                  many fish that angler caught this week, their fishing records and trophies, and their
+                  longest run of fishing days in a row. When the family runs a contest, every fish the
+                  angler logs that counts shows up there too, with the kind, the size, and the date and
+                  time it was caught.
+                </p>
+                <p className="mt-2">
                   In a family chat, everyone in that chat can read what an angler 13 to 17 posts there.
                   Only people in that family&rsquo;s group can be added.
                 </p>
