@@ -63,9 +63,11 @@ export default function DeleteAccountPage() {
           <div>
             <h2 className="font-heading text-lg font-bold text-trophyGold mb-3">What can stay</h2>
             <p>
-              Official tournament results a club already published (weights and places) can stay on the
-              club&rsquo;s results without your contact details, and payment records we must keep by law.
-              Backups clear on their normal schedule. See the{" "}
+              Tournament results (weights and places) stay so other anglers&rsquo; standings don&rsquo;t
+              change. They show as &ldquo;Former angler&rdquo;, not your name. Fish photos and videos you
+              sent in to a tournament stay with that tournament&rsquo;s records. Your club&rsquo;s own
+              records, like a club roster, belong to the club. We also keep payment records the law says
+              we must keep. Backups clear on their normal schedule. See the{" "}
               <a href="/privacy" className="text-trophyGold hover:underline">Privacy Policy</a> for details.
             </p>
           </div>
