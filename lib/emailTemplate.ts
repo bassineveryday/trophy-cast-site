@@ -1,5 +1,6 @@
 // Shared email template logic — used by both the send and preview API routes.
 import { TC_EMAIL_LOGOS } from './brandAssets';
+import { copyrightYear } from './copyrightYear';
 
 const MEET_LINK = 'https://meet.google.com/kys-cuub-idb';
 const MEET_DIAL = '+1 423-657-0191 · PIN: 272 760 211#';
@@ -132,7 +133,7 @@ export function buildEmailHtml(opts: {
 
     <!-- Footer -->
     <div style="text-align:center;padding:24px 0 8px;">
-      <p style="color:#546674;font-size:13px;margin:0;">© 2026 Trophy Cast, Inc. &middot; <a href="https://trophycast.app" style="color:#546674;text-decoration:none;">trophycast.app</a></p>
+      <p style="color:#546674;font-size:13px;margin:0;">© ${copyrightYear()} Trophy Cast, Inc. &middot; <a href="https://trophycast.app" style="color:#546674;text-decoration:none;">trophycast.app</a></p>
       <p style="color:#546674;font-size:12px;margin:8px 0 0;">
         <a href="mailto:cast@trophycast.app?subject=Unsubscribe" style="color:#546674;text-decoration:underline;">Unsubscribe from these emails</a>
       </p>
@@ -236,7 +237,7 @@ export function buildPromoEmailHtml(opts: {
     ${noteBlock}
 
     <div style="text-align:center;padding:24px 0 8px;">
-      <p style="color:#546674;font-size:13px;margin:0;">© 2026 Trophy Cast, Inc. &middot; <a href="https://trophycast.app" style="color:#546674;text-decoration:none;">trophycast.app</a></p>
+      <p style="color:#546674;font-size:13px;margin:0;">© ${copyrightYear()} Trophy Cast, Inc. &middot; <a href="https://trophycast.app" style="color:#546674;text-decoration:none;">trophycast.app</a></p>
       <p style="color:#546674;font-size:12px;margin:8px 0 0;">
         <a href="mailto:cast@trophycast.app?subject=Unsubscribe" style="color:#546674;text-decoration:underline;">Unsubscribe from these emails</a>
       </p>
@@ -300,7 +301,7 @@ export function buildSurveyEmailHtml(opts: {
 
     <!-- Footer -->
     <div style="text-align:center;padding:24px 0 0;">
-      <p style="color:#546674;font-size:12px;margin:0;">&copy; ${new Date().getFullYear()} Trophy Cast &middot; <a href="https://trophycast.app" style="color:#546674;">trophycast.app</a></p>
+      <p style="color:#546674;font-size:12px;margin:0;">&copy; ${copyrightYear()} Trophy Cast &middot; <a href="https://trophycast.app" style="color:#546674;">trophycast.app</a></p>
     </div>
   </div>
 </body>
