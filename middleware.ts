@@ -18,6 +18,12 @@ import type { NextRequest } from 'next/server';
  * ⚠️ This is per-instance memory, not a shared store. On serverless it blunts a
  * single-source brute force, it does not defeat a distributed one. The password
  * itself is still the real wall — this buys time and makes hammering loud.
+ *
+ * WHAT COUNTS AS A GUESS (2026-12-24). This used to count POSTs only, but the password
+ * also arrives in a PATCH body and in the `x-admin-password` header on GETs
+ * (`/api/admin/surveys` and `/api/admin/surveys/[id]/results`), so those guesses were
+ * free. Now every method that can carry a body counts, and so does a GET/HEAD that
+ * brings the password header. A plain GET (an officer's bearer token) is never counted.
  */
 
 const WINDOW_MS = 60_000; // 1 minute
@@ -48,12 +54,26 @@ function clientIp(request: NextRequest): string {
   return forwarded.split(',')[0]?.trim() || 'unknown';
 }
 
-export function middleware(request: NextRequest) {
-  // Only POSTs carry a password guess; GETs on these routes are already 401'd
-  // by the route itself and are not worth throttling.
-  if (request.method !== 'POST') return NextResponse.next();
+function carriesPasswordGuess(request: NextRequest): boolean {
+  if (request.method === 'OPTIONS') return false;
+  if (request.method === 'GET' || request.method === 'HEAD') {
+    return request.headers.has('x-admin-password');
+  }
+  return true;
+}
 
-  const key = `${request.nextUrl.pathname}:${clientIp(request)}`;
+/**
+ * One counter per route, not per survey: the id in `/surveys/<id>/results` can be any
+ * text and the password is still checked, so a new id each time would mean a new counter.
+ */
+function surface(pathname: string): string {
+  return pathname.replace(/^(\/api\/admin\/surveys\/)[^/]+(\/[^/]+)/, '$1[id]$2');
+}
+
+export function middleware(request: NextRequest) {
+  if (!carriesPasswordGuess(request)) return NextResponse.next();
+
+  const key = `${surface(request.nextUrl.pathname)}:${clientIp(request)}`;
 
   if (tooManyAttempts(key)) {
     return NextResponse.json(
