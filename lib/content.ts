@@ -210,7 +210,7 @@ export const siteContent = {
     items: [
       {
         emoji: "🧠",
-        title: "A coach for everyone",
+        title: "A coach that learns you",
         description:
           "Every angler 18 and older gets their own TC Coach. It learns from each person's own catches, so a first-timer and a longtime angler both get help that fits them.",
       },
