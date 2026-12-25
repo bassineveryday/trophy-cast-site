@@ -402,7 +402,7 @@ function FlyerCard() {
             { num: '02', title: 'Your coach. Built on YOUR data.', desc: 'TC Coach learns from YOUR catches only — with the pressure, weather, moon phase, and wind from that day.' },
             { num: '03', title: 'Memory that never forgets.', desc: 'Every catch, every lure, every condition — logged and remembered. Your coach pulls from ALL of it to give you smarter advice every time out.' },
             { num: '04', title: 'Today\'s conditions vs. your history.', desc: 'Pressure dropping? Front moving in? Ask TC Coach. It looks back at your own fish from days like this one.' },
-            { num: '05', title: 'No club needed.', desc: 'Fish on your own or with family. Everyone 13 and older gets their own TC Coach, from day one.' },
+            { num: '05', title: 'No club needed.', desc: 'Fish on your own or with family. Anglers 18 and older get their own TC Coach, from day one.' },
             { num: '06', title: 'Built by anglers. Your spots stay yours.', desc: 'Your GPS locations and practice routes are private to your account. We never show them to other anglers or put them on a public map.' },
           ].map((f, i, arr) => (
             <div key={f.num} style={{

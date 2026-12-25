@@ -165,7 +165,7 @@ export const siteContent = {
       { emoji: "📊", text: "Ask before a trip. It looks at the season, the weather, and YOUR fish from that water — not someone else's averages." },
       { emoji: "🔒", text: "Your spots stay yours. TC Coach never shows them, or your chats, to another angler." },
       { emoji: "💬", text: "Pick up any past chat right where you left off." },
-      { emoji: "🎙️", text: "Anglers 18 and older can also talk to TC Coach out loud. Everyone 13 and up can type." },
+      { emoji: "🎙️", text: "TC Coach is for anglers 18 and older. Type to it, or talk to it out loud." },
     ],
     seeAll: { label: "More about TC Coach", href: "/coach" },
   },
@@ -210,9 +210,9 @@ export const siteContent = {
     items: [
       {
         emoji: "🧠",
-        title: "A coach for everyone",
+        title: "A coach that learns you",
         description:
-          "Every angler gets their own TC Coach. It learns from each person's own catches, so a first-timer and a longtime angler both get help that fits them.",
+          "Every angler 18 and older gets their own TC Coach. It learns from each person's own catches, so a first-timer and a longtime angler both get help that fits them.",
       },
       {
         emoji: "🤝",
