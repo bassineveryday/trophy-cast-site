@@ -201,36 +201,31 @@ export default function TermsPage() {
               6. SMS Notifications
             </h2>
             <p className="mb-3">
-              The Trophy Cast SMS Notifications program sends transactional club-management alerts to
-              members who have deliberately enabled SMS Notifications in Settings → Trust Center →
-              SMS Notifications. The toggle is off by default and consent is separate from account
-              creation, tournament registration, or any other agreement. These messages are limited
-              to:
+              Trophy Cast SMS Notifications are texts about your club, your tournaments and your
+              account. They go only to confirmed adults who have texts turned on. They can cover:
             </p>
             <ul className="space-y-2 mb-4">
-              <li className="flex gap-2">
-                <span className="text-trophyGold shrink-0 mt-0.5">·</span>
-                <span>Tournament reminders and cancellation notices</span>
-              </li>
-              <li className="flex gap-2">
-                <span className="text-trophyGold shrink-0 mt-0.5">·</span>
-                <span>Urgent club announcements</span>
-              </li>
-              <li className="flex gap-2">
-                <span className="text-trophyGold shrink-0 mt-0.5">·</span>
-                <span>Direct messages within the app (if enabled)</span>
-              </li>
+              {[
+                "Tournament reminders, changes and cancellations",
+                "Results, pairings, catch reviews and big fish",
+                "Meetings, chat messages and urgent club news",
+              ].map((kind) => (
+                <li key={kind} className="flex gap-2">
+                  <span className="text-trophyGold shrink-0 mt-0.5">·</span>
+                  <span>{kind}</span>
+                </li>
+              ))}
             </ul>
             <div className="space-y-3">
               <p>
-                We never send marketing SMS messages. Message frequency varies based on tournament
-                schedules and club activity and typically ranges from 5 to 20 messages per month
-                across all recipients. Message and data rates may apply.
+                Texts are your choice. You don&apos;t need them to have an account or fish a
+                tournament. We never send marketing texts. How many you get depends on your club and
+                your events. Message and data rates may apply.
               </p>
               <p>
-                To opt out, toggle SMS Notifications off in Settings → Trust Center, or reply{" "}
-                <strong className="text-copyLight">STOP</strong> to any Trophy Cast message. For
-                support, reply <strong className="text-copyLight">HELP</strong> or contact{" "}
+                To stop, turn off Text alerts in Settings → Text alerts and privacy, or reply{" "}
+                <strong className="text-copyLight">STOP</strong> to any Trophy Cast text. For help,
+                reply <strong className="text-copyLight">HELP</strong> or email{" "}
                 <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
                   cast@trophycast.app
                 </a>

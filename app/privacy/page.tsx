@@ -193,43 +193,52 @@ export default function PrivacyPage() {
               SMS Notifications
             </h2>
             <p className="mb-4">
-              Trophy Cast may send transactional SMS messages to members who have opted in. These
-              messages include tournament reminders, cancellation notices, and urgent club
-              announcements. We never send marketing SMS messages.
+              Trophy Cast can text adults who have texts turned on. We text only accounts confirmed
+              as 18 or older. Texts can cover tournament reminders, changes and cancellations,
+              results, pairings, catch reviews, big fish, meetings, chat messages and urgent club
+              news. We never send marketing texts.
             </p>
             <div className="space-y-4">
               <div>
                 <p className="font-semibold text-copyLight mb-1">How to Opt In</p>
+                <p className="mb-2">You can turn texts on in any of these places:</p>
+                <ul className="space-y-2 mb-3">
+                  {[
+                    "The Text alerts switch in Settings → Text alerts and privacy, in Edit Profile, or in your notification settings",
+                    "The texts box when you set up your account",
+                    "A one-time question in the app",
+                    "The texts box when you sign up for Hard Water Hunters",
+                  ].map((place) => (
+                    <li key={place} className="flex gap-2">
+                      <span className="text-trophyGold shrink-0 mt-0.5">·</span>
+                      <span>{place}</span>
+                    </li>
+                  ))}
+                </ul>
                 <p>
-                  Open the app and go to{" "}
-                  <strong className="text-copyLight">
-                    Settings → Trust Center → SMS Notifications
-                  </strong>
-                  . The toggle is off by default. A member must deliberately switch SMS
-                  Notifications on to consent to receive transactional SMS messages from Trophy
-                  Cast. This consent is standalone and is not bundled with account creation,
-                  tournament registration, or any other agreement.
+                  The boxes start empty. Texts are your choice. You don&apos;t need them to have an
+                  account or fish a tournament. Texts start off for new accounts. If you had
+                  texts on before we started saving each yes, we paused them. Open the app and tap yes to
+                  turn them back on.
                 </p>
               </div>
               <div>
                 <p className="font-semibold text-copyLight mb-1">How to Opt Out</p>
                 <p>
-                  Toggle SMS Notifications off in{" "}
-                  <strong className="text-copyLight">Settings → Trust Center</strong> at any time,
-                  or reply <strong className="text-copyLight">STOP</strong> to any Trophy Cast
-                  message. You will receive one confirmation and no further messages.
+                  Turn off Text alerts in{" "}
+                  <strong className="text-copyLight">Settings → Text alerts and privacy</strong> at any time,
+                  or reply <strong className="text-copyLight">STOP</strong> to any Trophy Cast text.
                 </p>
               </div>
               <div>
                 <p className="font-semibold text-copyLight mb-1">Message Frequency &amp; Rates</p>
                 <p>
-                  Message frequency varies based on club activity and typically ranges from 5 to 20
-                  messages per month across all recipients. Message and data rates may apply. For
-                  help, reply <strong className="text-copyLight">HELP</strong> or contact{" "}
+                  How many texts you get depends on your club and your events. Some months you may
+                  get none. Message and data rates may apply. For help, reply{" "}
+                  <strong className="text-copyLight">HELP</strong> or email{" "}
                   <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
                     cast@trophycast.app
-                  </a>
-                  .
+                  </a>.
                 </p>
               </div>
               <div>
@@ -406,7 +415,8 @@ export default function PrivacyPage() {
                 <strong className="text-copyLight">What can outlive deletion</strong> — results and
                 standings from a tournament you competed in remain part of that club&rsquo;s official
                 record and show as &ldquo;Former angler&rdquo;, fish photos and videos you sent in to a
-                tournament stay with that tournament&rsquo;s records, and anonymized, aggregated statistics that cannot identify you may be
+                tournament stay with that tournament&rsquo;s records, a line showing if you said yes or no to texts stays with
+                your phone number removed, and anonymized, aggregated statistics that cannot identify you may be
                 retained. We may also keep information we are legally required to keep.
               </li>
               <li>
@@ -485,7 +495,7 @@ export default function PrivacyPage() {
                 <span className="text-trophyGold shrink-0 mt-0.5">→</span>
                 <span>
                   <strong className="text-copyLight">Opt out</strong> of analytics, TC Coach
-                  features, or SMS notifications at any time via Settings → Trust Center.
+                  features, or SMS notifications at any time via Settings → Text alerts and privacy.
                 </span>
               </li>
             </ul>
