@@ -344,7 +344,7 @@ export default function FlyerPage() {
               {
                 icon: '🏆',
                 title: 'No club needed',
-                body: 'Fish on your own or with family. Everyone 13 and older gets their own TC Coach.',
+                body: 'Fish on your own or with family. Anglers 18 and older get their own TC Coach.',
               },
               {
                 icon: '💬',

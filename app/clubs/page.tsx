@@ -6,7 +6,7 @@ import { siteContent } from "@/lib/content";
 export const metadata = {
   title: "Fish with your people — Trophy Cast",
   description:
-    "No club needed. Fish on your own or with family, and everyone gets their own TC Coach.",
+    "No club needed. Fish on your own or with family, and every adult gets their own TC Coach.",
 };
 
 export default function ClubsPage() {
@@ -49,7 +49,7 @@ export default function ClubsPage() {
             Bring your people
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Everyone 13 and older makes their own account and gets their own TC Coach.
+            Everyone 13 and older makes their own account. Anglers 18 and older get their own TC Coach.
           </p>
           <SignUpCta />
         </div>
