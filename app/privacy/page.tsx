@@ -415,7 +415,8 @@ export default function PrivacyPage() {
                 <strong className="text-copyLight">What can outlive deletion</strong> — results and
                 standings from a tournament you competed in remain part of that club&rsquo;s official
                 record and show as &ldquo;Former angler&rdquo;, fish photos and videos you sent in to a
-                tournament stay with that tournament&rsquo;s records, and anonymized, aggregated statistics that cannot identify you may be
+                tournament stay with that tournament&rsquo;s records, a line showing if you said yes or no to texts stays with
+                your phone number removed, and anonymized, aggregated statistics that cannot identify you may be
                 retained. We may also keep information we are legally required to keep.
               </li>
               <li>
