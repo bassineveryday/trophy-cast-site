@@ -529,8 +529,9 @@ export default function PrivacyPage() {
                 older. The search words are public facts only (a lake, a fish, a rule); your name,
                 catches, spots, and anything else you told TC Coach are never put in a search.
                 TC Coach never searches the web for anglers under 18. It may check what an angler of
-                any age types in the chat for signs of danger, so the app can show help. It also
-                reads the length of a fish, and may suggest what kind it is, from pictures of it on a ruler or measuring
+                any age types in the chat for signs of danger, so the app can show help. For anglers
+                18 and older, it may also check fish notes they say out loud and questions they ask
+                about their club. It also reads the length of a fish, and may suggest what kind it is, from pictures of it on a ruler or measuring
                 board, for anglers 13 and older. That helps fill in the length, and lets a tournament
                 director check the length you typed. For anglers 13 to 17, we do not save extra copies
                 of the pictures it reads. A fish photo or video you add is still saved with your fish.

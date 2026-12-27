@@ -155,7 +155,7 @@ export default function AnglersPage() {
             Ready to fish smarter?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Join the waitlist — no club needed, and TC Coach is with you from your first fish.
+            Join the waitlist — no club needed. Anglers 18 and older get TC Coach from their first fish.
           </p>
           <SignUpCta />
         </div>

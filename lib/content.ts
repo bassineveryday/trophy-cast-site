@@ -43,7 +43,7 @@ export const siteContent = {
     successSteps: [
       "We let anglers in a few at a time.",
       "When it's your turn, you get an email from Trophy Cast with your link.",
-      "TC Coach asks you 4 quick questions, then builds your first plan.",
+      "If you're 18 or older, TC Coach asks you 4 quick questions, then builds your first plan.",
     ],
     successSpam: "Not seeing it? Check your spam or promotions folder.",
   },
@@ -107,7 +107,7 @@ export const siteContent = {
         emoji: "🎣",
         title: "No club needed",
         description:
-          "Fish on your own and get your own TC Coach from day one. Got a family that fishes? You can make a family group too.",
+          "Fish on your own. Anglers 18 and older get their own TC Coach from day one. Got a family that fishes? You can make a family group too.",
       },
     ],
   },
