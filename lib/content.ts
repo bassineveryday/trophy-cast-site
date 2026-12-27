@@ -37,7 +37,7 @@ export const siteContent = {
     ],
     emailPlaceholder: "Your email",
     joining: "Joining...",
-    finePrint: "For anglers 13 and older. No spam. One email when it's your turn.",
+    finePrint: "For anglers 13 and older. TC Coach is for 18 and older. No spam. One email when it's your turn.",
     successTitle: "You're on the list.",
     successLead: "Here's what happens next:",
     successSteps: [
