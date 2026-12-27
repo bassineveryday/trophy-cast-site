@@ -529,6 +529,8 @@ export default function PrivacyPage() {
                 TC Coach never searches the web for anglers under 18. It may check what an angler of
                 any age types in the chat, or asks about their club, for signs of danger, so the app can
                 show help. For anglers 18 and older, it may also check fish notes they say out loud.
+                Unless we know an angler is 18 or older, we also check what they type and what TC Coach
+                writes back for talk that isn&rsquo;t safe for teens.
                 It also reads the length of a fish, and may suggest what kind it is, from pictures of it on a ruler or measuring
                 board, for anglers 13 and older. That helps fill in the length, and lets a tournament
                 director check the length you typed. For anglers 13 to 17, we do not save extra copies
