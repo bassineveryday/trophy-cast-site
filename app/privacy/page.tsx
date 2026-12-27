@@ -23,7 +23,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 24, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 27, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -526,8 +526,10 @@ export default function PrivacyPage() {
                 conditions), TC Coach may search the web through Anthropic for anglers 18 and
                 older. The search words are public facts only (a lake, a fish, a rule); your name,
                 catches, spots, and anything else you told TC Coach are never put in a search.
-                TC Coach never searches the web for anglers under 18. It also reads the length of a
-                fish, and may suggest what kind it is, from pictures of it on a ruler or measuring
+                TC Coach never searches the web for anglers under 18. It may check what an angler of
+                any age types in the chat, or asks about their club, for signs of danger, so the app can
+                show help. For anglers 18 and older, it may also check fish notes they say out loud.
+                It also reads the length of a fish, and may suggest what kind it is, from pictures of it on a ruler or measuring
                 board, for anglers 13 and older. That helps fill in the length, and lets a tournament
                 director check the length you typed. For anglers 13 to 17, we do not save extra copies
                 of the pictures it reads. A fish photo or video you add is still saved with your fish.
