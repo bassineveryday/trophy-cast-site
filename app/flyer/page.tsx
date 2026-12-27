@@ -344,7 +344,7 @@ export default function FlyerPage() {
               {
                 icon: '🏆',
                 title: 'No club needed',
-                body: 'Fish on your own or with family. Anglers 18 and older get their own TC Coach.',
+                body: 'Fish on your own or with family. Everyone 13 and older gets their own TC Coach.',
               },
               {
                 icon: '💬',
@@ -447,7 +447,7 @@ export default function FlyerPage() {
               <p style={{ color: '#8BA3B5', fontSize: 14, margin: '0 0 20px', lineHeight: 1.6 }}>
                 Trophy Cast is in beta. Join the waitlist at{' '}
                 <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> and get
-                coaching that actually knows your water. For anglers 13 and older. TC Coach is for 18 and older.
+                coaching that actually knows your water. For anglers 13 and older.
               </p>
 
               {/* URL chip */}

@@ -37,13 +37,13 @@ export const siteContent = {
     ],
     emailPlaceholder: "Your email",
     joining: "Joining...",
-    finePrint: "For anglers 13 and older. TC Coach is for 18 and older. No spam. One email when it's your turn.",
+    finePrint: "For anglers 13 and older. No spam. One email when it's your turn.",
     successTitle: "You're on the list.",
     successLead: "Here's what happens next:",
     successSteps: [
       "We let anglers in a few at a time.",
       "When it's your turn, you get an email from Trophy Cast with your link.",
-      "If you're 18 or older, TC Coach asks you 4 quick questions, then builds your first plan.",
+      "TC Coach asks you 4 quick questions, then builds your first plan.",
     ],
     successSpam: "Not seeing it? Check your spam or promotions folder.",
   },
@@ -107,7 +107,7 @@ export const siteContent = {
         emoji: "🎣",
         title: "No club needed",
         description:
-          "Fish on your own. Anglers 18 and older get their own TC Coach from day one. Got a family that fishes? You can make a family group too.",
+          "Fish on your own and get your own TC Coach from day one. Got a family that fishes? You can make a family group too.",
       },
     ],
   },
@@ -165,7 +165,7 @@ export const siteContent = {
       { emoji: "📊", text: "Ask before a trip. It looks at the season, the weather, and YOUR fish from that water — not someone else's averages." },
       { emoji: "🔒", text: "Your spots stay yours. TC Coach never shows them, or your chats, to another angler." },
       { emoji: "💬", text: "Pick up any past chat right where you left off." },
-      { emoji: "🎙️", text: "TC Coach is for anglers 18 and older. Type to it, or talk to it out loud." },
+      { emoji: "🎙️", text: "Anglers 18 and older can also talk to TC Coach out loud. Everyone 13 and up can type." },
     ],
     seeAll: { label: "More about TC Coach", href: "/coach" },
   },
@@ -210,9 +210,9 @@ export const siteContent = {
     items: [
       {
         emoji: "🧠",
-        title: "A coach that learns you",
+        title: "A coach for everyone",
         description:
-          "Every angler 18 and older gets their own TC Coach. It learns from each person's own catches, so a first-timer and a longtime angler both get help that fits them.",
+          "Every angler gets their own TC Coach. It learns from each person's own catches, so a first-timer and a longtime angler both get help that fits them.",
       },
       {
         emoji: "🤝",

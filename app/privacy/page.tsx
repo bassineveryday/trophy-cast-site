@@ -23,7 +23,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> January 1, 2027
+              <strong className="text-copyLight">Effective Date:</strong> December 27, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -296,10 +296,7 @@ export default function PrivacyPage() {
                   Anglers 13 to 17 choose what turns on
                 </p>
                 <p>
-                  A confirmed 13-to-17-year-old angler can log fish and join tournaments. Starting
-                  January 1, 2027, TC Coach is taking a break for anglers under 18. If they type in the
-                  chat, they get a note that says so, with numbers to call for help. We may still check
-                  what they type for signs of danger, so we can show the right help.
+                  A confirmed 13-to-17-year-old angler can use TC Coach, log fish, and join tournaments.
                   Following Colorado law for anglers under 18, two things start OFF and only the
                   angler can turn them on in Settings, under &ldquo;Your choices&rdquo;: streaks and
                   goals (features meant to keep you coming back), and saving exact spots (phone GPS,
@@ -307,12 +304,13 @@ export default function PrivacyPage() {
                   on&rdquo; sign the whole time. Texts, phone alerts, and welcome or club emails go to adults
                   only. Sign-in emails, like a password reset, go to everyone. Anglers under 18 see their
                   messages inside the app. Until an angler
-                  confirms their age, TC Coach and other age-dependent features stay switched off.
-                  TC Coach does not search the web for anglers under 18.
+                  confirms their age, age-dependent features stay switched off. TC Coach does not
+                  search the web for anglers under 18.
                 </p>
                 <p className="mt-2">
-                  Talking to TC Coach, logging a fish by voice, reading a photo for you, and looking up
-                  gear are for anglers 18 and older. One exception: when you log a fish, the app can read its length, and may suggest what
+                  For anglers under 18, TC Coach is typed only. Talking to TC Coach, logging a fish by
+                  voice, reading a photo for you, and looking up gear are for anglers 18 and older. One
+                  exception: when you log a fish, the app can read its length, and may suggest what
                   kind it is, from your picture or video of it on a ruler or measuring board.
                 </p>
               </li>
