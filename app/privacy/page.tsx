@@ -344,9 +344,10 @@ export default function PrivacyPage() {
                 </p>
                 <p>
                   &ldquo;Coach remembers me&rdquo; starts ON. It is in Settings, under &ldquo;Your
-                  choices&rdquo;. Turn it off and TC Coach stops using your past chats and stops adding
-                  to what it knows about you in your account. While it is off, new chats are kept only
-                  on the device you used. Chats saved before that stay in your account. Turning it off
+                  choices&rdquo;. Turn it off and TC Coach stops using your past chats and stops saving
+                  new facts about you. It still keeps a short list from the fish you log: the kinds you
+                  catch, the lures and techniques you use, and your lakes. While it is off, new chats
+                  are kept only on the device you used. Chats saved before that stay in your account. Turning it off
                   does not delete what TC Coach already learned. In the Memory Room you can make TC Coach
                   forget a fact, so it stops using it. To have it erased from our records, email{" "}
                   <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
