@@ -23,7 +23,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 27, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 28, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -122,6 +122,21 @@ export default function PrivacyPage() {
                 <p>
                   Species, weight, GPS location, lure, technique, water conditions, photos, and
                   video notes that you voluntarily log in the app.
+                </p>
+              </div>
+              <div>
+                <p className="font-semibold text-copyLight mb-1">What TC Coach Guesses About You</p>
+                <p>
+                  As you chat, TC Coach guesses how much you know about fishing and what mood you are
+                  in, like excited or frustrated. It uses the guess to pick how it talks to you. Today
+                  this includes anglers 13 to 17. The guess is kept on your device. It is also saved to
+                  your account, unless you are under 18 and turned off &ldquo;Coach remembers
+                  me&rdquo;. TC Coach still makes and uses this guess when &ldquo;Coach remembers
+                  me&rdquo; is off. To have it deleted from your account, email{" "}
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                    cast@trophycast.app
+                  </a>
+                  . If we delete it, TC Coach can guess again the next time you chat.
                 </p>
               </div>
               <div>
@@ -315,13 +330,51 @@ export default function PrivacyPage() {
                 </p>
               </li>
               <li>
+                <p className="font-semibold text-copyLight mb-1">TC Coach is AI, not a person</p>
+                <p>
+                  The app says so on screen the whole time an angler chats with TC Coach. If someone
+                  types something that sounds like they may hurt themselves, the app tries to catch it
+                  and show them how to call or text 988. It can miss things. If someone is in danger,
+                  call 911.
+                </p>
+              </li>
+              <li>
                 <p className="font-semibold text-copyLight mb-1">
-                  A minor&rsquo;s data is never used to train anything
+                  Anglers 13 to 17 can turn off what TC Coach remembers
                 </p>
                 <p>
-                  Minors are excluded from all model training, without exception. Raw locations,
-                  coordinates, and personal notes never enter any learning pipeline for any angler,
-                  of any age.
+                  &ldquo;Coach remembers me&rdquo; starts ON. It is in Settings, under &ldquo;Your
+                  choices&rdquo;. Turn it off and TC Coach stops using your past chats and stops saving
+                  new facts about you. It still keeps a short list from the fish you log: the kinds you
+                  catch, the lures and techniques you use, and your lakes. While it is off, new chats
+                  are kept only on the device you used. Chats saved before that stay in your account. Turning it off
+                  does not delete what TC Coach already learned. In the Memory Room you can make TC Coach
+                  forget a fact, so it stops using it. To have it erased from our records, email{" "}
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                    cast@trophycast.app
+                  </a>
+                  .
+                </p>
+              </li>
+              <li>
+                <p className="font-semibold text-copyLight mb-1">Turned 18, or an age is wrong?</p>
+                <p>
+                  In Settings, tap &ldquo;Turned 18, or age wrong?&rdquo; or &ldquo;Is your age
+                  wrong?&rdquo; to email us. A parent, or anyone else, can also tell us that an
+                  angler&rsquo;s age is wrong at{" "}
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                    cast@trophycast.app
+                  </a>
+                  . Please don&rsquo;t send a photo of them.
+                </p>
+              </li>
+              <li>
+                <p className="font-semibold text-copyLight mb-1">
+                  We never use a minor&rsquo;s data to train anything
+                </p>
+                <p>
+                  We make no exceptions. We also never use raw locations, coordinates, or personal notes
+                  to train anything, for any angler, of any age.
                 </p>
               </li>
               <li>
@@ -484,8 +537,9 @@ export default function PrivacyPage() {
               <li className="flex gap-2">
                 <span className="text-trophyGold shrink-0 mt-0.5">→</span>
                 <span>
-                  <strong className="text-copyLight">Opt out</strong> of analytics, TC Coach
-                  features, or SMS notifications at any time via Settings → Trust Center.
+                  <strong className="text-copyLight">Turn off</strong> text alerts at any time in
+                  Settings, under &ldquo;Text alerts and privacy&rdquo;. TC Coach is optional: you can
+                  log fish without ever chatting with it.
                 </span>
               </li>
             </ul>
@@ -555,7 +609,7 @@ export default function PrivacyPage() {
               <li>
                 <strong className="text-copyLight">What TC Coach sends them</strong> — only what is
                 needed to answer: your question, plus the fish, notes, and facts you have shared with
-                TC Coach, and any photo you choose to show TC Coach with your message (anglers 18
+                TC Coach, its guess about your fishing know-how and mood, and any photo you choose to show TC Coach with your message (anglers 18
                 and older only). The app removes the photo&rsquo;s hidden location data before it is
                 sent, and that photo is not saved in your chat history. For club questions this can
                 include club members&rsquo; names. We do not send your email address or phone number.

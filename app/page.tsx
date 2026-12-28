@@ -116,6 +116,7 @@ export default function Page() {
           <div className="space-y-5">
             <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">{siteContent.coachInsights.title}</p>
             <p className="text-lg leading-relaxed text-copyLight">{siteContent.coachInsights.description}</p>
+            <p className="font-bold text-copyLight">{siteContent.coachInsights.aiLabel}</p>
             <CTAButton href={siteContent.coachInsights.seeAll.href} label={`${siteContent.coachInsights.seeAll.label} →`} variant="secondary" />
           </div>
           <ul className="space-y-4">
