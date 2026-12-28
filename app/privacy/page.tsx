@@ -131,11 +131,12 @@ export default function PrivacyPage() {
                   in, like excited or frustrated. It uses the guess to pick how it talks to you. Today
                   this includes anglers 13 to 17. The guess is kept on your device. It is also saved to
                   your account, unless you are under 18 and turned off &ldquo;Coach remembers
-                  me&rdquo;. To have it deleted from your account, email{" "}
+                  me&rdquo;. TC Coach still makes and uses this guess when &ldquo;Coach remembers
+                  me&rdquo; is off. To have it deleted from your account, email{" "}
                   <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
                     cast@trophycast.app
                   </a>
-                  .
+                  . If we delete it, TC Coach can guess again the next time you chat.
                 </p>
               </div>
               <div>
@@ -344,9 +345,14 @@ export default function PrivacyPage() {
                 <p>
                   &ldquo;Coach remembers me&rdquo; starts ON. It is in Settings, under &ldquo;Your
                   choices&rdquo;. Turn it off and TC Coach stops using your past chats and stops adding
-                  to what it knows about you in your account. Your chats are still saved, so you can open
-                  them again. Turning it off does not delete what TC Coach already learned. You can delete
-                  that in the TC Coach Memory Room.
+                  to what it knows about you in your account. While it is off, new chats are kept only
+                  on the device you used. Chats saved before that stay in your account. Turning it off
+                  does not delete what TC Coach already learned. In the Memory Room you can make TC Coach
+                  forget a fact, so it stops using it. To have it erased from our records, email{" "}
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
+                    cast@trophycast.app
+                  </a>
+                  .
                 </p>
               </li>
               <li>
@@ -363,12 +369,11 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <p className="font-semibold text-copyLight mb-1">
-                  A minor&rsquo;s data is never used to train anything
+                  We never use a minor&rsquo;s data to train anything
                 </p>
                 <p>
-                  Minors are excluded from all model training, without exception. Raw locations,
-                  coordinates, and personal notes never enter any learning pipeline for any angler,
-                  of any age.
+                  We make no exceptions. We also never use raw locations, coordinates, or personal notes
+                  to train anything, for any angler, of any age.
                 </p>
               </li>
               <li>
