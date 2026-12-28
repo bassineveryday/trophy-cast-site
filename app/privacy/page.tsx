@@ -127,9 +127,11 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">What TC Coach Guesses About You</p>
                 <p>
-                  As you chat, TC Coach guesses how much you know about fishing and what mood you are
-                  in, like excited or frustrated. It uses the guess to pick how it talks to you. Today
-                  this includes anglers 13 to 17. The guess is kept on your device. It is also saved to
+                  As you chat, TC Coach guesses how much you know about fishing. For anglers who
+                  confirmed they are 18 or older, it also guesses mood, like excited or frustrated. It
+                  uses these guesses to pick how it talks to you. It no longer guesses mood for anyone
+                  else. A few accounts of anglers 13 to 17 still have an old mood guess saved from
+                  before this change. The guess is kept on your device. It is also saved to
                   your account, unless you are under 18 and turned off &ldquo;Coach remembers
                   me&rdquo;. TC Coach still makes and uses this guess when &ldquo;Coach remembers
                   me&rdquo; is off. To have it deleted from your account, email{" "}
@@ -422,7 +424,7 @@ export default function PrivacyPage() {
                   <li>
                     choose whether TC Coach remembers things about the teen. Turning this off
                     deletes the facts and goals it saved about them, and that can&rsquo;t be undone. Saved
-                    chats stay. It still makes a short list from the fish they log
+                    chats stay
                   </li>
                   <li>choose who may message the teen</li>
                 </ul>
@@ -638,7 +640,7 @@ export default function PrivacyPage() {
               <li>
                 <strong className="text-copyLight">What TC Coach sends them</strong> — only what is
                 needed to answer: your question, plus the fish, notes, and facts you have shared with
-                TC Coach, its guess about your fishing know-how and mood, and any photo you choose to show TC Coach with your message (anglers 18
+                TC Coach, its guess about your fishing know-how and mood (18 and older only), and any photo you choose to show TC Coach with your message (anglers 18
                 and older only). The app removes the photo&rsquo;s hidden location data before it is
                 sent, and that photo is not saved in your chat history. For club questions this can
                 include club members&rsquo; names. We do not send your email address or phone number.

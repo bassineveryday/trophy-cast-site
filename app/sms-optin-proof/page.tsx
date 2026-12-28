@@ -91,14 +91,14 @@ export default function SmsOptinProofPage() {
         <div className="relative w-full aspect-video rounded-2xl overflow-hidden border border-white/15 shadow-2xl">
           <iframe
             src="https://www.youtube.com/embed/eXvDL8Rt2Cs"
-            title="Trophy Cast Trust Center — SMS Notifications toggle walkthrough"
+            title="Earlier version of the Trophy Cast app: text alerts toggle walkthrough"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
             className="absolute inset-0 w-full h-full"
           />
         </div>
         <p className="text-xs text-[#94a3b8] text-center">
-          Screen recording showing a member navigating to Settings → Trust Center and turning the SMS Notifications toggle on and off.
+          This video shows an earlier version of the app, where this switch was called SMS Notifications. It is now called Text alerts, under Settings → Text alerts and privacy. The video shows a member turning it on and off.
         </p>
       </div>
 
