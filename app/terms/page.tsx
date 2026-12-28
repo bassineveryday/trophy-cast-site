@@ -202,8 +202,8 @@ export default function TermsPage() {
             </h2>
             <p className="mb-3">
               The Trophy Cast SMS Notifications program sends transactional club-management alerts to
-              members who have deliberately enabled SMS Notifications in Settings → Trust Center →
-              SMS Notifications. The toggle is off by default and consent is separate from account
+              members who have deliberately turned on Text alerts in Settings → Text alerts and
+              privacy. The toggle is off by default and consent is separate from account
               creation, tournament registration, or any other agreement. These messages are limited
               to:
             </p>
@@ -228,7 +228,7 @@ export default function TermsPage() {
                 across all recipients. Message and data rates may apply.
               </p>
               <p>
-                To opt out, toggle SMS Notifications off in Settings → Trust Center, or reply{" "}
+                To opt out, turn Text alerts off in Settings → Text alerts and privacy, or reply{" "}
                 <strong className="text-copyLight">STOP</strong> to any Trophy Cast message. For
                 support, reply <strong className="text-copyLight">HELP</strong> or contact{" "}
                 <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">

@@ -218,10 +218,10 @@ export default function PrivacyPage() {
                 <p>
                   Open the app and go to{" "}
                   <strong className="text-copyLight">
-                    Settings → Trust Center → SMS Notifications
+                    Settings → Text alerts and privacy → Text alerts
                   </strong>
-                  . The toggle is off by default. A member must deliberately switch SMS
-                  Notifications on to consent to receive transactional SMS messages from Trophy
+                  . The toggle is off by default. A member must deliberately switch Text
+                  alerts on to consent to receive transactional SMS messages from Trophy
                   Cast. This consent is standalone and is not bundled with account creation,
                   tournament registration, or any other agreement.
                 </p>
@@ -229,8 +229,8 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">How to Opt Out</p>
                 <p>
-                  Toggle SMS Notifications off in{" "}
-                  <strong className="text-copyLight">Settings → Trust Center</strong> at any time,
+                  Turn Text alerts off in{" "}
+                  <strong className="text-copyLight">Settings → Text alerts and privacy</strong> at any time,
                   or reply <strong className="text-copyLight">STOP</strong> to any Trophy Cast
                   message. You will receive one confirmation and no further messages.
                 </p>
@@ -332,7 +332,8 @@ export default function PrivacyPage() {
               <li>
                 <p className="font-semibold text-copyLight mb-1">TC Coach is AI, not a person</p>
                 <p>
-                  The app says so on screen the whole time an angler chats with TC Coach. If someone
+                  The app says so on screen the whole time an angler chats with TC Coach or asks about their
+                  club. If someone
                   types something that sounds like they may hurt themselves, the app tries to catch it
                   and show them how to call or text 988. It can miss things. If someone is in danger,
                   call 911.
@@ -365,7 +366,13 @@ export default function PrivacyPage() {
                   <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
                     cast@trophycast.app
                   </a>
-                  . Please don&rsquo;t send a photo of them.
+                  . In the app, Help &amp; Support has a line for this: &ldquo;Tell us an
+                  angler&rsquo;s age is wrong&rdquo;. Please don&rsquo;t send a photo of them.
+                </p>
+                <p className="mt-2">
+                  If someone tells TC Coach they are under 18 and their account doesn&rsquo;t say so, TC
+                  Coach asks for their birthday before it answers fishing questions. If they are 13 to
+                  17, TC Coach treats them as under 18 from then on. It can miss some.
                 </p>
               </li>
               <li>
@@ -401,6 +408,28 @@ export default function PrivacyPage() {
                 <p className="mt-2">
                   In a family chat, everyone in that chat can read what an angler 13 to 17 posts there.
                   Only people in that family&rsquo;s group can be added.
+                </p>
+              </li>
+              <li>
+                <p className="font-semibold text-copyLight mb-1">Parent controls</p>
+                <p>
+                  A parent or guardian who runs a family group in Trophy Cast can ask to be linked to
+                  their teen in that group. The teen gets a yes-or-no question in the app. Once the teen
+                  says yes, the parent can:
+                </p>
+                <ul className="mt-2 list-disc space-y-1 pl-5">
+                  <li>turn TC Coach on or off for the teen</li>
+                  <li>
+                    choose whether TC Coach remembers things about the teen. Turning this off
+                    deletes the facts and goals it saved about them, and that can&rsquo;t be undone. Saved
+                    chats stay. It still makes a short list from the fish they log
+                  </li>
+                  <li>choose who may message the teen</li>
+                </ul>
+                <p className="mt-2">
+                  A parent can&rsquo;t read the teen&rsquo;s chats with TC Coach. The teen can remove the
+                  parent any time, but what the parent turned off stays off. With TC Coach off, the teen
+                  still sees 911 and 988 help.
                 </p>
               </li>
               <li>

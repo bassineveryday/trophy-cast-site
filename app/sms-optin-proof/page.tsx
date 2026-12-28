@@ -22,7 +22,7 @@ export default function SmsOptinProofPage() {
           Trophy Cast supports two consent methods. <strong className="text-white">Method 1:</strong> Member
           enables SMS inside the app at{" "}
           <strong className="text-white">
-            Settings → Trust Center → SMS Notifications
+            Settings → Text alerts and privacy → Text alerts
           </strong>
           . Toggle is <strong className="text-white">OFF by default</strong>. Consent is standalone and not
           bundled with any other agreement. <strong className="text-white">Method 2:</strong> Club officers
@@ -34,7 +34,7 @@ export default function SmsOptinProofPage() {
       {/* Live app screenshots — primary proof */}
       <div className="w-full max-w-2xl space-y-6">
         <p className="text-xs font-bold uppercase tracking-[0.3em] text-[#C9A646] text-center">
-          Method 1 — Screenshots from the live Trophy Cast app
+          Method 1 — Screenshots from the Trophy Cast app
         </p>
 
         {/* OFF state — default */}
@@ -45,7 +45,7 @@ export default function SmsOptinProofPage() {
           <div className="rounded-2xl border border-white/15 overflow-hidden shadow-2xl">
             <Image
               src="/screenshots/trust-center-sms-off.png"
-              alt="Trophy Cast Trust Center screen showing SMS Notifications toggle in the OFF position by default, with disclosure text visible: Msg frequency varies. Msg and data rates may apply. Reply HELP for help, STOP to cancel."
+              alt="Earlier version of the Trophy Cast app showing the text alerts toggle in the OFF position by default, with disclosure text visible: Msg frequency varies. Msg and data rates may apply. Reply HELP for help, STOP to cancel."
               width={1400}
               height={500}
               className="w-full h-auto"
@@ -53,7 +53,7 @@ export default function SmsOptinProofPage() {
             />
           </div>
           <p className="text-xs text-[#94a3b8] text-center">
-            The SMS Notifications toggle is OFF by default. The disclosure — &ldquo;Msg
+            This screenshot shows an earlier version of the app, where this switch was called SMS Notifications. It is now called Text alerts. The toggle is OFF by default. The disclosure — &ldquo;Msg
             frequency varies. Msg &amp; data rates may apply. Reply HELP for help,
             STOP to cancel.&rdquo; — is visible before the member takes any action.
           </p>
@@ -67,7 +67,7 @@ export default function SmsOptinProofPage() {
           <div className="rounded-2xl border border-white/15 overflow-hidden shadow-2xl">
             <Image
               src="/screenshots/trust-center-sms-on.png"
-              alt="Trophy Cast Trust Center screen showing SMS Notifications toggle in the ON position after the member deliberately enabled it, with disclosure text and View Privacy Policy link visible."
+              alt="Earlier version of the Trophy Cast app showing the text alerts toggle in the ON position after the member deliberately enabled it, with disclosure text and View Privacy Policy link visible."
               width={1400}
               height={200}
               className="w-full h-auto"
@@ -146,7 +146,7 @@ export default function SmsOptinProofPage() {
             <strong className="text-white">Sender:</strong> Trophy Cast (any active fishing club on the Trophy Cast platform)
           </li>
           <li>
-            <strong className="text-white">Opt-in methods:</strong> (1) In-app toggle at Settings → Trust Center → SMS Notifications; (2) Reply YES to officer welcome blast
+            <strong className="text-white">Opt-in methods:</strong> (1) In-app toggle at Settings → Text alerts and privacy → Text alerts; (2) Reply YES to officer welcome blast
           </li>
           <li>
             <strong className="text-white">Toggle default:</strong> OFF — member must deliberately enable
@@ -164,7 +164,7 @@ export default function SmsOptinProofPage() {
             <strong className="text-white">Message frequency:</strong> Varies based on club activity, typically 5–20 messages/month across all recipients
           </li>
           <li>
-            <strong className="text-white">Opt-out:</strong> Reply STOP to any message, or disable toggle in Settings → Trust Center
+            <strong className="text-white">Opt-out:</strong> Reply STOP to any message, or turn the toggle off in Settings → Text alerts and privacy
           </li>
           <li>
             <strong className="text-white">Support:</strong> Reply HELP or email{" "}
