@@ -38,7 +38,7 @@ const welcomeBlastSteps = [
 
 const programRules = [
   "Program name: Trophy Cast SMS Notifications.",
-  "Audience: opted-in members of any active fishing club on the Trophy Cast platform.",
+  "Audience: opted-in members, 18 and older, of any active fishing club on the Trophy Cast platform.",
   "Opt-in methods: (1) in-app toggle at Settings → Trust Center → SMS Notifications; (2) reply YES to an officer welcome blast.",
   "Use case: transactional club-management alerts only. No marketing campaigns.",
   "Frequency: message frequency varies based on club activity and typically ranges from 5 to 20 messages per month across all recipients.",

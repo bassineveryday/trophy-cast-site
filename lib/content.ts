@@ -157,6 +157,8 @@ export const siteContent = {
   coachInsights: {
     id: "coach",
     title: "TC Coach — it's paying attention",
+    // The one place the word "AI" is allowed (Tai, 2026-12-23): same words as the label in the app.
+    aiLabel: "TC Coach is AI, not a person.",
     description:
       "Log a catch and something quietly gets smarter. TC Coach remembers what you throw, where your confidence is, what worked when the pressure dropped — and coaches you like it's been in the boat all season. It doesn't tell you how to fish. It shows you how YOU fish, and helps you do it better.",
     bullets: [
@@ -286,7 +288,7 @@ export const siteContent = {
   footer: {
     motto: "Where Every Cast Counts.",
     tagline: "Fish more. Learn faster. Connect deeper.",
-    aiDisclaimer: "Trophy Cast is in beta and not open to the public yet.",
+    aiDisclaimer: "TC Coach is AI, not a person. Trophy Cast is in beta and not open to the public yet.",
     ageNote: "Trophy Cast is for anglers 13 and older.",
     links: [
       { label: "TC Coach", href: "/coach" },

@@ -25,6 +25,7 @@ export default function CoachPage() {
         <div className="grid gap-8 lg:grid-cols-[1fr_1fr] lg:items-start">
           <div className="space-y-5">
             <TCCoachBadge />
+            <p className="text-lg font-bold text-copyLight">{siteContent.coachInsights.aiLabel}</p>
             <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">
               How TC Coach works for you
             </p>
