@@ -130,8 +130,7 @@ export default function PrivacyPage() {
                   As you chat, TC Coach guesses how much you know about fishing. For anglers who
                   confirmed they are 18 or older, it also guesses mood, like excited or frustrated. It
                   uses these guesses to pick how it talks to you. It no longer guesses mood for anyone
-                  else. A few accounts of anglers 13 to 17 still have an old mood guess saved from
-                  before this change. The guess is kept on your device. It is also saved to
+                  else. The guess is kept on your device. It is also saved to
                   your account, unless you are under 18 and turned off &ldquo;Coach remembers
                   me&rdquo;. TC Coach still makes and uses this guess when &ldquo;Coach remembers
                   me&rdquo; is off. To have it deleted from your account, email{" "}
