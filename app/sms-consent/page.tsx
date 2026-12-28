@@ -17,9 +17,9 @@ const sampleMessages = [
 
 const consentSteps = [
   "A member signs in to Trophy Cast and opens Settings.",
-  "The member opens Trust Center and sees SMS Notifications turned off by default.",
+  "The member opens Text alerts and privacy and sees Text alerts turned off by default.",
   "The member must have a valid mobile phone number on file before the toggle can be enabled.",
-  "The member deliberately turns the SMS Notifications toggle on to opt in to transactional messages.",
+  "The member deliberately turns the Text alerts toggle on to opt in to transactional messages.",
   "The disclosure shown at the point of opt-in reads: \"Msg frequency varies. Msg & data rates may apply. Reply HELP for help, STOP to cancel.\"",
   "Immediately after enabling the toggle, the member receives a confirmation SMS: \"Trophy Cast: You're now opted in to club SMS alerts. Msg frequency varies. Msg & data rates may apply. Reply HELP for help, STOP to cancel.\"",
   "The member can opt out at any time by turning the toggle off or replying STOP to any Trophy Cast SMS.",
@@ -39,11 +39,11 @@ const welcomeBlastSteps = [
 const programRules = [
   "Program name: Trophy Cast SMS Notifications.",
   "Audience: opted-in members, 18 and older, of any active fishing club on the Trophy Cast platform.",
-  "Opt-in methods: (1) in-app toggle at Settings → Trust Center → SMS Notifications; (2) reply YES to an officer welcome blast.",
+  "Opt-in methods: (1) in-app toggle at Settings → Text alerts and privacy → Text alerts; (2) reply YES to an officer welcome blast.",
   "Use case: transactional club-management alerts only. No marketing campaigns.",
   "Frequency: message frequency varies based on club activity and typically ranges from 5 to 20 messages per month across all recipients.",
   "Support: reply HELP or email cast@trophycast.app.",
-  "Opt out: reply STOP or disable SMS Notifications in Settings → Trust Center.",
+  "Opt out: reply STOP or turn Text alerts off in Settings → Text alerts and privacy.",
 ];
 
 export default function SmsConsentPage() {
@@ -140,7 +140,7 @@ export default function SmsConsentPage() {
                 Method 1 — Current In-App Flow
               </p>
               <h2 className="font-heading text-2xl font-extrabold text-white">
-                Trust Center SMS opt-in path
+                Text alerts opt-in path
               </h2>
               <ol className="space-y-3">
                 {consentSteps.map((step, index) => (
@@ -155,7 +155,7 @@ export default function SmsConsentPage() {
               <div className="rounded-2xl border border-trophyGold/15 bg-trophyGold/6 p-4">
                 <p className="font-semibold text-copyLight">What the member sees when consenting</p>
                 <p className="mt-2">
-                  The Trust Center screen clearly identifies SMS Notifications, the member chooses to
+                  The Text alerts and privacy screen clearly identifies Text alerts, the member chooses to
                   enable the toggle, and the disclosure states: &ldquo;Msg frequency varies. Msg &amp; data
                   rates may apply. Reply HELP for help, STOP to cancel.&rdquo; Immediately after enabling,
                   the member receives an opt-in confirmation SMS to their phone.
@@ -167,14 +167,14 @@ export default function SmsConsentPage() {
               <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#102230] shadow-2xl">
                 <Image
                   src="/screenshots/trust-center-sms-off.png"
-                  alt="Live Trophy Cast Trust Center screenshot showing the SMS Notifications toggle in the OFF position by default, with the disclosure text visible before consent is given."
+                  alt="Screenshot from an earlier version of the Trophy Cast app showing the text alerts toggle in the OFF position by default, with the disclosure text visible before consent is given."
                   width={1400}
                   height={500}
                   className="w-full h-auto"
                 />
               </div>
               <p className="text-xs leading-relaxed text-copyMuted">
-                Screenshot from the live Trophy Cast app. The SMS Notifications toggle is OFF by
+                This screenshot shows an earlier version of the app, where this switch was called SMS Notifications. It is now called Text alerts. The toggle is OFF by
                 default, the disclosure text is visible at the point of consent, and SMS opt-in is
                 separate from account creation, tournament registration, or any other agreement.
               </p>
@@ -224,13 +224,13 @@ export default function SmsConsentPage() {
                 SMS toggle — on and off
               </h2>
               <p className="mt-2 text-sm text-copyMuted">
-                Screen recording showing a member navigating to Settings → Trust Center and turning the SMS Notifications toggle on and off.
+                This video shows an earlier version of the app, where this switch was called SMS Notifications. It is now called Text alerts, under Settings → Text alerts and privacy. The video shows a member turning it on and off.
               </p>
             </div>
             <div className="relative w-full aspect-video overflow-hidden rounded-2xl border border-white/10 shadow-2xl">
               <iframe
                 src="https://www.youtube.com/embed/eXvDL8Rt2Cs"
-                title="Trophy Cast Trust Center — SMS Notifications toggle walkthrough"
+                title="Earlier version of the Trophy Cast app: text alerts toggle walkthrough"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
                 className="absolute inset-0 w-full h-full"
@@ -263,8 +263,8 @@ export default function SmsConsentPage() {
                     .
                   </p>
                   <p>
-                    To opt out, reply <strong className="text-copyLight">STOP</strong> or turn SMS
-                    Notifications off inside Settings → Trust Center.
+                    To opt out, reply <strong className="text-copyLight">STOP</strong> or turn Text
+                    alerts off in Settings → Text alerts and privacy.
                   </p>
                   <p>Carriers are not liable for delayed or undelivered messages.</p>
                 </div>
