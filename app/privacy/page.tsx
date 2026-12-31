@@ -61,7 +61,7 @@ export default function PrivacyPage() {
                 "Your GPS locations and fishing spots stay inside your account.",
                 "Your tournament prep, scouting marks, and private strategy are sealed in your vault — never shared with other users or contributed to any public map.",
                 "Your catch patterns are never shared with other users without your explicit consent.",
-                "TC Coach learns from your own fish and what you tell it. It does not learn from other anglers' data, and nothing about you reaches another angler through TC Coach.",
+                "TC Coach learns about you from your own fish and what you tell it, and nothing about you reaches another angler through TC Coach. We may use questions and some catch details from anglers 18 and older to see which fishing notes TC Coach is missing.",
                 "You own your catch data. You can request deletion at any time.",
                 "SMS alerts are opt-in only — you control whether you receive them.",
               ].map((item, i) => (
@@ -85,7 +85,7 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">What&rsquo;s in the Vault</p>
                 <p>
-                  Your GPS coordinates, fishing spots, scouting marks, private notes, waypoint names, tournament prep, and the order you plan to fish your water. This is your private strategy — the product of your hours on the water. It never leaves your account.
+                  Your GPS coordinates, fishing spots, scouting marks, private notes, waypoint names, tournament prep, and the order you plan to fish your water. This is your private strategy — the product of your hours on the water. It never leaves your account. If you type a spot into a question to TC Coach, that question may be saved as explained in How We Use Your Information.
                 </p>
               </div>
               <div>
@@ -97,7 +97,7 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">How TC Coach gets smarter without opening the Vault</p>
                 <p>
-                  Today TC Coach learns from two places only: your own account (your catches, conditions, and the things you tell it, all private to you) and fishing lessons our team writes. It does not learn from other anglers. If we ever add learning from patterns across many anglers, it will only use info from anglers 18 and older, and from a 13-to-17-year-old only if they turned on &ldquo;Use my info to train Coach&rdquo; in Settings. It will never include spots or coordinates, and we will update this page before it starts.
+                  Today TC Coach learns about you from your own account (your catches, conditions, and the things you tell it). It also uses fishing notes and lessons our team writes. Questions and some catch details from anglers 18 and older can show us which notes are missing (see How We Use Your Information). The facts in those notes come from sources we check, not from another angler&rsquo;s account. If we ever add learning from patterns across many anglers, it will only use info from anglers 18 and older, and from a 13-to-17-year-old only if they turned on &ldquo;Use my info to train Coach&rdquo; in Settings. It will never include spots or coordinates, and we will update this page before it starts.
                 </p>
               </div>
             </div>
@@ -173,6 +173,18 @@ export default function PrivacyPage() {
               </li>
               <li>
                 To send SMS alerts you have explicitly opted into (see SMS section below).
+              </li>
+              <li>
+                To make TC Coach&rsquo;s answers better. We do this only for anglers whose account says
+                they are 18 or older. If someone tells TC Coach they are under 18, we stop, unless they
+                then give a birthday that says 18 or older. TC Coach can miss some. When TC Coach has no
+                good notes for a question, can&rsquo;t answer it, has to look it up, or gets a thumbs
+                down, we may save that question. We take out map coordinates, but a place or name you
+                typed can still be in it. When you log a fish and TC Coach has no good note for it, we
+                may save the kind of fish, the lure and color, how you fished, and the weather and water
+                conditions, but not the lake or spot. We review saved questions without your account
+                name attached, with help from Claude. We use them to write better notes and to test TC
+                Coach.
               </li>
               <li>
                 To improve Trophy Cast using counts that do not identify you (for example, how many
@@ -492,7 +504,7 @@ export default function PrivacyPage() {
                 standings from a tournament you competed in remain part of that club&rsquo;s official
                 record and show as &ldquo;Former angler&rdquo;, fish photos and videos you sent in to a
                 tournament stay with that tournament&rsquo;s records, and anonymized, aggregated statistics that cannot identify you may be
-                retained. We may also keep information we are legally required to keep.
+                retained. A question we reviewed to write notes or test TC Coach may stay in our private work files, worded as you typed it, without your account name. We may also keep information we are legally required to keep.
               </li>
               <li>
                 <strong className="text-copyLight">Backups</strong> — deleted data may persist in
@@ -556,8 +568,8 @@ export default function PrivacyPage() {
               <li className="flex gap-2">
                 <span className="text-trophyGold shrink-0 mt-0.5">→</span>
                 <span>
-                  <strong className="text-copyLight">Delete</strong> your account and all associated
-                  data. In the app, go to Settings, then Account Actions, and tap &ldquo;Delete my
+                  <strong className="text-copyLight">Delete</strong> your account and its
+                  data, except what is listed under What can outlive deletion. In the app, go to Settings, then Account Actions, and tap &ldquo;Delete my
                   account&rdquo;. Or email{" "}
                   <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
                     cast@trophycast.app

@@ -67,7 +67,7 @@ export default function DeleteAccountPage() {
               change. They show as &ldquo;Former angler&rdquo;, not your name. Fish photos and videos you
               sent in to a tournament stay with that tournament&rsquo;s records. Your club&rsquo;s own
               records, like a club roster, belong to the club. We also keep payment records the law says
-              we must keep. Backups clear on their normal schedule. See the{" "}
+              we must keep. A question we reviewed to write notes or test TC Coach may stay in our private work files, worded as you typed it, without your account name. Backups clear on their normal schedule. See the{" "}
               <a href="/privacy" className="text-trophyGold hover:underline">Privacy Policy</a> for details.
             </p>
           </div>
