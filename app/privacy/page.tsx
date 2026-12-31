@@ -97,7 +97,7 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">How TC Coach gets smarter without opening the Vault</p>
                 <p>
-                  Today TC Coach learns from two places only: your own account (your catches, conditions, and the things you tell it, all private to you) and fishing lessons our team writes. It does not learn from other anglers. If we ever add learning from patterns across many anglers, it will be adults only, it will never include spots or coordinates, and we will update this page before it starts.
+                  Today TC Coach learns from two places only: your own account (your catches, conditions, and the things you tell it, all private to you) and fishing lessons our team writes. It does not learn from other anglers. If we ever add learning from patterns across many anglers, it will only use info from anglers 18 and older, and from a 13-to-17-year-old only if they turned on &ldquo;Use my info to train Coach&rdquo; in Settings. It will never include spots or coordinates, and we will update this page before it starts.
                 </p>
               </div>
             </div>
@@ -313,10 +313,10 @@ export default function PrivacyPage() {
                 </p>
                 <p>
                   A confirmed 13-to-17-year-old angler can use TC Coach, log fish, and join tournaments.
-                  Following Colorado law for anglers under 18, two things start OFF and only the
+                  Following Colorado law for anglers under 18, three things start OFF and only the
                   angler can turn them on in Settings, under &ldquo;Your choices&rdquo;: streaks and
-                  goals (features meant to keep you coming back), and saving exact spots (phone GPS,
-                  photo GPS, and map pins). While exact spots are on, the app shows a &ldquo;Location
+                  goals (features meant to keep you coming back), saving exact spots (phone GPS,
+                  photo GPS, and map pins), and using their info to train TC Coach. While exact spots are on, the app shows a &ldquo;Location
                   on&rdquo; sign the whole time. Texts, phone alerts, and welcome or club emails go to adults
                   only. Sign-in emails, like a password reset, go to everyone. Anglers under 18 see their
                   messages inside the app. Until an angler
@@ -378,11 +378,13 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <p className="font-semibold text-copyLight mb-1">
-                  We never use a minor&rsquo;s data to train anything
+                  We don&rsquo;t use a minor&rsquo;s data to train anything today
                 </p>
                 <p>
-                  We make no exceptions. We also never use raw locations, coordinates, or personal notes
-                  to train anything, for any angler, of any age.
+                  If that ever changes, we will update this page first, and we would use a 13-to-17-year-old&rsquo;s data only if they turned
+                  on &ldquo;Use my info to train Coach&rdquo; in Settings. It starts OFF. We also never use
+                  raw locations, coordinates, or personal notes to train anything, for any angler, of any
+                  age.
                 </p>
               </li>
               <li>
