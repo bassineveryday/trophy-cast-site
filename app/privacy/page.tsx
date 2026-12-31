@@ -58,7 +58,7 @@ export default function PrivacyPage() {
               {[
                 "We never sell your personal information. Ever.",
                 "We never share your email, phone number, name, or fishing data with third parties for marketing purposes.",
-                "Your GPS locations and fishing spots stay inside your account.",
+                "Your GPS locations and fishing spots stay inside your account. A spot you type into a question to TC Coach may be saved, as explained below.",
                 "Your tournament prep, scouting marks, and private strategy are sealed in your vault — never shared with other users or contributed to any public map.",
                 "Your catch patterns are never shared with other users without your explicit consent.",
                 "TC Coach learns about you from your own fish and what you tell it, and nothing about you reaches another angler through TC Coach. We may save questions from anglers 18 and older to see which fishing notes TC Coach is missing.",
@@ -201,7 +201,7 @@ export default function PrivacyPage() {
               {[
                 "Sell, rent, or trade your personal information to any third party.",
                 "Share your email, phone number, name, or fishing data with third parties for advertising or marketing.",
-                "Share your GPS coordinates or specific fishing locations outside your account.",
+                "Share your GPS coordinates or specific fishing locations outside your account, except a spot you type into a question to TC Coach, as explained above.",
                 "Build advertising profiles from your data.",
                 "Share your individual catch patterns with other users without your explicit consent.",
               ].map((item, i) => (
