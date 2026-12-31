@@ -61,7 +61,7 @@ export default function PrivacyPage() {
                 "Your GPS locations and fishing spots stay inside your account.",
                 "Your tournament prep, scouting marks, and private strategy are sealed in your vault — never shared with other users or contributed to any public map.",
                 "Your catch patterns are never shared with other users without your explicit consent.",
-                "TC Coach learns about you from your own fish and what you tell it, and nothing about you reaches another angler through TC Coach. We may use questions and some catch details from anglers 18 and older to see which fishing notes TC Coach is missing.",
+                "TC Coach learns about you from your own fish and what you tell it, and nothing about you reaches another angler through TC Coach. We may save questions from anglers 18 and older to see which fishing notes TC Coach is missing.",
                 "You own your catch data. You can request deletion at any time.",
                 "SMS alerts are opt-in only — you control whether you receive them.",
               ].map((item, i) => (
@@ -97,7 +97,7 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">How TC Coach gets smarter without opening the Vault</p>
                 <p>
-                  Today TC Coach learns about you from your own account (your catches, conditions, and the things you tell it). It also uses fishing notes and lessons our team writes. Questions and some catch details from anglers 18 and older can show us which notes are missing (see How We Use Your Information). The facts in those notes come from sources we check, not from another angler&rsquo;s account. If we ever add learning from patterns across many anglers, it will only use info from anglers 18 and older, and from a 13-to-17-year-old only if they turned on &ldquo;Use my info to train Coach&rdquo; in Settings. It will never include spots or coordinates, and we will update this page before it starts.
+                  Today TC Coach learns about you from your own account (your catches, conditions, and the things you tell it). It also uses fishing notes and lessons our team writes. Questions from anglers 18 and older can show us which notes are missing (see How We Use Your Information). The facts in those notes come from sources we check, not from another angler&rsquo;s account. If we ever add learning from patterns across many anglers, it will only use info from anglers 18 and older, and from a 13-to-17-year-old only if they turned on &ldquo;Use my info to train Coach&rdquo; in Settings. It will never include spots or coordinates, and we will update this page before it starts.
                 </p>
               </div>
             </div>
@@ -180,9 +180,7 @@ export default function PrivacyPage() {
                 then give a birthday that says 18 or older. TC Coach can miss some. When TC Coach has no
                 good notes for a question, can&rsquo;t answer it, has to look it up, or gets a thumbs
                 down, we may save that question. We take out map coordinates, but a place or name you
-                typed can still be in it. When you log a fish and TC Coach has no good note for it, we
-                may save the kind of fish, the lure and color, how you fished, and the weather and water
-                conditions, but not the lake or spot. We review saved questions without your account
+                typed can still be in it. We review saved questions without your account
                 name attached, with help from Claude. We use them to write better notes and to test TC
                 Coach.
               </li>

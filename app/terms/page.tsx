@@ -153,7 +153,7 @@ export default function TermsPage() {
               </li>
               <li>
                 TC Coach learns about you from your own fish and what you tell it. If you are 18 or older,
-                we may also use your questions and some catch details to write better fishing notes and to
+                we may also use your questions to write better fishing notes and to
                 test TC Coach, as our Privacy Policy explains. We may use counts that do not identify you (for example, how many new anglers log a first
                 fish) to improve Trophy Cast.
               </li>
