@@ -23,7 +23,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 28, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 31, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -58,10 +58,10 @@ export default function PrivacyPage() {
               {[
                 "We never sell your personal information. Ever.",
                 "We never share your email, phone number, name, or fishing data with third parties for marketing purposes.",
-                "Your GPS locations and fishing spots stay inside your account.",
+                "Your GPS locations and fishing spots stay inside your account. A spot you type into a question to TC Coach may be saved, as explained below.",
                 "Your tournament prep, scouting marks, and private strategy are sealed in your vault — never shared with other users or contributed to any public map.",
                 "Your catch patterns are never shared with other users without your explicit consent.",
-                "TC Coach learns from your own fish and what you tell it. It does not learn from other anglers' data, and nothing about you reaches another angler through TC Coach.",
+                "TC Coach learns about you from your own fish and what you tell it, and nothing about you reaches another angler through TC Coach. We may save questions from anglers 18 and older to see which fishing notes TC Coach is missing.",
                 "You own your catch data. You can request deletion at any time.",
                 "SMS alerts are opt-in only — you control whether you receive them.",
               ].map((item, i) => (
@@ -85,7 +85,7 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">What&rsquo;s in the Vault</p>
                 <p>
-                  Your GPS coordinates, fishing spots, scouting marks, private notes, waypoint names, tournament prep, and the order you plan to fish your water. This is your private strategy — the product of your hours on the water. It never leaves your account.
+                  Your GPS coordinates, fishing spots, scouting marks, private notes, waypoint names, tournament prep, and the order you plan to fish your water. This is your private strategy — the product of your hours on the water. It never leaves your account. If you type a spot into a question to TC Coach, that question may be saved as explained in How We Use Your Information.
                 </p>
               </div>
               <div>
@@ -97,7 +97,7 @@ export default function PrivacyPage() {
               <div>
                 <p className="font-semibold text-copyLight mb-1">How TC Coach gets smarter without opening the Vault</p>
                 <p>
-                  Today TC Coach learns from two places only: your own account (your catches, conditions, and the things you tell it, all private to you) and fishing lessons our team writes. It does not learn from other anglers. If we ever add learning from patterns across many anglers, it will be adults only, it will never include spots or coordinates, and we will update this page before it starts.
+                  Today TC Coach learns about you from your own account (your catches, conditions, and the things you tell it). It also uses fishing notes and lessons our team writes. Questions from anglers 18 and older can show us which notes are missing (see How We Use Your Information). The facts in those notes come from sources we check, not from another angler&rsquo;s account. If we ever add learning from patterns across many anglers, it will only use info from anglers 18 and older, and from a 13-to-17-year-old only if they turned on &ldquo;Use my info to train Coach&rdquo; in Settings. It will never include spots or coordinates, and we will update this page before it starts.
                 </p>
               </div>
             </div>
@@ -175,6 +175,16 @@ export default function PrivacyPage() {
                 To send SMS alerts you have explicitly opted into (see SMS section below).
               </li>
               <li>
+                To make TC Coach&rsquo;s answers better. We do this only for anglers whose account says
+                they are 18 or older. If someone tells TC Coach they are under 18, we stop, unless they
+                then give a birthday that says 18 or older. TC Coach can miss some. When TC Coach has no
+                good notes for a question, can&rsquo;t answer it, has to look it up, or gets a thumbs
+                down, we may save that question. We take out map coordinates, but a place or name you
+                typed can still be in it. We review saved questions without your account
+                name attached, with help from Claude. We use them to write better notes and to test TC
+                Coach.
+              </li>
+              <li>
                 To improve Trophy Cast using counts that do not identify you (for example, how many
                 new anglers log a first fish) — never in a way that identifies you personally.
               </li>
@@ -191,7 +201,7 @@ export default function PrivacyPage() {
               {[
                 "Sell, rent, or trade your personal information to any third party.",
                 "Share your email, phone number, name, or fishing data with third parties for advertising or marketing.",
-                "Share your GPS coordinates or specific fishing locations outside your account.",
+                "Share your GPS coordinates or specific fishing locations outside your account, except a spot you type into a question to TC Coach, as explained above.",
                 "Build advertising profiles from your data.",
                 "Share your individual catch patterns with other users without your explicit consent.",
               ].map((item, i) => (
@@ -313,10 +323,10 @@ export default function PrivacyPage() {
                 </p>
                 <p>
                   A confirmed 13-to-17-year-old angler can use TC Coach, log fish, and join tournaments.
-                  Following Colorado law for anglers under 18, two things start OFF and only the
+                  Following Colorado law for anglers under 18, three things start OFF and only the
                   angler can turn them on in Settings, under &ldquo;Your choices&rdquo;: streaks and
-                  goals (features meant to keep you coming back), and saving exact spots (phone GPS,
-                  photo GPS, and map pins). While exact spots are on, the app shows a &ldquo;Location
+                  goals (features meant to keep you coming back), saving exact spots (phone GPS,
+                  photo GPS, and map pins), and using their info to train TC Coach. While exact spots are on, the app shows a &ldquo;Location
                   on&rdquo; sign the whole time. Texts, phone alerts, and welcome or club emails go to adults
                   only. Sign-in emails, like a password reset, go to everyone. Anglers under 18 see their
                   messages inside the app. Until an angler
@@ -378,11 +388,13 @@ export default function PrivacyPage() {
               </li>
               <li>
                 <p className="font-semibold text-copyLight mb-1">
-                  We never use a minor&rsquo;s data to train anything
+                  We don&rsquo;t use a minor&rsquo;s data to train anything today
                 </p>
                 <p>
-                  We make no exceptions. We also never use raw locations, coordinates, or personal notes
-                  to train anything, for any angler, of any age.
+                  If that ever changes, we will update this page first, and we would use a 13-to-17-year-old&rsquo;s data only if they turned
+                  on &ldquo;Use my info to train Coach&rdquo; in Settings. It starts OFF. We also never use
+                  raw locations, coordinates, or personal notes to train anything, for any angler, of any
+                  age.
                 </p>
               </li>
               <li>
@@ -490,7 +502,7 @@ export default function PrivacyPage() {
                 standings from a tournament you competed in remain part of that club&rsquo;s official
                 record and show as &ldquo;Former angler&rdquo;, fish photos and videos you sent in to a
                 tournament stay with that tournament&rsquo;s records, and anonymized, aggregated statistics that cannot identify you may be
-                retained. We may also keep information we are legally required to keep.
+                retained. A question we reviewed to write notes or test TC Coach may stay in our private work files, worded as you typed it, without your account name. We may also keep information we are legally required to keep.
               </li>
               <li>
                 <strong className="text-copyLight">Backups</strong> — deleted data may persist in
@@ -554,8 +566,8 @@ export default function PrivacyPage() {
               <li className="flex gap-2">
                 <span className="text-trophyGold shrink-0 mt-0.5">→</span>
                 <span>
-                  <strong className="text-copyLight">Delete</strong> your account and all associated
-                  data. In the app, go to Settings, then Account Actions, and tap &ldquo;Delete my
+                  <strong className="text-copyLight">Delete</strong> your account and its
+                  data, except what is listed under What can outlive deletion. In the app, go to Settings, then Account Actions, and tap &ldquo;Delete my
                   account&rdquo;. Or email{" "}
                   <a href="mailto:cast@trophycast.app" className="text-trophyGold hover:underline">
                     cast@trophycast.app

@@ -23,7 +23,7 @@ export default function TermsPage() {
               Terms of Service
             </h1>
             <p className="text-sm">
-              <strong className="text-copyLight">Effective Date:</strong> December 28, 2026
+              <strong className="text-copyLight">Effective Date:</strong> December 31, 2026
               &nbsp;·&nbsp;
               <strong className="text-copyLight">Operator:</strong> Trophy Cast, Inc.
               &nbsp;·&nbsp;
@@ -152,8 +152,9 @@ export default function TermsPage() {
                 to store, process, and use your data solely to operate and improve the Service.
               </li>
               <li>
-                TC Coach learns from your own fish and what you tell it, not from other anglers. We may
-                use counts that do not identify you (for example, how many new anglers log a first
+                TC Coach learns about you from your own fish and what you tell it. If you are 18 or older,
+                we may also use your questions to write better fishing notes and to
+                test TC Coach, as our Privacy Policy explains. We may use counts that do not identify you (for example, how many new anglers log a first
                 fish) to improve Trophy Cast.
               </li>
               <li>
