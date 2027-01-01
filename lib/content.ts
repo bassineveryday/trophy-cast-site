@@ -10,48 +10,16 @@ export const siteContent = {
   seo: {
     title: "Trophy Cast — A Fishing Coach That Learns How You Fish",
     description:
-      "TC Coach is your own fishing coach. The more you tell it, the smarter it gets about how you fish. Get a plan for your lake, log a fish in seconds (even from an old photo), and learn what works for you, lake by lake. Join the waitlist. Where Every Cast Counts.",
+      "TC Coach is your own fishing coach. The more you tell it, the smarter it gets about how you fish. Get a plan for your lake, log a fish in seconds (even from an old photo), and learn what works for you, lake by lake. Sign up and meet TC Coach. Where Every Cast Counts.",
   },
-  // Tai, 2026-12-13: the app is NOT open to the public yet. Every "get
-  // started" button on this site joins the waitlist. Do not point buttons at
-  // the app until Tai says the app is open.
-  waitlist: {
-    email: "cast@trophycast.app",
-    subject: "Trophy Cast Waitlist",
-    body: "I would like to join the Trophy Cast waitlist.",
-    primaryCta: "Join the waitlist",
+  // Sign-up is open. Tai tapped "Yes, let them in" on Dec 31, 2026 (Sam's card about the
+  // Throwback January posts). Every "get started" button opens the app's Create Account form
+  // (components/SignUpButton.tsx). Until then this site had a waitlist form.
+  signUp: {
+    primaryCta: "Sign up",
     secondaryCta: "Meet TC Coach",
     secondaryHref: "/coach",
-  },
-  // Words inside the waitlist form itself (components/WaitlistForm.tsx).
-  // Fish choices match the app's first Coach questions.
-  waitlistForm: {
-    fishQuestion: "What do you fish for most?",
-    optional: "(optional)",
-    fishChoices: [
-      { value: "bass", label: "Bass" },
-      { value: "trout", label: "Trout" },
-      { value: "walleye", label: "Walleye" },
-      { value: "ice", label: "Ice fishing" },
-      { value: "mixed", label: "A bit of everything" },
-    ],
-    emailPlaceholder: "Your email",
-    joining: "Joining...",
-    finePrint: "For anglers 13 and older. No spam. One email when it's your turn.",
-    successTitle: "You're on the list.",
-    successLead: "Here's what happens next:",
-    successSteps: [
-      "We let anglers in a few at a time.",
-      "When it's your turn, you get an email from Trophy Cast with your link.",
-      "TC Coach asks you 4 quick questions, then builds your first plan.",
-    ],
-    successSpam: "Not seeing it? Check your spam or promotions folder.",
-  },
-  // The words under each page's waitlist form.
-  signUp: {
-    waitlistHref: "/#waitlist",
-    primaryCta: "Join the waitlist",
-    note: "Trophy Cast is in beta and not open to the public yet. Join the waitlist and we'll email you when it's your turn. For anglers 13 and older.",
+    note: "Trophy Cast is in beta, and you can sign up now. For anglers 13 and older.",
     questions: "Questions? Email cast@trophycast.app",
     questionsHref: "mailto:cast@trophycast.app",
   },
@@ -276,19 +244,19 @@ export const siteContent = {
   },
   midCta: {
     message:
-      "Fish solo or with family — no club needed. Join the waitlist and we'll email you when it's your turn.",
+      "Fish solo or with family, no club needed. Sign up and meet TC Coach.",
   },
   finalCta: {
+    // Old links and posts end in /#waitlist, so the spot keeps its name.
     id: "waitlist",
-    title: "Get on the waitlist",
+    title: "Come fish with us",
     description:
-      "Trophy Cast is in beta and not open to the public yet. Leave your email and we'll let you know when it's your turn to meet TC Coach.",
-    message: "Leave your email and we'll be in touch.",
+      "Sign up, tell TC Coach how you fish, and start with one old fish photo.",
   },
   footer: {
     motto: "Where Every Cast Counts.",
     tagline: "Fish more. Learn faster. Connect deeper.",
-    aiDisclaimer: "TC Coach is AI, not a person. Trophy Cast is in beta and not open to the public yet.",
+    aiDisclaimer: "TC Coach is AI, not a person. Trophy Cast is in beta.",
     ageNote: "Trophy Cast is for anglers 13 and older.",
     links: [
       { label: "TC Coach", href: "/coach" },

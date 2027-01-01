@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { WaitlistForm } from "@/components/WaitlistForm";
+import { SignUpButton } from "@/components/SignUpButton";
 import Image from "next/image";
 import { Container } from "@/components/Container";
 import { TC_LOGOS } from "@/lib/brandAssets";
@@ -8,7 +8,7 @@ import { siteContent } from "@/lib/content";
 export const metadata = {
   title: "Join Trophy Cast",
   description:
-    "Join the Trophy Cast waitlist. TC Coach learns how you fish and gets smarter every time you go.",
+    "Sign up for Trophy Cast. TC Coach learns how you fish and gets smarter every time you go.",
 };
 
 /**
@@ -44,18 +44,13 @@ export default function JoinPage() {
             </h1>
             <p className="mx-auto max-w-xl text-lg leading-relaxed text-copyMuted">
               TC Coach learns how you fish and gets smarter every time you go out. We&apos;re in
-              beta and not open to the public yet. Join the waitlist and we&apos;ll email you
-              when it&apos;s your turn.
+              beta, and you can sign up now.
             </p>
           </div>
 
           <div className="flex flex-wrap justify-center gap-4">
-            {/* Every flyer QR code lands here. The app is not open to the public
-                yet (Tai, 2026-12-13), so the waitlist form is right on this page
-                (one step, no extra tap). */}
-            <div className="w-full max-w-xl">
-              <WaitlistForm waitlist={siteContent.waitlist} compact />
-            </div>
+            {/* Every flyer QR code lands here. */}
+            <SignUpButton src="site-join" />
             <Link
               href="/coach"
               className="basis-full font-heading text-sm font-bold uppercase tracking-[0.12em] text-copyMuted underline underline-offset-4 transition hover:text-trophyGold"

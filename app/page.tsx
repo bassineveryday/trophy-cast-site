@@ -6,7 +6,7 @@ import { ScreenshotGrid } from "@/components/ScreenshotGrid";
 import { Section } from "@/components/Section";
 import { SignUpCta } from "@/components/SignUpCta";
 import { ScrollToTop } from "@/components/ScrollToTop";
-import { WaitlistForm } from "@/components/WaitlistForm";
+import { SignUpButton } from "@/components/SignUpButton";
 import { siteContent } from "@/lib/content";
 import { TC_LOGOS } from "@/lib/brandAssets";
 
@@ -66,11 +66,14 @@ export default function Page() {
                 </h2>
                 <p className="max-w-2xl text-lg leading-relaxed text-copyMuted sm:text-xl">{siteContent.hero.description}</p>
               </div>
-              {/* The waitlist form sits right here, so nobody has to scroll
-                  past 12 sections to join (82% left the page on 12-13). */}
+              {/* Sign up sits right here, so nobody has to scroll past 12
+                  sections to join (82% left the page on 12-13). */}
               <div id="join-top" className="max-w-xl space-y-3">
-                <WaitlistForm waitlist={siteContent.waitlist} compact />
-                <CTAButton href={siteContent.waitlist.secondaryHref} label={siteContent.waitlist.secondaryCta} variant="secondary" />
+                <div className="flex flex-col gap-3 sm:flex-row">
+                  <SignUpButton src="site-hero" />
+                  <CTAButton href={siteContent.signUp.secondaryHref} label={siteContent.signUp.secondaryCta} variant="secondary" />
+                </div>
+                <p className="text-sm text-copyMuted">{siteContent.signUp.note}</p>
               </div>
               <div className="grid gap-4 rounded-3xl border border-trophyGold/15 bg-deepPanel/50 p-6 text-sm text-copyMuted backdrop-blur-sm">
                 {siteContent.hero.highlights.map((highlight) => (
@@ -189,7 +192,7 @@ export default function Page() {
             ))}
           </div>
           <div className="text-center">
-            <CTAButton href={siteContent.signUp.waitlistHref} label={siteContent.signUp.primaryCta} variant="primary" />
+            <SignUpButton src="site-home" />
           </div>
         </div>
       </Section>
@@ -244,7 +247,7 @@ export default function Page() {
           <div className="rounded-3xl border border-trophyGold/15 bg-liftedPanel/50 p-8 shadow-glow sm:flex sm:items-center sm:justify-between">
             <p className="text-base text-copyMuted sm:max-w-xl">{siteContent.midCta.message}</p>
             <div className="mt-4 flex flex-col gap-3 sm:mt-0 sm:flex-row">
-              <CTAButton href={siteContent.signUp.waitlistHref} label={siteContent.signUp.primaryCta} variant="primary" className="w-full sm:w-auto" />
+              <SignUpButton src="site-home" className="w-full sm:w-auto" />
             </div>
           </div>
         </div>
@@ -255,7 +258,7 @@ export default function Page() {
         <div className="space-y-8 text-center">
           <p className="font-heading text-sm font-bold uppercase tracking-[0.3em] text-trophyGold">{siteContent.finalCta.title}</p>
           <p className="mx-auto max-w-2xl text-lg leading-relaxed text-copyLight">{siteContent.finalCta.description}</p>
-          <SignUpCta />
+          <SignUpCta src="site-home" />
         </div>
       </Section>
       <ScrollToTop />

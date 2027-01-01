@@ -15,6 +15,7 @@ export default function AnglersPage() {
     <>
       <FeaturePageHero
         eyebrow="Built for anglers first"
+        signUpSrc="site-anglers"
         title="Bass, walleye, trout, or a bit of everything"
         description="Log a fish in seconds. See your own patterns come into focus. Chase the next trophy. The more you use it, the more it gives back."
       />
@@ -155,9 +156,9 @@ export default function AnglersPage() {
             Ready to fish smarter?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Join the waitlist — no club needed, and TC Coach is with you from your first fish.
+            Sign up. No club needed, and TC Coach is with you from your first fish.
           </p>
-          <SignUpCta />
+          <SignUpCta src="site-anglers" />
         </div>
       </Section>
     </>

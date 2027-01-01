@@ -453,7 +453,7 @@ function FlyerCard() {
             {FLYER_SIGNUP_LABEL}
           </p>
           <p style={{ fontSize: 9, color: GOLD, fontWeight: 700, margin: '0 0 8px', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
-            Join the waitlist · 13+
+            Sign up · 13+
           </p>
 
 
