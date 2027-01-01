@@ -3,7 +3,7 @@ import { Resend } from 'resend';
 import { createClient } from '@supabase/supabase-js';
 import { corsHeaders } from '@/lib/apiAuth';
 import { bugReportHtml, bugReportText, BugReportData } from '@/lib/emails/bugReportNotification';
-import { isCoachAnswerReport, coachAnswerReportIdentity } from '@/lib/coachAnswerReport';
+import { isCoachAnswerReport, coachAnswerReportIdentity, coachAnswerReportEmail } from '@/lib/coachAnswerReport';
 
 const resend = process.env.RESEND_API_KEY
   ? new Resend(process.env.RESEND_API_KEY)
@@ -156,17 +156,30 @@ export async function POST(request: Request) {
         screenshotIncluded: screenshot.included,
       };
 
-      const { data: emailResult, error: resendError } = await resend.emails.send({
-        from: 'Trophy Cast <cast@trophycast.app>',
-        to: NOTIFY_EMAIL,
-        replyTo: coachReport ? undefined : memberEmail,
-        subject: coachReport ? `🚩 ${coachIdentity!.subject}` : `🐛 Bug Report from ${memberName}`,
-        html: bugReportHtml(emailData),
-        text: bugReportText(emailData),
-        attachments: screenshot.attachmentContent
-          ? [{ filename: `bug-report-${reportId}.${screenshot.extension}`, content: screenshot.attachmentContent }]
-          : undefined,
-      });
+      // Coach answer reports: the email holds NO answer text and no account,
+      // only "a report came in, open the admin page" (2027-01-01).
+      const coachEmail = coachReport ? coachAnswerReportEmail(reportId) : null;
+      const { data: emailResult, error: resendError } = await resend.emails.send(
+        coachEmail
+          ? {
+              from: 'Trophy Cast <cast@trophycast.app>',
+              to: NOTIFY_EMAIL,
+              subject: coachEmail.subject,
+              html: coachEmail.html,
+              text: coachEmail.text,
+            }
+          : {
+              from: 'Trophy Cast <cast@trophycast.app>',
+              to: NOTIFY_EMAIL,
+              replyTo: memberEmail,
+              subject: `🐛 Bug Report from ${memberName}`,
+              html: bugReportHtml(emailData),
+              text: bugReportText(emailData),
+              attachments: screenshot.attachmentContent
+                ? [{ filename: `bug-report-${reportId}.${screenshot.extension}`, content: screenshot.attachmentContent }]
+                : undefined,
+            }
+      );
 
       if (resendError) {
         emailError = resendError.message ?? JSON.stringify(resendError);
