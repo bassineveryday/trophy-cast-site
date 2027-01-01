@@ -115,8 +115,8 @@ export default function TermsPage() {
                 another person or using a false identity is prohibited.
               </li>
               <li>
-                You must be at least 13 years old to use Trophy Cast. Accounts for anyone under 13
-                are blocked at sign-up. If you are under 18, you confirm that you have permission
+                You must be at least 13 years old to use Trophy Cast. We ask for your birthday and
+                stop anyone who tells us they are younger. If you are under 18, you confirm that you have permission
                 from a parent or guardian. How we handle a minor&apos;s information is set out in
                 our{" "}
                 <a href="/privacy" className="text-trophyGold hover:underline">

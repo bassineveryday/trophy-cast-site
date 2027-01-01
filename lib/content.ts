@@ -188,7 +188,7 @@ export const siteContent = {
         emoji: "🤝",
         title: "Family groups",
         description:
-          "Make a family group and see the family's big fish together on one wall. Kids under 13 don't get their own account.",
+          "Make a family group and see the family's big fish together on one wall. Family accounts are for ages 13 and older.",
       },
       {
         emoji: "🏠",
