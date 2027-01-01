@@ -88,7 +88,7 @@ export default function TermsPage() {
                   {[
                     "Please don't publicly share screenshots of unreleased features. We're building in the open with our early community — but things change quickly and out-of-context previews can mislead.",
                     "If you find a bug or security issue, please report it to cast@trophycast.app rather than exploiting it or sharing it publicly.",
-                    "Don't share your login credentials or beta access link with others.",
+                    "Don't share your login credentials with others.",
                     "Understand that features may change, be removed, or be redesigned during beta. Your feedback helps — we read every message.",
                   ].map((item, i) => (
                     <li key={i} className="flex gap-2">
