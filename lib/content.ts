@@ -44,7 +44,7 @@ export const siteContent = {
       },
       {
         label: "Log a fish in seconds",
-        value: "Snap it, or pick an old photo. The catch keeps the photo's date, so past trips count too.",
+        value: "Snap it, or pick an old photo. If the photo has its date, we fill it in. If not, you can set the day yourself. Past trips count too.",
       },
       {
         label: "Learn what works for you",
@@ -110,7 +110,7 @@ export const siteContent = {
     description:
       "Whether you fish bass, walleye, trout, or everything in between — Trophy Cast adapts to how you fish, not the other way around. The more you use it, the more it gives back.",
     bulletPoints: [
-      { emoji: "🕰️", text: "Got old fishing photos? Log them. The catch keeps the photo's date, so last season's fish count too." },
+      { emoji: "🕰️", text: "Got old fishing photos? Log them. If the photo has its date, we fill it in. If not, you can set the day yourself. Last season's fish count too." },
       { emoji: "🌅", text: "A bite forecast on your home screen — one honest verdict on whether today is worth fishing, one reason why, and your best window." },
       { emoji: "🏆", text: "Trophies to chase, from First Catch to 10 Bass Day. The Trophy Room shows you the three you're closest to." },
       { emoji: "📚", text: "Lessons picked for how you fish — a bass angler doesn't get buried in trout tips. Short reads you can finish at the ramp." },
