@@ -107,7 +107,7 @@ export default function AnglersPage() {
             {[
               "Confidence grows because the same log becomes your season record, not a throwaway note.",
               "Bass, trout, walleye, and ice fish all live in one place. No second app, no spreadsheet.",
-              "Your notes and spots stay private to you. Nothing is shared unless you choose to share it.",
+              "We never show your map pins or the notes you write on a fish to other anglers. If you share a fish with your club, they see the lake name and the lure, never the pin. A family group sees your biggest fish.",
               "The more consistent your logging gets, the easier your patterns are to trust later.",
             ].map((bullet) => (
               <li key={bullet} className="card-hover rounded-2xl border border-white/5 bg-deepPanel/80 p-4 text-sm text-copyMuted">

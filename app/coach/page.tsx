@@ -94,7 +94,7 @@ export default function CoachPage() {
             Ready to fish with TC Coach?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Sign up, and TC Coach gets smarter every time you fish.
+            Sign up, and TC Coach gets smarter every time you log a fish.
           </p>
           <TCCoachBadge label="Gold sparkle = TC Coach" className="mx-auto" />
           <SignUpCta src="site-coach" />

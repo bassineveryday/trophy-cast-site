@@ -353,7 +353,7 @@ export default function FlyerPage() {
               },
               {
                 icon: '⚡',
-                title: 'Lessons & 30 trophies',
+                title: 'Lessons & trophies',
                 body: 'Lessons picked for how you fish. Trophies mark the catches that matter most.',
               },
             ].map((item) => (
@@ -506,7 +506,7 @@ export default function FlyerPage() {
               { emoji: '🎣', value: '80+ screens', label: 'built for anglers' },
               { emoji: '⚡', value: 'Old photos', label: 'count too' },
               { emoji: 'coach', value: 'TC Coach', label: 'knows your water' },
-              { emoji: '🏆', value: '30 trophies', label: 'real milestones' },
+              { emoji: '🏆', value: 'Trophies', label: 'real milestones' },
             ].map((chip) => (
               <div
                 key={chip.value}

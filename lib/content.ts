@@ -19,7 +19,7 @@ export const siteContent = {
     primaryCta: "Sign up",
     secondaryCta: "Meet TC Coach",
     secondaryHref: "/coach",
-    note: "Trophy Cast is in beta, and you can sign up now. For anglers 13 and older.",
+    note: "Trophy Cast is in beta. It's free to use right now, and you can sign up today. For anglers 13 and older.",
     questions: "Questions? Email cast@trophycast.app",
     questionsHref: "mailto:cast@trophycast.app",
   },
@@ -48,10 +48,10 @@ export const siteContent = {
       },
       {
         label: "Learn what works for you",
-        value: "Your catches become your record: your best lures, conditions and lakes — lake by lake — plus 30 trophies to chase.",
+        value: "Your catches become your record: your best lures, conditions and lakes — lake by lake — plus trophies to chase.",
       },
     ],
-    statRibbon: "A plan for your lake · Pick up past chats · Bite forecast · Log a fish from an old photo · 30 trophies · Lessons that fit how you fish · Your spots stay yours.",
+    statRibbon: "A plan for your lake · Pick up past chats · Bite forecast · Log a fish from an old photo · Trophies to chase · Lessons that fit how you fish · Your spots stay yours.",
   },
   what: {
     id: "what",
@@ -112,7 +112,7 @@ export const siteContent = {
     bulletPoints: [
       { emoji: "🕰️", text: "Got old fishing photos? Log them. The catch keeps the photo's date, so last season's fish count too." },
       { emoji: "🌅", text: "A bite forecast on your home screen — one honest verdict on whether today is worth fishing, one reason why, and your best window." },
-      { emoji: "🏆", text: "30 trophies to chase — from First Catch to 10 Bass Day. The Trophy Room shows you the three you're closest to." },
+      { emoji: "🏆", text: "Trophies to chase, from First Catch to 10 Bass Day. The Trophy Room shows you the three you're closest to." },
       { emoji: "📚", text: "Lessons picked for how you fish — a bass angler doesn't get buried in trout tips. Short reads you can finish at the ramp." },
       { emoji: "🌦️", text: "Weather that matters for fishing — barometric pressure, wind, and moon phase, saved with each catch when location is on." },
       { emoji: "🗺️", text: "A catch map only you can see. Fish logged with a location show up as pins, colored by species." },
@@ -148,7 +148,7 @@ export const siteContent = {
     features: [
       {
         emoji: "🏆",
-        title: "30 trophies to earn",
+        title: "Trophies to earn",
         description:
           "First Catch, 10 Bass Day, Lake Specialist, Skunk-Proof — each trophy tracks a real fishing milestone. Earn them through effort, not luck.",
       },

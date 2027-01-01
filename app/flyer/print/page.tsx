@@ -399,7 +399,7 @@ function FlyerCard() {
           </p>
           {[
             { num: '01', title: 'Log a fish in seconds.', desc: 'Snap it, type it, or use an old photo. With location on, Trophy Cast adds the time, weather, and barometric pressure for you. 18 and older can say it out loud.' },
-            { num: '02', title: 'Your coach. Built on YOUR data.', desc: 'TC Coach learns from YOUR catches only — with the pressure, weather, moon phase, and wind from that day.' },
+            { num: '02', title: 'Your coach. Built on YOUR data.', desc: 'TC Coach learns about you from your own catches and what you tell it. When you log a fish with a location or a lake, it looks at the pressure, weather, moon phase, and wind saved with it.' },
             { num: '03', title: 'Memory that never forgets.', desc: 'Every catch, every lure, every condition — logged and remembered. Your coach pulls from ALL of it to give you smarter advice every time out.' },
             { num: '04', title: 'Today\'s conditions vs. your history.', desc: 'Pressure dropping? Front moving in? Ask TC Coach. It looks back at your own fish from days like this one.' },
             { num: '05', title: 'No club needed.', desc: 'Fish on your own or with family. Everyone 13 and older gets their own TC Coach, from day one.' },
