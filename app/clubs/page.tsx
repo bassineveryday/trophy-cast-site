@@ -14,6 +14,7 @@ export default function ClubsPage() {
     <>
       <FeaturePageHero
         eyebrow="Your people"
+        signUpSrc="site-clubs"
         title={siteContent.clubs.title}
         description={siteContent.clubs.lead}
       />
@@ -51,7 +52,7 @@ export default function ClubsPage() {
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
             Everyone 13 and older makes their own account and gets their own TC Coach.
           </p>
-          <SignUpCta />
+          <SignUpCta src="site-clubs" />
         </div>
       </Section>
     </>

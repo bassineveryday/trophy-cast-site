@@ -60,8 +60,6 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const waitlistHref = "/#waitlist";
-
   return (
     <html lang="en">
       <body className={`${heading.variable} ${body.variable} bg-midnight text-copyLight`}>
@@ -72,7 +70,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             logoText: siteContent.brand.logoText,
           }}
           navItems={siteContent.nav}
-          waitlistCta={{ label: siteContent.signUp.primaryCta, href: siteContent.signUp.waitlistHref }}
         />
         <main>{children}</main>
         <Footer {...siteContent.footer} />

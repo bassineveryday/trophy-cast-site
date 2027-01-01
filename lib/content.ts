@@ -10,48 +10,16 @@ export const siteContent = {
   seo: {
     title: "Trophy Cast — A Fishing Coach That Learns How You Fish",
     description:
-      "TC Coach is your own fishing coach. The more you tell it, the smarter it gets about how you fish. Get a plan for your lake, log a fish in seconds (even from an old photo), and learn what works for you, lake by lake. Join the waitlist. Where Every Cast Counts.",
+      "TC Coach is your own fishing coach. The more you tell it, the smarter it gets about how you fish. Get a plan for your lake, log a fish in seconds (even from an old photo), and learn what works for you, lake by lake. Sign up and meet TC Coach. Where Every Cast Counts.",
   },
-  // Tai, 2026-12-13: the app is NOT open to the public yet. Every "get
-  // started" button on this site joins the waitlist. Do not point buttons at
-  // the app until Tai says the app is open.
-  waitlist: {
-    email: "cast@trophycast.app",
-    subject: "Trophy Cast Waitlist",
-    body: "I would like to join the Trophy Cast waitlist.",
-    primaryCta: "Join the waitlist",
+  // Sign-up is open. Tai tapped "Yes, let them in" on Dec 31, 2026 (Sam's card about the
+  // Throwback January posts). Every "get started" button opens the app's Create Account form
+  // (components/SignUpButton.tsx). Until then this site had a waitlist form.
+  signUp: {
+    primaryCta: "Sign up",
     secondaryCta: "Meet TC Coach",
     secondaryHref: "/coach",
-  },
-  // Words inside the waitlist form itself (components/WaitlistForm.tsx).
-  // Fish choices match the app's first Coach questions.
-  waitlistForm: {
-    fishQuestion: "What do you fish for most?",
-    optional: "(optional)",
-    fishChoices: [
-      { value: "bass", label: "Bass" },
-      { value: "trout", label: "Trout" },
-      { value: "walleye", label: "Walleye" },
-      { value: "ice", label: "Ice fishing" },
-      { value: "mixed", label: "A bit of everything" },
-    ],
-    emailPlaceholder: "Your email",
-    joining: "Joining...",
-    finePrint: "For anglers 13 and older. No spam. One email when it's your turn.",
-    successTitle: "You're on the list.",
-    successLead: "Here's what happens next:",
-    successSteps: [
-      "We let anglers in a few at a time.",
-      "When it's your turn, you get an email from Trophy Cast with your link.",
-      "TC Coach asks you 4 quick questions, then builds your first plan.",
-    ],
-    successSpam: "Not seeing it? Check your spam or promotions folder.",
-  },
-  // The words under each page's waitlist form.
-  signUp: {
-    waitlistHref: "/#waitlist",
-    primaryCta: "Join the waitlist",
-    note: "Trophy Cast is in beta and not open to the public yet. Join the waitlist and we'll email you when it's your turn. For anglers 13 and older.",
+    note: "Trophy Cast is in beta. It's free to use right now, and you can sign up today. For anglers 13 and older.",
     questions: "Questions? Email cast@trophycast.app",
     questionsHref: "mailto:cast@trophycast.app",
   },
@@ -76,14 +44,14 @@ export const siteContent = {
       },
       {
         label: "Log a fish in seconds",
-        value: "Snap it, or pick an old photo. The catch keeps the photo's date, so past trips count too.",
+        value: "Snap it, or pick an old photo. If the photo has its date, we fill it in. If not, you can set the day yourself. Past trips count too.",
       },
       {
         label: "Learn what works for you",
-        value: "Your catches become your record: your best lures, conditions and lakes — lake by lake — plus 30 trophies to chase.",
+        value: "Your catches become your record: your best lures, conditions and lakes — lake by lake — plus trophies to chase.",
       },
     ],
-    statRibbon: "A plan for your lake · Pick up past chats · Bite forecast · Log a fish from an old photo · 30 trophies · Lessons that fit how you fish · Your spots stay yours.",
+    statRibbon: "A plan for your lake · Pick up past chats · Bite forecast · Log a fish from an old photo · Trophies to chase · Lessons that fit how you fish · Your spots stay yours.",
   },
   what: {
     id: "what",
@@ -142,9 +110,9 @@ export const siteContent = {
     description:
       "Whether you fish bass, walleye, trout, or everything in between — Trophy Cast adapts to how you fish, not the other way around. The more you use it, the more it gives back.",
     bulletPoints: [
-      { emoji: "🕰️", text: "Got old fishing photos? Log them. The catch keeps the photo's date, so last season's fish count too." },
+      { emoji: "🕰️", text: "Got old fishing photos? Log them. If the photo has its date, we fill it in. If not, you can set the day yourself. Last season's fish count too." },
       { emoji: "🌅", text: "A bite forecast on your home screen — one honest verdict on whether today is worth fishing, one reason why, and your best window." },
-      { emoji: "🏆", text: "30 trophies to chase — from First Catch to 10 Bass Day. The Trophy Room shows you the three you're closest to." },
+      { emoji: "🏆", text: "Trophies to chase, from First Catch to 10 Bass Day. The Trophy Room shows you the three you're closest to." },
       { emoji: "📚", text: "Lessons picked for how you fish — a bass angler doesn't get buried in trout tips. Short reads you can finish at the ramp." },
       { emoji: "🌦️", text: "Weather that matters for fishing — barometric pressure, wind, and moon phase, saved with each catch when location is on." },
       { emoji: "🗺️", text: "A catch map only you can see. Fish logged with a location show up as pins, colored by species." },
@@ -180,7 +148,7 @@ export const siteContent = {
     features: [
       {
         emoji: "🏆",
-        title: "30 trophies to earn",
+        title: "Trophies to earn",
         description:
           "First Catch, 10 Bass Day, Lake Specialist, Skunk-Proof — each trophy tracks a real fishing milestone. Earn them through effort, not luck.",
       },
@@ -220,7 +188,7 @@ export const siteContent = {
         emoji: "🤝",
         title: "Family groups",
         description:
-          "Make a family group and see the family's big fish together on one wall. Kids under 13 don't get their own account.",
+          "Make a family group and see the family's big fish together on one wall. Family accounts are for ages 13 and older.",
       },
       {
         emoji: "🏠",
@@ -276,19 +244,19 @@ export const siteContent = {
   },
   midCta: {
     message:
-      "Fish solo or with family — no club needed. Join the waitlist and we'll email you when it's your turn.",
+      "Fish solo or with family, no club needed. Sign up and meet TC Coach.",
   },
   finalCta: {
+    // Old links and posts end in /#waitlist, so the spot keeps its name.
     id: "waitlist",
-    title: "Get on the waitlist",
+    title: "Come fish with us",
     description:
-      "Trophy Cast is in beta and not open to the public yet. Leave your email and we'll let you know when it's your turn to meet TC Coach.",
-    message: "Leave your email and we'll be in touch.",
+      "Sign up, tell TC Coach how you fish, and start with one old fish photo.",
   },
   footer: {
     motto: "Where Every Cast Counts.",
     tagline: "Fish more. Learn faster. Connect deeper.",
-    aiDisclaimer: "TC Coach is AI, not a person. Trophy Cast is in beta and not open to the public yet.",
+    aiDisclaimer: "TC Coach is AI, not a person. Trophy Cast is in beta.",
     ageNote: "Trophy Cast is for anglers 13 and older.",
     links: [
       { label: "TC Coach", href: "/coach" },

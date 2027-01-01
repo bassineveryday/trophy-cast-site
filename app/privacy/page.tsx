@@ -292,12 +292,15 @@ export default function PrivacyPage() {
             </p>
             <ul className="space-y-3">
               <li>
-                <p className="font-semibold text-copyLight mb-1">Nobody under 13 gets an account</p>
+                <p className="font-semibold text-copyLight mb-1">Trophy Cast is for anglers 13 and older.</p>
                 <p>
-                  You must be at least 13 years old to create a Trophy Cast account. Sign-up blocks
-                  anyone younger, and that block is enforced in our database as well as in the app —
-                  not just on a form. We do not knowingly collect personal information from anyone
-                  under 13, except the one case below. If we learn that we have, we delete it.
+                  We ask for a birthday. If it says under 13, we don&rsquo;t make the account. If the
+                  account was already made, like with Google sign-in, we sign them out and, in most
+                  cases, lock it. If your child under 13 has an account, email{' '}
+                  <a href="mailto:cast@trophycast.app" className="text-trophyGold underline">
+                    cast@trophycast.app
+                  </a>{' '}
+                  and we will delete it.
                 </p>
               </li>
               <li>
@@ -306,9 +309,9 @@ export default function PrivacyPage() {
                 </p>
                 <p>
                   A parent or guardian buying a tournament ticket can add a child under 13 to their
-                  order. For that child we keep only a first name and last initial on the event&rsquo;s
+                  order. For that child we ask for only a first name and last initial, kept on the event&rsquo;s
                   sign-up list, so the organizers know who is fishing. The child gets no account, no
-                  email, no phone number, no photo or video, and no TC Coach. Only the event&rsquo;s
+                  photo or video, and no TC Coach, and we don&rsquo;t ask for an email or phone. Only the event&rsquo;s
                   organizers and Trophy Cast staff can see the name. A parent can ask us to delete it at
                   any time by emailing{' '}
                   <a href="mailto:cast@trophycast.app" className="text-trophyGold underline">
@@ -473,8 +476,8 @@ export default function PrivacyPage() {
               request may be served from an edge location near you.
             </p>
             <p className="mt-3">
-              Row-level security (RLS) policies ensure that each user can only access their own
-              data. Club data is scoped to club members only.
+              Our database has rules about who can see what. What you share with a club or your family
+              can be seen by them.
             </p>
           </div>
 

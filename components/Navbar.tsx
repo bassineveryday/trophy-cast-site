@@ -3,16 +3,15 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { CTAButton } from "./CTAButton";
+import { SignUpButton } from "./SignUpButton";
 import { TC_LOGOS } from "@/lib/brandAssets";
 
 interface NavbarProps {
   brand: { name: string; motto: string; logoText: string };
   navItems: Array<{ label: string; href: string }>;
-  waitlistCta: { label: string; href: string };
 }
 
-export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
+export function Navbar({ brand, navItems }: NavbarProps) {
   const [open, setOpen] = useState(false);
   return (
     <header id="top" className="sticky top-0 z-50 border-b border-white/5 bg-midnight/70 backdrop-blur-xl">
@@ -47,7 +46,7 @@ export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
               {item.label}
             </Link>
           ))}
-          <CTAButton href={waitlistCta.href} label={waitlistCta.label} variant="primary" className="whitespace-nowrap !px-6 !py-2.5 !text-base" />
+          <SignUpButton src="site-nav" className="whitespace-nowrap !px-6 !py-2.5 !text-base" />
         </div>
       </nav>
 
@@ -64,12 +63,7 @@ export function Navbar({ brand, navItems, waitlistCta }: NavbarProps) {
                 {item.label}
               </Link>
             ))}
-            <CTAButton
-              href={waitlistCta.href}
-              label={waitlistCta.label}
-              variant="primary"
-              className="w-full"
-            />
+            <SignUpButton src="site-nav" className="w-full" />
           </div>
         </div>
       )}

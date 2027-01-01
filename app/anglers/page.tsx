@@ -15,6 +15,7 @@ export default function AnglersPage() {
     <>
       <FeaturePageHero
         eyebrow="Built for anglers first"
+        signUpSrc="site-anglers"
         title="Bass, walleye, trout, or a bit of everything"
         description="Log a fish in seconds. See your own patterns come into focus. Chase the next trophy. The more you use it, the more it gives back."
       />
@@ -106,7 +107,7 @@ export default function AnglersPage() {
             {[
               "Confidence grows because the same log becomes your season record, not a throwaway note.",
               "Bass, trout, walleye, and ice fish all live in one place. No second app, no spreadsheet.",
-              "Your notes and spots stay private to you. Nothing is shared unless you choose to share it.",
+              "We never show your map pins or the notes you write on a fish to other anglers. If you share a fish with your club, they see the lake name and the lure, never the pin. A family group sees your biggest fish.",
               "The more consistent your logging gets, the easier your patterns are to trust later.",
             ].map((bullet) => (
               <li key={bullet} className="card-hover rounded-2xl border border-white/5 bg-deepPanel/80 p-4 text-sm text-copyMuted">
@@ -155,9 +156,9 @@ export default function AnglersPage() {
             Ready to fish smarter?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Join the waitlist — no club needed, and TC Coach is with you from your first fish.
+            Sign up. No club needed, and TC Coach is with you from your first fish.
           </p>
-          <SignUpCta />
+          <SignUpCta src="site-anglers" />
         </div>
       </Section>
     </>

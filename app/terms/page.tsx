@@ -88,7 +88,7 @@ export default function TermsPage() {
                   {[
                     "Please don't publicly share screenshots of unreleased features. We're building in the open with our early community — but things change quickly and out-of-context previews can mislead.",
                     "If you find a bug or security issue, please report it to cast@trophycast.app rather than exploiting it or sharing it publicly.",
-                    "Don't share your login credentials or beta access link with others.",
+                    "Don't share your login credentials with others.",
                     "Understand that features may change, be removed, or be redesigned during beta. Your feedback helps — we read every message.",
                   ].map((item, i) => (
                     <li key={i} className="flex gap-2">
@@ -115,8 +115,8 @@ export default function TermsPage() {
                 another person or using a false identity is prohibited.
               </li>
               <li>
-                You must be at least 13 years old to use Trophy Cast. Accounts for anyone under 13
-                are blocked at sign-up. If you are under 18, you confirm that you have permission
+                You must be at least 13 years old to use Trophy Cast. We ask for your birthday and
+                stop anyone who tells us they are younger. If you are under 18, you confirm that you have permission
                 from a parent or guardian. How we handle a minor&apos;s information is set out in
                 our{" "}
                 <a href="/privacy" className="text-trophyGold hover:underline">

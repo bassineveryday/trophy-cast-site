@@ -16,6 +16,7 @@ export default function CoachPage() {
     <>
       <FeaturePageHero
         eyebrow="TC Coach"
+        signUpSrc="site-coach"
         title="It's paying attention"
         description={siteContent.coachInsights.description}
       />
@@ -93,10 +94,10 @@ export default function CoachPage() {
             Ready to fish with TC Coach?
           </p>
           <p className="mx-auto max-w-2xl text-sm text-copyMuted">
-            Join the waitlist — TC Coach gets smarter every time you fish.
+            Sign up, and TC Coach gets smarter every time you log a fish.
           </p>
           <TCCoachBadge label="Gold sparkle = TC Coach" className="mx-auto" />
-          <SignUpCta />
+          <SignUpCta src="site-coach" />
         </div>
       </Section>
     </>

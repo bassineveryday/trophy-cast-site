@@ -237,7 +237,7 @@ export default function FlyerPage() {
             }}>
               <span style={{ fontSize: 12 }}>🏆</span>
               <span style={{ color: '#C9A646', fontSize: 11, fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase' }}>
-                Now on the waitlist
+                Now in beta
               </span>
             </div>
 
@@ -353,7 +353,7 @@ export default function FlyerPage() {
               },
               {
                 icon: '⚡',
-                title: 'Lessons & 30 trophies',
+                title: 'Lessons & trophies',
                 body: 'Lessons picked for how you fish. Trophies mark the catches that matter most.',
               },
             ].map((item) => (
@@ -431,7 +431,7 @@ export default function FlyerPage() {
                 textTransform: 'uppercase',
                 margin: '0 0 12px',
               }}>
-                Join the Waitlist — Be First In
+                Sign up now
               </p>
               <h2 style={{
                 fontSize: 36,
@@ -445,7 +445,7 @@ export default function FlyerPage() {
                 <span style={{ color: '#4FC3F7' }}>smarter.</span>
               </h2>
               <p style={{ color: '#8BA3B5', fontSize: 14, margin: '0 0 20px', lineHeight: 1.6 }}>
-                Trophy Cast is in beta. Join the waitlist at{' '}
+                Trophy Cast is in beta. Sign up at{' '}
                 <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> and get
                 coaching that actually knows your water. For anglers 13 and older.
               </p>
@@ -506,7 +506,7 @@ export default function FlyerPage() {
               { emoji: '🎣', value: '80+ screens', label: 'built for anglers' },
               { emoji: '⚡', value: 'Old photos', label: 'count too' },
               { emoji: 'coach', value: 'TC Coach', label: 'knows your water' },
-              { emoji: '🏆', value: '30 trophies', label: 'real milestones' },
+              { emoji: '🏆', value: 'Trophies', label: 'real milestones' },
             ].map((chip) => (
               <div
                 key={chip.value}
@@ -582,7 +582,7 @@ export default function FlyerPage() {
             <li><strong style={{ color: '#C9D3DA' }}>Screenshot it:</strong> Zoom out in your browser (Ctrl/Cmd −) until the full card fits, then screenshot. Paste directly into Canva.</li>
             <li><strong style={{ color: '#C9D3DA' }}>Save as PDF:</strong> Click &ldquo;Save as PDF / Print&rdquo; above → destination: &ldquo;Save as PDF&rdquo; → Letter size. Import into Canva or print directly.</li>
             <li><strong style={{ color: '#C9D3DA' }}>Canva tip:</strong> In Canva, create a new &ldquo;Letter&rdquo; design, import this screenshot as the background, then layer your own text/logo on top if needed.</li>
-            <li><strong style={{ color: '#C9D3DA' }}>QR code</strong> points live to <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> — the Trophy Cast waitlist page.</li>
+            <li><strong style={{ color: '#C9D3DA' }}>QR code</strong> points live to <strong style={{ color: '#F5F1E6' }}>{JOIN_LABEL}</strong> — the Trophy Cast sign-up page.</li>
           </ul>
         </div>
 
