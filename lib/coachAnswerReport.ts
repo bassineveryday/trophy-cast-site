@@ -42,3 +42,36 @@ export function coachAnswerReportEmail(reportId: string) {
 </body></html>`;
   return { subject: 'New Coach answer report', text, html };
 }
+
+/** Limits for Coach answer reports (Sam, 2027-01-01). */
+export const COACH_REPORT_MAX_CHARS = 2000;
+export const COACH_REPORT_DAILY_LIMIT = 10;
+export const COACH_REPORT_PAGE_PATH = 'coach-chat/report-answer';
+export const COACH_REPORT_PREFIX = 'COACH ANSWER REPORT:';
+
+/**
+ * The text we store: cut at 2,000 characters, and always starting with the
+ * app's marker, so the 90-day delete (docs/database/drafts in the app repo)
+ * can find exactly these rows and never a normal bug report.
+ */
+export function coachReportDescription(raw: string): string {
+  let d = raw.trim();
+  if (!d.startsWith(COACH_REPORT_PREFIX)) d = `${COACH_REPORT_PREFIX} ${d}`;
+  return d.length > COACH_REPORT_MAX_CHARS ? d.slice(0, COACH_REPORT_MAX_CHARS - 1) + '\u2026' : d;
+}
+
+/**
+ * Race-safe daily limit, with no database change: save first, then find this
+ * row's place among the account's Coach reports in the last 24 hours, ordered
+ * by (created_at, id). Two reports sent at the same moment get different places,
+ * so only the first 10 stay; any later one is deleted and refused.
+ */
+export function isOverDailyLimit(
+  mine: { id: string; created_at: string },
+  todays: Array<{ id: string; created_at: string }>,
+): boolean {
+  const before = todays.filter(
+    (r) => r.created_at < mine.created_at || (r.created_at === mine.created_at && r.id < mine.id),
+  ).length;
+  return before >= COACH_REPORT_DAILY_LIMIT;
+}

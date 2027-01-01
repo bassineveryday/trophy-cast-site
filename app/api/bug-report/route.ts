@@ -3,7 +3,14 @@ import { Resend } from 'resend';
 import { createClient } from '@supabase/supabase-js';
 import { corsHeaders } from '@/lib/apiAuth';
 import { bugReportHtml, bugReportText, BugReportData } from '@/lib/emails/bugReportNotification';
-import { isCoachAnswerReport, coachAnswerReportIdentity, coachAnswerReportEmail } from '@/lib/coachAnswerReport';
+import {
+  isCoachAnswerReport,
+  coachAnswerReportIdentity,
+  coachAnswerReportEmail,
+  coachReportDescription,
+  isOverDailyLimit,
+  COACH_REPORT_PAGE_PATH,
+} from '@/lib/coachAnswerReport';
 
 const resend = process.env.RESEND_API_KEY
   ? new Resend(process.env.RESEND_API_KEY)
@@ -88,7 +95,10 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'Missing member info.' }, { status: 400, headers: cors });
     }
 
-    const screenshot = parseScreenshotDataUrl(screenshotDataUrl);
+    // Coach answer reports never carry a picture: anything sent is ignored.
+    const screenshot = coachReport
+      ? { attachmentContent: null, extension: null, included: false as const, error: undefined }
+      : parseScreenshotDataUrl(screenshotDataUrl);
     if (screenshot.error) {
       return NextResponse.json({ error: screenshot.error }, { status: 400, headers: cors });
     }
@@ -118,12 +128,12 @@ export async function POST(request: Request) {
         club_id: effectiveClubId,
         member_name: memberName,
         member_email: memberEmail,
-        description: description.trim(),
+        description: coachReport ? coachReportDescription(description) : description.trim(),
         build_time: buildTime ?? null,
         device_info: deviceInfo ?? null,
-        page_path: pagePath ?? null,
+        page_path: coachReport ? COACH_REPORT_PAGE_PATH : pagePath ?? null,
       })
-      .select('id')
+      .select('id, created_at')
       .single();
 
     if (insertError || !inserted) {
@@ -132,6 +142,25 @@ export async function POST(request: Request) {
     }
 
     const reportId: string = inserted.id;
+
+    // ── 4b. Coach answer reports: at most 10 a day per account (race-safe) ──
+    if (coachReport) {
+      const dayAgo = new Date(Date.now() - 24 * 60 * 60_000).toISOString();
+      const { data: todays, error: countError } = await supabaseAdmin
+        .from('bug_reports')
+        .select('id, created_at')
+        .eq('user_id', user.id)
+        .eq('page_path', COACH_REPORT_PAGE_PATH)
+        .gte('created_at', dayAgo);
+      // Fail closed: if we can't count, we don't keep it.
+      if (countError || !todays || isOverDailyLimit(inserted as { id: string; created_at: string }, todays)) {
+        await supabaseAdmin.from('bug_reports').delete().eq('id', reportId);
+        return NextResponse.json(
+          { error: 'You have sent the most reports for today. Please try again tomorrow.' },
+          { status: 429, headers: cors },
+        );
+      }
+    }
     const submittedAt = new Date().toLocaleString('en-US', {
       dateStyle: 'medium',
       timeStyle: 'short',
