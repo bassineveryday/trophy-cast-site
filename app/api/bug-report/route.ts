@@ -3,6 +3,7 @@ import { Resend } from 'resend';
 import { createClient } from '@supabase/supabase-js';
 import { corsHeaders } from '@/lib/apiAuth';
 import { bugReportHtml, bugReportText, BugReportData } from '@/lib/emails/bugReportNotification';
+import { isCoachAnswerReport, coachAnswerReportIdentity } from '@/lib/coachAnswerReport';
 
 const resend = process.env.RESEND_API_KEY
   ? new Resend(process.env.RESEND_API_KEY)
@@ -67,7 +68,14 @@ export async function POST(request: Request) {
 
     // ── 2. Parse + validate body ─────────────────────────────────────────────
     const body = await request.json();
-    const { description, memberName, memberEmail, buildTime, deviceInfo, pagePath, clubId, screenshotDataUrl } = body;
+    const { description, buildTime, deviceInfo, pagePath, screenshotDataUrl } = body;
+    // Coach answer reports (2027-01-01) carry no name, email or club: the
+    // account comes from the token only. Everything else is a normal bug report.
+    const coachReport = isCoachAnswerReport(body);
+    const coachIdentity = coachReport ? coachAnswerReportIdentity(user.id) : null;
+    const memberName: string = coachIdentity ? coachIdentity.memberName : body.memberName;
+    const memberEmail: string = coachIdentity ? coachIdentity.memberEmail : body.memberEmail;
+    const clubId: string | undefined = coachIdentity ? coachIdentity.clubId : body.clubId;
 
     if (!description || typeof description !== 'string' || description.trim().length < 10) {
       return NextResponse.json(
@@ -76,7 +84,7 @@ export async function POST(request: Request) {
       );
     }
 
-    if (!memberEmail || !memberName) {
+    if (!coachReport && (!memberEmail || !memberName)) {
       return NextResponse.json({ error: 'Missing member info.' }, { status: 400, headers: cors });
     }
 
@@ -151,8 +159,8 @@ export async function POST(request: Request) {
       const { data: emailResult, error: resendError } = await resend.emails.send({
         from: 'Trophy Cast <cast@trophycast.app>',
         to: NOTIFY_EMAIL,
-        replyTo: memberEmail,
-        subject: `🐛 Bug Report from ${memberName}`,
+        replyTo: coachReport ? undefined : memberEmail,
+        subject: coachReport ? `🚩 ${coachIdentity!.subject}` : `🐛 Bug Report from ${memberName}`,
         html: bugReportHtml(emailData),
         text: bugReportText(emailData),
         attachments: screenshot.attachmentContent
